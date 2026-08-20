@@ -1,0 +1,351 @@
+from fastapi import APIRouter, Depends
+from sqlalchemy.orm import Session
+import httpx
+from datetime import datetime, timezone
+from app.core.database import get_db
+from app.core.deps import get_current_user
+from app.core.security import hash_password, verify_password, aes_encrypt
+from app.models.user import User
+from app.models.course import Course, CourseRule, CourseUser, CoursePicture
+from app.models.order import Orders, OrderStudent, Students, Guardian, OrderGuardian
+from app.models.post import Post, PostPicture, PostLiker
+from app.schemas.common import Result
+
+router = APIRouter()
+
+
+@router.get("/info/user", response_model=Result)
+def get_my_user(current_user: User = Depends(get_current_user)):
+    return Result.success("查询成功", {
+        "id": current_user.id,
+        "username": current_user.username,
+        "nick_name": current_user.nick_name,
+        "avatar_url": current_user.avatar_url,
+        "role": current_user.role,
+        "login_method": current_user.login_method,
+        "personal_school": current_user.personal_school,
+    })
+
+
+@router.get("/info/order", response_model=Result)
+def get_my_orders(
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    orders = db.query(Orders).filter(Orders.user_id == current_user.id).order_by(Orders.create_time.desc()).all()
+    result = []
+    for order in orders:
+        pic = db.query(CoursePicture).filter(CoursePicture.course_id == order.course_id).first()
+        item = {
+            "id": order.id,
+            "code": order.code,
+            "course_id": order.course_id,
+            "course_rule_id": order.course_rule_id,
+            "departure_time": order.departure_time,
+            "original_price": order.original_price,
+            "discount_price": order.discount_price,
+            "num": order.num,
+            "status": order.status,
+            "pay_method": order.pay_method,
+            "create_time": order.create_time,
+            "pay_time": order.pay_time,
+            "on_off": order.on_off,
+            "course_picture": pic.url if pic else None,
+            "personal_school": order.personal_school,
+        }
+        result.append(item)
+    return Result.success("查询成功", result)
+
+
+@router.get("/info/order/{code}", response_model=Result)
+def get_my_order(
+    code: str,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    order = db.query(Orders).filter(Orders.code == code).first()
+    if not order:
+        return Result.error(404, "订单不存在")
+    if order.user_id != current_user.id:
+        return Result.error(403, "权限不足")
+    students = (
+        db.query(Students)
+        .join(OrderStudent, OrderStudent.student_id == Students.id)
+        .filter(OrderStudent.order_id == order.id)
+        .all()
+    )
+    guardians = (
+        db.query(Guardian)
+        .join(OrderGuardian, OrderGuardian.guardian_id == Guardian.id)
+        .filter(OrderGuardian.order_id == order.id)
+        .all()
+    )
+    return Result.success("查询成功", {
+        "order": order,
+        "students": students,
+        "guardians": guardians,
+    })
+
+
+@router.get("/info/course", response_model=Result)
+def get_my_courses(
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    course_users = db.query(CourseUser).filter(CourseUser.user_id == current_user.id).all()
+    result = []
+    now = datetime.now(timezone.utc)
+    for cu in course_users:
+        course = db.query(Course).filter(Course.id == cu.course_id).first()
+        if not course:
+            continue
+        first_rule = db.query(CourseRule).filter(CourseRule.course_id == cu.course_id).first()
+        if first_rule and first_rule.departure_time:
+            dt = first_rule.departure_time.replace(tzinfo=timezone.utc) if first_rule.departure_time.tzinfo is None else first_rule.departure_time
+            status = 1 if now < dt else 3
+        else:
+            status = 0
+        result.append({
+            "courseId": cu.course_id,
+            "name": course.name,
+            "topic": course.topic,
+            "departureTime": first_rule.departure_time if first_rule else None,
+            "status": status,
+        })
+    return Result.success("查询成功", result)
+
+
+@router.get("/info/post", response_model=Result)
+def get_my_posts(
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    posts = db.query(Post).filter(Post.user_id == current_user.id).order_by(Post.create_time.desc()).all()
+    return Result.success("查询成功", posts)
+
+
+@router.get("/info/getLikeCourse", response_model=Result)
+def get_my_like_courses(
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    user_courses = db.query(CourseUser).filter(CourseUser.user_id == current_user.id).all()
+    courses = []
+    for uc in user_courses:
+        c = db.query(Course).filter(Course.id == uc.course_id).first()
+        if c:
+            courses.append(c)
+    return Result.success("查询成功", courses)
+
+
+@router.get("/info/isLikeCourse", response_model=Result)
+def is_like_course(
+    courseId: int,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    exists = db.query(CourseUser).filter(
+        CourseUser.user_id == current_user.id, CourseUser.course_id == courseId
+    ).first()
+    return Result.success("已收藏" if exists else "未收藏", bool(exists))
+
+
+@router.get("/likeCourse", response_model=Result)
+def like_course(
+    courseId: int,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    exists = db.query(CourseUser).filter(
+        CourseUser.user_id == current_user.id, CourseUser.course_id == courseId
+    ).first()
+    if exists:
+        return Result.success("已收藏")
+    db.add(CourseUser(course_id=courseId, user_id=current_user.id))
+    db.commit()
+    return Result.success("收藏成功")
+
+
+@router.get("/dislikeCourse", response_model=Result)
+def dislike_course(
+    courseId: int,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    exists = db.query(CourseUser).filter(
+        CourseUser.user_id == current_user.id, CourseUser.course_id == courseId
+    ).first()
+    if exists:
+        db.delete(exists)
+        db.commit()
+    return Result.success("取消收藏")
+
+
+@router.post("/actions/updatePwd", response_model=Result)
+def update_password(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    old_pwd = body.get("oldPwd")
+    new_pwd = body.get("newPwd")
+    if not old_pwd or not new_pwd:
+        return Result.error(400, "参数缺失")
+    if not current_user.password or not verify_password(old_pwd, current_user.password):
+        return Result.error(400, "原密码错误")
+    current_user.password = hash_password(new_pwd)
+    db.commit()
+    return Result.success("更新成功")
+
+
+@router.post("/actions/addPwd", response_model=Result)
+def add_password(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    new_pwd = body.get("newPwd")
+    if not new_pwd:
+        return Result.error(400, "密码不能为空")
+    current_user.password = hash_password(new_pwd)
+    current_user.login_method = 3
+    db.commit()
+    return Result.success("设置成功")
+
+
+@router.post("/actions/updateInfo", response_model=Result)
+def update_info(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    nick_name = body.get("nickName")
+    avatar_url = body.get("avatarUrl")
+    if nick_name is not None:
+        current_user.nick_name = nick_name
+    if avatar_url is not None:
+        current_user.avatar_url = avatar_url
+    db.commit()
+    return Result.success("更新成功")
+
+
+@router.post("/actions/updateMobile", response_model=Result)
+def update_mobile(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    mobile = body.get("mobile")
+    if not mobile:
+        return Result.error(400, "手机号不能为空")
+    current_user.mobile = aes_encrypt(mobile)
+    db.commit()
+    return Result.success("更新成功")
+
+
+@router.post("/actions/getOrdersByMobile", response_model=Result)
+def get_orders_by_mobile(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    mobile = body.get("mobile")
+    if not mobile:
+        return Result.error(400, "手机号不能为空")
+    encrypted = aes_encrypt(mobile)
+    student_rows = db.query(Students).filter(Students.mobile == encrypted).all()
+    student_ids = [s.id for s in student_rows]
+    if not student_ids:
+        return Result.success("查询成功", [])
+    order_ids = [os.order_id for os in db.query(OrderStudent).filter(OrderStudent.student_id.in_(student_ids)).all()]
+    orders = db.query(Orders).filter(Orders.id.in_(order_ids)).all()
+    return Result.success("查询成功", orders)
+
+
+@router.get("/actions/deleteMe", response_model=Result)
+def delete_me(
+    username: str = None,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    current_user.status = -1
+    db.commit()
+    return Result.success("已注销")
+
+
+@router.get("/actions/service/customer", response_model=Result)
+def customer_service(msg: str = ""):
+    return Result.success("您的请求已收到，感谢您的反馈")
+
+
+@router.post("/actions/course/changeStatus", response_model=Result)
+def change_course_status(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    status = body.get("status")
+    courseId = body.get("courseId")
+    if status is None or courseId is None:
+        return Result.error(400, "参数缺失")
+    course_user = db.query(CourseUser).filter(
+        CourseUser.user_id == current_user.id, CourseUser.course_id == courseId
+    ).first()
+    if not course_user:
+        return Result.error(400, "用户未参加该课程")
+    course_user.status = status
+    db.commit()
+    return Result.success("更新成功")
+
+
+@router.post("/actions/updateWx", response_model=Result)
+def update_wechat(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    from app.core.config import get_settings
+    settings = get_settings()
+    code = body.get("code")
+    if not code:
+        return Result.error(400, "参数缺失")
+    try:
+        url = "https://api.weixin.qq.com/sns/jscode2session"
+        params = {
+            "appid": settings.WX_APPID,
+            "secret": settings.WX_APP_SECRET,
+            "js_code": code,
+            "grant_type": "authorization_code",
+        }
+        resp = httpx.get(url, params=params, timeout=10)
+        data = resp.json()
+        if "openid" not in data:
+            return Result.error(400, "微信登录失败")
+        openid = data["openid"]
+        login_method = current_user.login_method
+        if login_method == 1:
+            login_method = 3
+        elif login_method == 2:
+            login_method = 5
+        else:
+            login_method = 7
+        current_user.login_method = login_method
+        current_user.openid = openid
+        db.commit()
+        return Result.success("更新微信成功")
+    except Exception as e:
+        return Result.error(500, f"更新失败: {str(e)}")
+
+
+@router.post("/actions/updateUserMobile", response_model=Result)
+def update_user_mobile(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    mobile = body.get("mobile")
+    if not mobile:
+        return Result.error(400, "参数缺失")
+    current_user.mobile = aes_encrypt(mobile)
+    db.commit()
+    return Result.success("更新成功")

@@ -1,0 +1,31 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: research_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-saniter}
+      MYSQL_DATABASE: research_system_py
+      MYSQL_CHARSET: utf8mb4
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+
+  app:
+    build: .
+    container_name: research_api
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: mysql+pymysql://root:${MYSQL_ROOT_PASSWORD:-saniter}@db:3306/research_system_py?charset=utf8mb4
+      WX_APPID: ${WX_APPID}
+      WX_APP_SECRET: ${WX_APP_SECRET}
+      SECRET_KEY: ${SECRET_KEY:-dJ41EeKlvlx9hC37ryKbGOJOOAUAjdq/U5Y92mNmKV4=}
+    depends_on:
+      - db
+
+volumes:
+  mysql_data:
