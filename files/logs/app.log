@@ -1,0 +1,7 @@
+[2026-08-21 02:29:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 02:29:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 02:29:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 02:31:00] [INFO] [app.access] [request:ab07b8ec3bea] [user:-] REQ GET /api/basic/orders/excel/1 query={} body=None client=172.19.0.1
+[2026-08-21 02:31:00] [INFO] [app.access] [request:ab07b8ec3bea] [user:1] RES GET /api/basic/orders/excel/1 status=200 elapsed=52.5ms user=1
+[2026-08-21 02:31:50] [INFO] [app.access] [request:d6fe304136ad] [user:-] REQ GET /api/basic/orders/excel/1 query={} body=None client=172.19.0.1
+[2026-08-21 02:31:50] [INFO] [app.access] [request:d6fe304136ad] [user:1] RES GET /api/basic/orders/excel/1 status=200 elapsed=55.4ms user=1

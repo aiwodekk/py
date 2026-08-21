@@ -24,6 +24,8 @@ services:
       WX_APPID: ${WX_APPID}
       WX_APP_SECRET: ${WX_APP_SECRET}
       SECRET_KEY: ${SECRET_KEY:-dJ41EeKlvlx9hC37ryKbGOJOOAUAjdq/U5Y92mNmKV4=}
+    volumes:
+      - ./files:/home/bupt/ResearchSystem/files
     depends_on:
       - db
 
