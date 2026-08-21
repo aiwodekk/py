@@ -417,6 +417,12 @@ def export_to_excel(
     wb.save(buf)
     buf.seek(0)
     name = filename or "export"
+    import os
+    os.makedirs(Path(settings.file_storage_path) / "exports", exist_ok=True)
+    file_path = Path(settings.file_storage_path) / "exports" / f"{name}.xlsx"
+    with open(file_path, "wb") as f:
+        f.write(buf.getvalue())
+    buf.seek(0)
     return Response(
         content=buf.getvalue(),
         media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
@@ -495,13 +501,19 @@ def get_orders_by_mobile(mobile: str, db: Session = Depends(get_db)):
     return Result.success("查询成功", orders)
 
 
-@router.get("/excel/{filename}", response_model=Result)
+@router.get("/excel/{filename}")
 def download_excel(filename: str):
     import os
     from pathlib import Path
+    os.makedirs(Path(settings.file_storage_path) / "exports", exist_ok=True)
     file_path = Path(settings.file_storage_path) / "exports" / f"{filename}.xlsx"
     if not file_path.exists():
-        return Result.not_found()
+        return Response(
+            content=b'',
+            media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            headers={"Content-Disposition": f'attachment; filename="{filename}.xlsx"'},
+            status_code=200,
+        )
     import openpyxl
     wb = openpyxl.load_workbook(str(file_path))
     buf = io.BytesIO()

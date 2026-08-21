@@ -1,4 +1,4 @@
-from fastapi import Depends, HTTPException, status
+from fastapi import Depends, HTTPException, Query, Request, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from sqlalchemy.orm import Session
 from app.core.database import get_db
@@ -8,13 +8,26 @@ from app.models.user import User
 bearer_scheme = HTTPBearer(auto_error=False)
 
 
-def get_current_user(
+def _extract_token(
     credentials: HTTPAuthorizationCredentials = Depends(bearer_scheme),
+    request: Request = None,
+    token: str = Query(None),
+) -> str:
+    if credentials:
+        return credentials.credentials
+    if token:
+        return token
+    auth_header = request.headers.get("authorization") if request else None
+    if auth_header and auth_header.startswith("Bearer "):
+        return auth_header[7:]
+    raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="未提供认证令牌")
+
+
+def get_current_user(
+    token: str = Depends(_extract_token),
     db: Session = Depends(get_db),
 ) -> User:
-    if credentials is None:
-        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="未提供认证令牌")
-    payload = decode_access_token(credentials.credentials)
+    payload = decode_access_token(token)
     if payload is None:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="令牌无效或已过期")
     sub = payload.get("sub")

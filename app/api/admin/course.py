@@ -79,22 +79,39 @@ def get_course_rule_pictures(courseRuleId: int = Query(...), db: Session = Depen
 
 
 @router.post("/actions/update", response_model=Result)
-def update_course_action(body: CourseCreate, db: Session = Depends(get_db)):
-    if not body.id:
+def update_course_action(body: dict, db: Session = Depends(get_db)):
+    course_id = body.get("id")
+    if not course_id:
         return Result.error(400, "缺少课程id")
-    course = db.query(Course).filter(Course.id == body.id).first()
+    course = db.query(Course).filter(Course.id == course_id).first()
     if not course:
         return Result.not_found()
-    for key, val in body.model_dump(exclude_unset=True, exclude={"id"}).items():
-        setattr(course, key, val)
+    field_map = {
+        "name": "name", "topic": "topic", "student": "student",
+        "durationDay": "duration_day", "duration_day": "duration_day",
+        "durationNight": "duration_night", "duration_night": "duration_night",
+        "position": "position", "weight": "weight",
+        "introduction": "introduction", "feature": "feature",
+        "service": "service", "schedule": "schedule",
+        "homeForeign": "home_foreign", "home_foreign": "home_foreign",
+    }
+    for key, val in body.items():
+        if key in field_map and key != "id":
+            setattr(course, field_map[key], val)
     db.commit()
     return Result.success("更新成功")
 
 
 @router.post("/addRules", response_model=Result)
-def add_rules(body: List[CourseRuleCreate], db: Session = Depends(get_db)):
+def add_rules(body: List[dict], db: Session = Depends(get_db)):
     for rule_data in body:
-        rule = CourseRule(**rule_data.model_dump())
+        rule = CourseRule(
+            course_id=rule_data.get("course_id"),
+            departure_location=rule_data.get("departure_location"),
+            departure_time=rule_data.get("departure_time"),
+            price=rule_data.get("price", rule_data.get("individual_price", 0)),
+            original_price=rule_data.get("original_price", rule_data.get("group_price", 0)),
+        )
         db.add(rule)
     db.commit()
     return Result.success("添加成功")
@@ -211,10 +228,22 @@ def get_course_pictures(course_id: int, db: Session = Depends(get_db)):
 
 
 @router.post("", response_model=Result)
-def create_course(body: CourseCreate, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
-    data = body.model_dump(exclude={"id"})
-    data["creator"] = current_user.id
-    course = Course(**data)
+def create_course(body: dict, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    course = Course(
+        name=body.get("name"),
+        topic=body.get("topic"),
+        student=body.get("student"),
+        duration_day=body.get("duration_day", body.get("durationDay", 0)),
+        duration_night=body.get("duration_night", body.get("durationNight", 0)),
+        position=body.get("position"),
+        weight=body.get("weight", 0),
+        introduction=body.get("introduction"),
+        feature=body.get("feature"),
+        service=body.get("service"),
+        schedule=body.get("schedule"),
+        home_foreign=body.get("home_foreign", body.get("homeForeign", 0)),
+        creator=current_user.id,
+    )
     db.add(course)
     db.commit()
     db.refresh(course)
