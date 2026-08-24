@@ -255,7 +255,7 @@ def update_course(course_id: int, body: CourseCreate, db: Session = Depends(get_
     course = db.query(Course).filter(Course.id == course_id).first()
     if not course:
         return Result.not_found()
-    for key, val in body.model_dump(exclude_unset=True, exclude={"id"}).items():
+    for key, val in body.model_dump(exclude_unset=True, exclude={"id", "creator"}).items():
         setattr(course, key, val)
     db.commit()
     return Result.success("更新成功")

@@ -1,0 +1,373 @@
+[2026-08-21 02:29:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-24 02:21:29] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 02:29:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 02:31:00] [INFO] [app.access] [request:ab07b8e[2026-08-24 07:17:06] [INFO] [app] [request:-] [user:-] Application shutting down...
+/api/basic/courses/1 status=422 elapsed=7.6ms user=1
+�京历史文化研学之旅撒', 'topic': '人文历史', 'student': '中小学生', 'duration_day': 5, 'duration_night': 4, 'position': '北京', 'weight': 10, 'introduction': '探索千年古都的历史文化底蕴，走进故宫、长城、颐和园等世界文化遗产，感受中华文明的博大精深。', 'feature': '专业历史讲师带队、沉浸式体验、互动式教学', 'schedule': '第一天：抵达北京-天安门广场-故宫博物院；第二天：八达岭长城-居庸关；第三天：颐和园-圆明园；第四天：天坛-国子监；第五天：返程', 'home_foreign': 0} client=172.19.0.1
+1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=142.4ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:9b40d7b037d2] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:2e8689163178] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:9b40d7b037d2] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=78.0ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:2e8689163178] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=109.7ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:612b0811a480] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:d6806fa82a78] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=11.8ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:612b0811a480] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=18.4ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:d03a73f6dbc3] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:819c3777a50b] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:d03a73f6dbc3] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=8.4ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:819c3777a50b] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=12.6ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:480592ca01f4] [user:-] REQ GET /api/basic/orders/ORD2026000030/students query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:53c3be97caf7] [user:-] REQ GET /api/basic/orders/ORD2026000030/guardians query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:53c3be97caf7] [user:1] RES GET /api/basic/orders/ORD2026000030/guardians status=200 elapsed=8.6ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:480592ca01f4] [user:1] RES GET /api/basic/orders/ORD2026000030/students status=200 elapsed=9.6ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:7cf4835bca31] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:025acc6063f1] [user:-] REQ GET /api/basic/orders/ORD2026000011/guardians query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:025acc6063f1] [user:1] RES GET /api/basic/orders/ORD2026000011/guardians status=200 elapsed=17.8ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:7cf4835bca31] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=32.7ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:78457ec6ff46] [user:-] REQ GET /api/basic/orders/ORD2026000016/students query={} body=None client=172.19.0.1
+
+[2026-08-21 03:19:58] [INFO] [app.access] [request:d04baeeef282] [user:1] RES GET /api/basic/orders/ORD2026000016/guardians status=200 elapsed=8.9ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:78457ec6ff46] [user:1] RES GET /api/basic/orders/ORD2026000016/students status=200 elapsed=9.8ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:ed0ef89a52a7] [user:-] REQ GET /api/basic/orders/ORD2026000020/guardians query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:54f336a6d5c6] [user:1] RES GET /api/basic/orders/ORD2026000020/students status=200 elapsed=8.5ms user=1
+
+[2026-08-21 03:19:58] [INFO] [app.access] [request:b55bca7a40bb] [user:-] REQ GET /api/basic/orders/ORD2026000019/guardians query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:ed6c5dc3ac21] [user:-] REQ GET /api/basic/orders/ORD2026000019/students query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:b55bca7a40bb] [user:1] RES GET /api/basic/orders/ORD2026000019/guardians status=200 elapsed=8.8ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:ed6c5dc3ac21] [user:1] RES GET /api/basic/orders/ORD2026000019/students status=200 elapsed=12.7ms user=1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:477df8683323] [user:-] REQ GET /api/basic/orders/ORD2026000018/guardians query={} body=None client=172.19.0.1
+[2026-08-21 03:19:58] [INFO] [app.access] [request:e0b6f8ad2be9] [user:1] RES GET /api/basic/orders/ORD2026000018/students status=200 elapsed=7.1ms user=1
+
+[2026-08-21 03:19:58] [INFO] [app.access] [request:e7e75bea14c2] [user:-] REQ GET /api/basic/orders/ORD2026000002/students query={} body=None client=172.19.0.1
+
+[2026-08-21 03:19:58] [INFO] [app.access] [request:e7e75bea14c2] [user:1] RES GET /api/basic/orders/ORD2026000002/students status=200 elapsed=8.0ms user=1
+
+[2026-08-21 03:20:01] [INFO] [app.access] [request:652a5d527ac1] [user:-] REQ GET /api/basic/orders/exportToExcel query={'filename': 'totalorders'} body=None client=172.19.0.1
+[2026-08-21 03:20:01] [ERROR] [app.middleware] [request:652a5d527ac1] [user:1] Unhandled exception: name 'Path' is not defined path=/api/basic/orders/exportToExcel traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/admin/order.py", line 421, in export_to_excel
+    os.makedirs(Path(settings.file_storage_path) / "exports", exist_ok=True)
+                ^^^^
+NameError: name 'Path' is not defined
+
+[2026-08-21 03:20:27] [INFO] [app.access] [request:5237dfc109af] [user:-] REQ GET /api/basic/orders/exportToExcel query={'course_id': '2', 'filename': 'totalorders'} body=None client=172.19.0.1
+[2026-08-21 03:20:27] [ERROR] [app.middleware] [request:5237dfc109af] [user:1] Unhandled exception: name 'Path' is not defined path=/api/basic/orders/exportToExcel traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/admin/order.py", line 421, in export_to_excel
+    os.makedirs(Path(settings.file_storage_path) / "exports", exist_ok=True)
+                ^^^^
+NameError: name 'Path' is not defined
+
+[2026-08-21 03:20:31] [INFO] [app.access] [request:7429f7f55da6] [user:-] REQ GET /api/basic/orders/exportToExcel query={'sqlQuery': 'SELECT * FROM orders;', 'filename': 'orders'} body=None client=172.19.0.1
+[2026-08-21 03:20:31] [ERROR] [app.middleware] [request:7429f7f55da6] [user:1] Unhandled exception: name 'Path' is not defined path=/api/basic/orders/exportToExcel traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/admin/order.py", line 421, in export_to_excel
+    os.makedirs(Path(settings.file_storage_path) / "exports", exist_ok=True)
+                ^^^^
+NameError: name 'Path' is not defined
+
+[2026-08-21 03:22:04] [INFO] [app] [request:-] [user:-] Application shutting down...
+[2026-08-21 03:22:04] [INFO] [app] [request:-] [user:-] Application shutting down...
+[2026-08-21 03:22:04] [INFO] [app] [request:-] [user:-] Application shutting down...
+[2026-08-21 03:22:07] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:22:07] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:22:07] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:22:16] [INFO] [app.access] [request:6dbf3f2cc979] [user:-] REQ GET /api/basic/orders/exportToExcel query={'filename': 'orders', 'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwicm9sZSI6MywiZXhwIjoxNzg3ODg3MzM2fQ.4TfYLlyrKawCLjCS0FALB_wJk21x6D-6g9PbUr1Uq68'} body=None client=172.19.0.1
+[2026-08-21 03:22:16] [INFO] [app.access] [request:6dbf3f2cc979] [user:-] RES GET /api/basic/orders/exportToExcel status=200 elapsed=75.8ms user=-
+[2026-08-21 03:22:32] [INFO] [app.access] [request:b14239028074] [user:-] REQ GET /api/basic/orders/exportToExcel query={'filename': 'orders', 'token': 'test'} body=None client=127.0.0.1
+[2026-08-21 03:22:32] [WARNING] [app.access] [request:b14239028074] [user:-] RES GET /api/basic/orders/exportToExcel status=401 elapsed=3.5ms user=-
+[2026-08-21 03:22:44] [INFO] [app.access] [request:aea2bd7fef81] [user:-] REQ GET /api/basic/orders/exportToExcel query={'filename': 'orders', 'token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwicm9sZSI6MywiZXhwIjoxNzg3ODg3MzY0fQ.SzEkbXARZ3mjr5uJlb2CymjlPFfIQucUxUTSh0X6vrg'} body=None client=127.0.0.1
+[2026-08-21 03:22:44] [INFO] [app.access] [request:aea2bd7fef81] [user:-] RES GET /api/basic/orders/exportToExcel status=200 elapsed=50.3ms user=-
+[2026-08-21 03:23:03] [INFO] [app.access] [request:135e45e38db5] [user:-] REQ GET /api/basic/orders/exportToExcel query={'sqlQuery': 'SELECT * FROM orders;', 'filename': 'orders'} body=None client=172.19.0.1
+[2026-08-21 03:23:03] [INFO] [app.access] [request:135e45e38db5] [user:1] RES GET /api/basic/orders/exportToExcel status=200 elapsed=52.2ms user=1
+[2026-08-21 03:23:14] [INFO] [app.access] [request:174827a7683e] [user:-] REQ GET /api/basic/orders/exportToExcel query={'course_id': '2', 'filename': 'totalorders'} body=None client=172.19.0.1
+[2026-08-21 03:23:14] [INFO] [app.access] [request:174827a7683e] [user:1] RES GET /api/basic/orders/exportToExcel status=200 elapsed=29.1ms user=1
+[2026-08-21 03:23:29] [INFO] [app.access] [request:cb9503b5a3c8] [user:-] REQ GET /api/basic/orders/exportToExcel query={'filename': 'totalorders'} body=None client=172.19.0.1
+[2026-08-21 03:23:29] [INFO] [app.access] [request:cb9503b5a3c8] [user:1] RES GET /api/basic/orders/exportToExcel status=200 elapsed=52.1ms user=1
+[2026-08-21 03:38:41] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:38:41] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:38:41] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:39:15] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:39:15] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:39:15] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:39:15] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:39:51] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:39:51] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:39:51] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:40:27] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:40:27] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:40:27] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:40:27] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:41:02] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:41:02] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:41:02] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:41:02] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:41:38] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:41:38] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:41:38] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:41:38] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:42:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:42:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:42:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-21 03:42:14] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0

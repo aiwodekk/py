@@ -17,7 +17,7 @@ class CourseCreate(BaseModel):
     service: Optional[str] = None
     schedule: Optional[str] = None
     home_foreign: int = Field(default=0)
-    creator: int
+    creator: Optional[int] = None
 
 
 class CourseInfo(BaseModel):
