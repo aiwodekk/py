@@ -6,7 +6,7 @@ from app.core.deps import require_roles
 from app.models.user import UserRole
 from app.models.information import Information
 from app.schemas.common import Result
-from app.schemas.content import InformationCreate, InformationInfo
+from app.schemas.content import InformationCreate, InformationInfo, InformationUpdate
 
 router = APIRouter(dependencies=[Depends(require_roles(UserRole.SUPER_ADMIN.value, UserRole.ADMIN.value))])
 
@@ -38,7 +38,7 @@ def create_information(body: InformationCreate, db: Session = Depends(get_db)):
 
 
 @router.put("/{info_id}", response_model=Result)
-def update_information(info_id: int, body: InformationCreate, db: Session = Depends(get_db)):
+def update_information(info_id: int, body: InformationUpdate, db: Session = Depends(get_db)):
     info = db.query(Information).filter(Information.id == info_id).first()
     if not info:
         return Result.not_found()

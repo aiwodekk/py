@@ -6,7 +6,7 @@ from app.core.deps import require_roles
 from app.models.user import UserRole
 from app.models.school import School
 from app.schemas.common import Result
-from app.schemas.content import SchoolCreate
+from app.schemas.content import SchoolCreate, SchoolUpdate
 
 router = APIRouter(dependencies=[Depends(require_roles(UserRole.SUPER_ADMIN.value, UserRole.ADMIN.value))])
 
@@ -53,7 +53,7 @@ def create_school(body: SchoolCreate, db: Session = Depends(get_db)):
 
 
 @router.put("/{school_id}", response_model=Result)
-def update_school(school_id: int, body: SchoolCreate, db: Session = Depends(get_db)):
+def update_school(school_id: int, body: SchoolUpdate, db: Session = Depends(get_db)):
     school = db.query(School).filter(School.id == school_id).first()
     if not school:
         return Result.not_found()

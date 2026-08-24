@@ -6,7 +6,7 @@ from app.core.deps import get_current_user, require_roles
 from app.models.user import User, UserRole
 from app.models.course import Course, CourseRule, CoursePicture, CourseRulePicture, CourseUser
 from app.schemas.common import Result
-from app.schemas.course import CourseCreate, CourseRuleCreate
+from app.schemas.course import CourseCreate, CourseRuleCreate, CourseRuleUpdate
 
 router = APIRouter(dependencies=[Depends(require_roles(UserRole.SUPER_ADMIN.value, UserRole.ADMIN.value))])
 
@@ -152,12 +152,23 @@ def delete_rule_of_one_course(courseId: int = Query(...), db: Session = Depends(
     return Result.success("删除成功")
 
 
+def _rule_field(data: dict, *names):
+    for n in names:
+        if n in data:
+            return data[n]
+    return None
+
+
 @router.delete("/deleteCourseRuleByCourseIdAndDeparture", response_model=Result)
-def delete_course_rule_by_departure(body: List[CourseRuleCreate], db: Session = Depends(get_db)):
+def delete_course_rule_by_departure(body: List[dict], db: Session = Depends(get_db)):
     for rule_data in body:
+        course_id = _rule_field(rule_data, "course_id", "courseId")
+        departure_location = _rule_field(rule_data, "departure_location", "departureLocation")
+        if not course_id or not departure_location:
+            continue
         rules = db.query(CourseRule).filter(
-            CourseRule.course_id == rule_data.course_id,
-            CourseRule.departure_location == rule_data.departure_location,
+            CourseRule.course_id == course_id,
+            CourseRule.departure_location == departure_location,
         ).all()
         for rule in rules:
             db.query(CourseRulePicture).filter(CourseRulePicture.course_rule_id == rule.id).delete()
@@ -167,12 +178,29 @@ def delete_course_rule_by_departure(body: List[CourseRuleCreate], db: Session = 
 
 
 @router.delete("/deleteCourseRuleByCourseIdAndDepartureLocationAndDepartureTime", response_model=Result)
-def delete_course_rule_by_departure_and_time(body: List[CourseRuleCreate], db: Session = Depends(get_db)):
+def delete_course_rule_by_departure_and_time(body: List[dict], db: Session = Depends(get_db)):
+    from datetime import datetime
+
+    def parse_dt(val):
+        if val is None:
+            return None
+        if isinstance(val, datetime):
+            return val
+        try:
+            return datetime.fromisoformat(str(val).replace("Z", "+00:00"))
+        except (ValueError, AttributeError):
+            return val
+
     for rule_data in body:
+        course_id = _rule_field(rule_data, "course_id", "courseId")
+        departure_location = _rule_field(rule_data, "departure_location", "departureLocation")
+        departure_time = parse_dt(_rule_field(rule_data, "departure_time", "departureTime"))
+        if not course_id or not departure_location or departure_time is None:
+            continue
         rules = db.query(CourseRule).filter(
-            CourseRule.course_id == rule_data.course_id,
-            CourseRule.departure_location == rule_data.departure_location,
-            CourseRule.departure_time == rule_data.departure_time,
+            CourseRule.course_id == course_id,
+            CourseRule.departure_location == departure_location,
+            CourseRule.departure_time == departure_time,
         ).all()
         for rule in rules:
             db.query(CourseRulePicture).filter(CourseRulePicture.course_rule_id == rule.id).delete()
@@ -320,26 +348,28 @@ def add_course_rules(course_id: int, body: List[CourseRuleCreate], db: Session =
 
 
 @router.post("/{course_id}/updateCourseRule", response_model=Result)
-def update_course_rule_at_course(course_id: int, body: CourseRuleCreate, db: Session = Depends(get_db)):
-    rule = db.query(CourseRule).filter(
-        CourseRule.course_id == course_id,
-        CourseRule.departure_location == body.departure_location,
-        CourseRule.departure_time == body.departure_time,
-    ).first()
+def update_course_rule_at_course(course_id: int, body: CourseRuleUpdate, db: Session = Depends(get_db)):
+    data = body.model_dump(exclude_unset=True, exclude={"course_id"})
+    q = db.query(CourseRule).filter(CourseRule.course_id == course_id)
+    if body.departure_location is not None:
+        q = q.filter(CourseRule.departure_location == body.departure_location)
+    if body.departure_time is not None:
+        q = q.filter(CourseRule.departure_time == body.departure_time)
+    rule = q.first()
     if not rule:
         return Result.not_found()
-    for key, val in body.model_dump(exclude_unset=True).items():
+    for key, val in data.items():
         setattr(rule, key, val)
     db.commit()
     return Result.success("更新成功")
 
 
 @router.put("/rules/{rule_id}", response_model=Result)
-def update_course_rule(rule_id: int, body: CourseRuleCreate, db: Session = Depends(get_db)):
+def update_course_rule(rule_id: int, body: CourseRuleUpdate, db: Session = Depends(get_db)):
     rule = db.query(CourseRule).filter(CourseRule.id == rule_id).first()
     if not rule:
         return Result.not_found()
-    for key, val in body.model_dump(exclude_unset=True).items():
+    for key, val in body.model_dump(exclude_unset=True, exclude={"course_id"}).items():
         setattr(rule, key, val)
     db.commit()
     return Result.success("更新成功")

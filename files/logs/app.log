@@ -512,3 +512,73 @@ NameError: name 'Path' is not defined
 [2026-08-24 07:17:09] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
 [2026-08-24 07:17:17] [INFO] [app.access] [request:ce342830ce2d] [user:-] REQ GET /docs query={} body=None client=172.19.0.1
 [2026-08-24 07:17:17] [INFO] [app.access] [request:ce342830ce2d] [user:-] RES GET /docs status=200 elapsed=1.9ms user=-
+[2026-08-24 07:27:04] [INFO] [app] [request:-] [user:-] Application shutting down...
+[2026-08-24 07:27:07] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-24 07:27:07] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-24 07:27:07] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-24 07:28:35] [INFO] [app.access] [request:464ed847d242] [user:-] REQ PUT /api/basic/courses/1 query={} body={'id': 1, 'name': '???????????', 'topic': '????', 'student': '????', 'duration_day': 5, 'duration_night': 4, 'position': '??', 'weight': 10, 'introduction': '??????', 'feature': '????????', 'schedule': '', 'home_foreign': 0} client=172.19.0.1
+[2026-08-24 07:28:35] [INFO] [app.access] [request:464ed847d242] [user:1] RES PUT /api/basic/courses/1 status=200 elapsed=34.6ms user=1
+[2026-08-24 07:28:35] [INFO] [app.access] [request:1b87498605b7] [user:-] REQ PUT /api/basic/schools/1 query={} body={} client=172.19.0.1
+[2026-08-24 07:28:35] [INFO] [app.access] [request:1b87498605b7] [user:1] RES PUT /api/basic/schools/1 status=200 elapsed=12.8ms user=1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:e03432a801d1] [user:-] REQ PUT /api/basic/information/999999 query={} body={} client=172.19.0.1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:e03432a801d1] [user:1] RES PUT /api/basic/information/999999 status=200 elapsed=9.9ms user=1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:793a9b9dc42e] [user:-] REQ PUT /api/basic/courses/rules/999999 query={} body={} client=172.19.0.1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:793a9b9dc42e] [user:1] RES PUT /api/basic/courses/rules/999999 status=200 elapsed=8.9ms user=1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:ef65abb27422] [user:-] REQ DELETE /api/basic/courses/deleteCourseRuleByCourseIdAndDeparture query={} body=None client=172.19.0.1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:ef65abb27422] [user:1] RES DELETE /api/basic/courses/deleteCourseRuleByCourseIdAndDeparture status=200 elapsed=9.0ms user=1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:2dfc26c06d06] [user:-] REQ DELETE /api/basic/courses/deleteCourseRuleByCourseIdAndDepartureLocationAndDepartureTime query={} body=None client=172.19.0.1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:2dfc26c06d06] [user:1] RES DELETE /api/basic/courses/deleteCourseRuleByCourseIdAndDepartureLocationAndDepartureTime status=200 elapsed=7.5ms user=1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:8c96429b224b] [user:-] REQ POST /api/basic/courses/999999/updateCourseRule query={} body={'price': 100} client=172.19.0.1
+[2026-08-24 07:28:54] [INFO] [app.access] [request:8c96429b224b] [user:1] RES POST /api/basic/courses/999999/updateCourseRule status=200 elapsed=7.7ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:e54617a528a6] [user:-] REQ GET /api/basic/courses query={} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:e54617a528a6] [user:1] RES GET /api/basic/courses status=200 elapsed=14.4ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:4abd36dedfd1] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:4abd36dedfd1] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.3ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:db5cede27fa1] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '9'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:db5cede27fa1] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=27.1ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:ec2cefa12182] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '6'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:ec2cefa12182] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.8ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:41b364e2de0f] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '2'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:41b364e2de0f] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.5ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:369253633346] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '8'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:369253633346] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.9ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:1f538ecfd102] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '5'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:1f538ecfd102] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.6ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:e3b485b3f2a6] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '4'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:e3b485b3f2a6] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.7ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:a2b0f64f96f3] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '3'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:a2b0f64f96f3] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=10.0ms user=1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:c3fbbd367ba8] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '7'} body=None client=172.19.0.1
+[2026-08-24 07:57:57] [INFO] [app.access] [request:c3fbbd367ba8] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.5ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:941e433935d7] [user:-] REQ PUT /api/basic/courses/1 query={} body={'id': 1, 'name': '1111', 'topic': '????', 'student': '????', 'duration_day': 5, 'duration_night': 4, 'position': '??', 'weight': 10, 'introduction': '??????', 'feature': '????????', 'schedule': '', 'home_foreign': 0} client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:941e433935d7] [user:1] RES PUT /api/basic/courses/1 status=200 elapsed=11.5ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:fde8c11d290b] [user:-] REQ GET /api/basic/courses query={} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:fde8c11d290b] [user:1] RES GET /api/basic/courses status=200 elapsed=7.8ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:d8c668d342f2] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:d8c668d342f2] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=4.9ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:65eff02e859e] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '9'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:65eff02e859e] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=4.7ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:6fd1a88ab0de] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '6'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:6fd1a88ab0de] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.5ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:c2c612f72c16] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '2'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:c2c612f72c16] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.5ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:85d8645acef6] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '8'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:85d8645acef6] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.6ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:a6c9f585886d] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '5'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:a6c9f585886d] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.6ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:0cc79b33f6a1] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '4'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:0cc79b33f6a1] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.0ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:0c69a3738ef1] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '3'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:0c69a3738ef1] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.5ms user=1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:6af02f74549b] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '7'} body=None client=172.19.0.1
+[2026-08-24 07:58:03] [INFO] [app.access] [request:6af02f74549b] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=4.7ms user=1
+[2026-08-24 07:58:06] [INFO] [app.access] [request:0272506eebe3] [user:-] REQ GET /api/basic/orders/refund/list query={} body=None client=172.19.0.1
+[2026-08-24 07:58:06] [INFO] [app.access] [request:0272506eebe3] [user:1] RES GET /api/basic/orders/refund/list status=200 elapsed=8.0ms user=1
+[2026-08-24 07:58:06] [INFO] [app.access] [request:a92b61f91ad2] [user:-] REQ GET /api/basic/schools query={} body=None client=172.19.0.1
+[2026-08-24 07:58:06] [INFO] [app.access] [request:a92b61f91ad2] [user:1] RES GET /api/basic/schools status=200 elapsed=10.4ms user=1
+[2026-08-24 07:58:08] [INFO] [app.access] [request:4cabecfa4fae] [user:-] REQ GET /api/basic/information query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-08-24 07:58:08] [INFO] [app.access] [request:4cabecfa4fae] [user:1] RES GET /api/basic/information status=200 elapsed=8.4ms user=1
+[2026-08-24 07:58:12] [INFO] [app.access] [request:69d88791e812] [user:-] REQ PUT /api/basic/information/1 query={} body={'title': '2026年寒假研学活动火热报名中！111', 'content': '寒假来临，我们精心准备了多条研学线路，涵盖历史人文、自然科学、科技创新等多个主题，欢迎同学们踊跃报名！', 'cover_url': 'https://picsum.photos/seed/info1/400/300'} client=172.19.0.1
+[2026-08-24 07:58:12] [INFO] [app.access] [request:69d88791e812] [user:1] RES PUT /api/basic/information/1 status=200 elapsed=11.7ms user=1
+[2026-08-24 07:58:12] [INFO] [app.access] [request:74c0c2fdebf3] [user:-] REQ GET /api/basic/information query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-08-24 07:58:12] [INFO] [app.access] [request:74c0c2fdebf3] [user:1] RES GET /api/basic/information status=200 elapsed=8.7ms user=1

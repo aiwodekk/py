@@ -46,6 +46,13 @@ class SchoolCreate(BaseModel):
     mobile: Optional[str] = None
 
 
+class SchoolUpdate(BaseModel):
+    name: Optional[str] = None
+    address: Optional[str] = None
+    contact: Optional[str] = None
+    mobile: Optional[str] = None
+
+
 class SchoolInfo(BaseModel):
     id: int
     name: str
@@ -60,6 +67,12 @@ class SchoolInfo(BaseModel):
 class InformationCreate(BaseModel):
     title: str
     content: str
+    cover_url: Optional[str] = None
+
+
+class InformationUpdate(BaseModel):
+    title: Optional[str] = None
+    content: Optional[str] = None
     cover_url: Optional[str] = None
 
 

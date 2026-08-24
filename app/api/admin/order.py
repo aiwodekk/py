@@ -30,6 +30,42 @@ def _int(v):
         return None
 
 
+ENCRYPTED_FIELDS = ("mobile", "id_card")
+
+EXPORTABLE_TABLES = {
+    "orders": Orders,
+    "order_student": OrderStudent,
+    "order_guardian": OrderGuardian,
+    "students": Students,
+    "guardian": Guardian,
+}
+
+
+def _safe_decrypt(value):
+    if not value:
+        return value
+    try:
+        return aes_decrypt(value)
+    except Exception:
+        return value
+
+
+def _model_to_dict(obj):
+    d = {c.name: getattr(obj, c.name) for c in obj.__table__.columns}
+    for field in ENCRYPTED_FIELDS:
+        if field in d:
+            d[field] = _safe_decrypt(d[field])
+    return d
+
+
+def _encrypt_sensitive(body: dict) -> dict:
+    for key in ENCRYPTED_FIELDS:
+        val = body.get(key)
+        if isinstance(val, str) and val:
+            body[key] = aes_encrypt(val)
+    return body
+
+
 @router.get("", response_model=Result)
 def get_orders(
     page: int = Query(1, ge=1),
@@ -94,7 +130,7 @@ def get_order_students(order_code: str, db: Session = Depends(get_db)):
         .filter(OrderStudent.order_id == order.id)
         .all()
     )
-    return Result.success("请求成功", rows)
+    return Result.success("请求成功", [_model_to_dict(s) for s in rows])
 
 
 @router.get("/{order_code}/guardians", response_model=Result)
@@ -108,7 +144,7 @@ def get_order_guardians(order_code: str, db: Session = Depends(get_db)):
         .filter(OrderGuardian.order_id == order.id)
         .all()
     )
-    return Result.success("请求成功", rows)
+    return Result.success("请求成功", [_model_to_dict(g) for g in rows])
 
 
 @router.post("/{order_code}/students", response_model=Result)
@@ -142,6 +178,7 @@ def update_order_students(body: dict, db: Session = Depends(get_db)):
     student = db.query(Students).filter(Students.id == body.get("id")).first()
     if not student:
         return Result.not_found()
+    _encrypt_sensitive(body)
     for key, val in body.items():
         if key != "id" and hasattr(student, key):
             setattr(student, key, val)
@@ -154,6 +191,7 @@ def update_order_guardians(body: dict, db: Session = Depends(get_db)):
     guardian = db.query(Guardian).filter(Guardian.id == body.get("id")).first()
     if not guardian:
         return Result.not_found()
+    _encrypt_sensitive(body)
     for key, val in body.items():
         if key != "id" and hasattr(guardian, key):
             setattr(guardian, key, val)
@@ -349,7 +387,10 @@ def update_order(body: dict, db: Session = Depends(get_db)):
 def export_to_excel(
     status: str = Query(None),
     course_id: str = Query(None),
+    course_rule_id: str = Query(None),
     personal_school: str = Query(None),
+    education: str = Query(None),
+    time_create: str = Query(None),
     filename: Optional[str] = Query(None),
     db: Session = Depends(get_db),
 ):
@@ -358,8 +399,20 @@ def export_to_excel(
         q = q.filter(Orders.status == _int(status))
     if _int(course_id) is not None:
         q = q.filter(Orders.course_id == _int(course_id))
+    if _int(course_rule_id) is not None:
+        q = q.filter(Orders.course_rule_id == _int(course_rule_id))
     if _int(personal_school) is not None:
         q = q.filter(Orders.personal_school == _int(personal_school))
+    if education:
+        student_ids = [s.id for s in db.query(Students).filter(Students.education.like(f"%{education}%")).all()]
+        q = q.filter(Orders.id.in_(student_ids))
+    if time_create and time_create != "NaN":
+        try:
+            ts = int(time_create)
+            dt = datetime.fromtimestamp(ts / 1000) if ts > 1e12 else datetime.fromtimestamp(ts)
+            q = q.filter(Orders.create_time >= dt)
+        except (ValueError, OSError):
+            pass
     orders = q.order_by(Orders.create_time.desc()).all()
 
     wb = Workbook()
@@ -432,9 +485,59 @@ def export_to_excel(
 
 
 @router.get("/refund/list", response_model=Result)
-def get_refund_orders(db: Session = Depends(get_db)):
-    orders = db.query(Orders).filter(Orders.status == 4).all()
+def get_refund_orders(
+    status: str = Query(None),
+    student_name: str = Query(None),
+    db: Session = Depends(get_db),
+):
+    q = db.query(Orders)
+    if _int(status) is not None:
+        q = q.filter(Orders.status == _int(status))
+    else:
+        q = q.filter(Orders.status == 4)
+    if student_name:
+        student_ids = [s.id for s in db.query(Students).filter(Students.name.like(f"%{student_name}%")).all()]
+        order_ids = [os.order_id for os in db.query(OrderStudent).filter(OrderStudent.student_id.in_(student_ids)).all()]
+        q = q.filter(Orders.id.in_(order_ids))
+    orders = q.order_by(Orders.create_time.desc()).all()
     return Result.success("请求成功", orders)
+
+
+@router.get("/exportTable")
+def export_table(
+    table: str = Query(...),
+    filename: Optional[str] = Query(None),
+    db: Session = Depends(get_db),
+):
+    model = EXPORTABLE_TABLES.get(table)
+    if model is None:
+        return Result.error(400, "不支持导出该数据表")
+    rows = db.query(model).all()
+    wb = Workbook()
+    ws = wb.active
+    ws.title = table
+    headers = [c.name for c in model.__table__.columns]
+    ws.append(headers)
+
+    def _cell(v):
+        if v is None:
+            return ""
+        if isinstance(v, datetime):
+            return str(v)
+        return v
+
+    for row in rows:
+        d = _model_to_dict(row)
+        ws.append([_cell(d[h]) for h in headers])
+
+    buf = io.BytesIO()
+    wb.save(buf)
+    name = filename or table
+    return Response(
+        content=buf.getvalue(),
+        media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        headers={"Content-Disposition": f'attachment; filename="{name}.xlsx"'},
+    )
 
 
 @router.get("/getOrdersMultiple", response_model=Result)
