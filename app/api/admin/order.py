@@ -1,5 +1,7 @@
 import io
+import os
 import uuid
+from pathlib import Path
 from datetime import datetime, timezone
 from typing import Optional
 from fastapi import APIRouter, Depends, Query, Response
@@ -417,7 +419,6 @@ def export_to_excel(
     wb.save(buf)
     buf.seek(0)
     name = filename or "export"
-    import os
     os.makedirs(Path(settings.file_storage_path) / "exports", exist_ok=True)
     file_path = Path(settings.file_storage_path) / "exports" / f"{name}.xlsx"
     with open(file_path, "wb") as f:
@@ -503,8 +504,6 @@ def get_orders_by_mobile(mobile: str, db: Session = Depends(get_db)):
 
 @router.get("/excel/{filename}")
 def download_excel(filename: str):
-    import os
-    from pathlib import Path
     os.makedirs(Path(settings.file_storage_path) / "exports", exist_ok=True)
     file_path = Path(settings.file_storage_path) / "exports" / f"{filename}.xlsx"
     if not file_path.exists():
@@ -514,8 +513,8 @@ def download_excel(filename: str):
             headers={"Content-Disposition": f'attachment; filename="{filename}.xlsx"'},
             status_code=200,
         )
-    import openpyxl
-    wb = openpyxl.load_workbook(str(file_path))
+    from openpyxl import load_workbook
+    wb = load_workbook(str(file_path))
     buf = io.BytesIO()
     wb.save(buf)
     buf.seek(0)
