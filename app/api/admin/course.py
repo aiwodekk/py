@@ -111,6 +111,7 @@ def add_rules(body: List[dict], db: Session = Depends(get_db)):
             departure_time=rule_data.get("departure_time"),
             price=rule_data.get("price", rule_data.get("individual_price", 0)),
             original_price=rule_data.get("original_price", rule_data.get("group_price", 0)),
+            registration_deadline=rule_data.get("registration_deadline", rule_data.get("registrationDeadline")),
         )
         db.add(rule)
     db.commit()

@@ -1,4 +1,4 @@
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, AliasChoices
 from typing import Optional, List
 from datetime import datetime
 
@@ -46,6 +46,9 @@ class CourseRuleCreate(BaseModel):
     departure_time: datetime
     price: float = Field(default=0, ge=0)
     original_price: float = Field(default=0, ge=0)
+    registration_deadline: Optional[datetime] = Field(
+        default=None, validation_alias=AliasChoices("registration_deadline", "registrationDeadline")
+    )
 
 
 class CourseRuleUpdate(BaseModel):
@@ -54,6 +57,9 @@ class CourseRuleUpdate(BaseModel):
     departure_time: Optional[datetime] = None
     price: Optional[float] = Field(default=None, ge=0)
     original_price: Optional[float] = Field(default=None, ge=0)
+    registration_deadline: Optional[datetime] = Field(
+        default=None, validation_alias=AliasChoices("registration_deadline", "registrationDeadline")
+    )
 
 
 class CourseRuleInfo(BaseModel):
@@ -63,6 +69,7 @@ class CourseRuleInfo(BaseModel):
     departure_time: datetime
     price: float
     original_price: float
+    registration_deadline: Optional[datetime] = None
 
     class Config:
         from_attributes = True
