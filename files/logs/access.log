@@ -316,3 +316,14 @@
 [2026-08-31 06:16:29] [INFO] [app.access] [request:ce388ba4c22f] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=22.2ms user=6
 [2026-08-31 06:16:29] [INFO] [app.access] [request:f2761a8bab4b] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
 [2026-08-31 06:16:29] [INFO] [app.access] [request:f2761a8bab4b] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=14.0ms user=6
+[2026-08-31 06:35:46] [INFO] [app] [request:-] [user:-] Application shutting down...
+[2026-08-31 06:35:50] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-31 06:35:50] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-31 06:35:50] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-31 06:35:50] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-08-31 06:35:55] [INFO] [app.access] [request:9832fe406f2b] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-08-31 06:35:55] [INFO] [app.access] [request:9832fe406f2b] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=27.3ms user=1
+[2026-08-31 06:36:02] [INFO] [app.access] [request:ed64f2dbcdb7] [user:-] REQ GET /api/stream/getDiscountPrice query={'courseId': '1', 'studentsNum': '2'} body=None client=172.19.0.1
+[2026-08-31 06:36:02] [INFO] [app.access] [request:ed64f2dbcdb7] [user:1] RES GET /api/stream/getDiscountPrice status=200 elapsed=8.2ms user=1
+[2026-08-31 06:36:02] [INFO] [app.access] [request:759a62f3676e] [user:-] REQ POST /api/basic/courses/1/rules query={} body=[{'course_id': 1, 'departure_location': '???', 'departure_time': '2026-09-01T08:00:00', 'price': 888.88, 'original_price': 999.99}] client=172.19.0.1
+[2026-08-31 06:36:02] [INFO] [app.access] [request:759a62f3676e] [user:1] RES POST /api/basic/courses/1/rules status=200 elapsed=55.0ms user=1

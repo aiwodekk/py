@@ -8,8 +8,8 @@ class OrderCreate(BaseModel):
     course_rule_id: int
     user_id: int
     departure_time: date
-    original_price: int
-    discount_price: int
+    original_price: float
+    discount_price: float
     num: int = 1
     on_off: int = 0
     course_picture: Optional[str] = None
@@ -49,8 +49,8 @@ class OrderInfo(BaseModel):
     course_rule_id: int
     user_id: int
     departure_time: datetime
-    original_price: int
-    discount_price: int
+    original_price: float
+    discount_price: float
     num: int
     status: int
     pay_method: Optional[int] = None

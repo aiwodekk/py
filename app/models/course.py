@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, DateTime, ForeignKey
+from sqlalchemy import Column, Integer, String, DateTime, Numeric, ForeignKey
 from sqlalchemy.sql import func
 from app.core.database import Base
 
@@ -30,8 +30,8 @@ class CourseRule(Base):
     course_id = Column(Integer, ForeignKey("course.id"), nullable=False, comment="课程id")
     departure_location = Column(String(50), nullable=False, comment="出发地")
     departure_time = Column(DateTime, nullable=False, comment="出发时间")
-    price = Column(Integer, nullable=False, comment="价格(分)")
-    original_price = Column(Integer, nullable=False, comment="原价(分)")
+    price = Column(Numeric(10, 2), nullable=False, comment="价格(元)")
+    original_price = Column(Numeric(10, 2), nullable=False, comment="原价(元)")
     create_time = Column(DateTime, server_default=func.now())
 
 

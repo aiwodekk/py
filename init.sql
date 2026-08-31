@@ -47,8 +47,8 @@ CREATE TABLE IF NOT EXISTS `course_rule` (
     `course_id` INT NOT NULL COMMENT '课程id',
     `departure_location` VARCHAR(50) NOT NULL COMMENT '出发地',
     `departure_time` DATETIME NOT NULL COMMENT '出发时间',
-    `price` INT NOT NULL COMMENT '价格(分)',
-    `original_price` INT NOT NULL COMMENT '原价(分)',
+    `price` DECIMAL(10,2) NOT NULL COMMENT '价格(元)',
+    `original_price` DECIMAL(10,2) NOT NULL COMMENT '原价(元)',
     `create_time` DATETIME DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (`course_id`) REFERENCES `course`(`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
@@ -116,8 +116,8 @@ CREATE TABLE IF NOT EXISTS `orders` (
     `course_rule_id` INT NOT NULL,
     `user_id` INT NOT NULL,
     `departure_time` DATETIME NOT NULL COMMENT '用户出发时间',
-    `original_price` INT NOT NULL COMMENT '原价(分)',
-    `discount_price` INT NOT NULL COMMENT '折扣价(分)',
+    `original_price` DECIMAL(10,2) NOT NULL COMMENT '原价(元)',
+    `discount_price` DECIMAL(10,2) NOT NULL COMMENT '折扣价(元)',
     `num` INT NOT NULL COMMENT '购买数量',
     `status` INT NOT NULL COMMENT '订单状态: 0-已取消 1-初始 2-未支付 3-成功 4-退款 5-其他',
     `pay_method` INT COMMENT '支付方式: 1-微信 2-支付宝',

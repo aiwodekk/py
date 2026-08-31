@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, DateTime, ForeignKey, BigInteger, Text
+from sqlalchemy import Column, Integer, String, DateTime, ForeignKey, BigInteger, Text, Numeric
 from sqlalchemy.sql import func
 from app.core.database import Base
 
@@ -12,8 +12,8 @@ class Orders(Base):
     course_rule_id = Column(Integer, ForeignKey("course_rule.id"), nullable=False)
     user_id = Column(Integer, ForeignKey("user.id"), nullable=False)
     departure_time = Column(DateTime, nullable=False, comment="用户出发时间")
-    original_price = Column(BigInteger, nullable=False, comment="原价(分)")
-    discount_price = Column(BigInteger, nullable=False, comment="折扣价(分)")
+    original_price = Column(Numeric(10, 2), nullable=False, comment="原价(元)")
+    discount_price = Column(Numeric(10, 2), nullable=False, comment="折扣价(元)")
     num = Column(Integer, nullable=False, comment="购买数量")
     status = Column(Integer, nullable=False, comment="订单状态: 0-已取消 1-初始 2-未支付 3-成功 4-退款 5-其他")
     pay_method = Column(Integer, comment="支付方式: 1-微信 2-支付宝")

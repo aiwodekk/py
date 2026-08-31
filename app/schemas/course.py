@@ -44,16 +44,16 @@ class CourseRuleCreate(BaseModel):
     course_id: int
     departure_location: str
     departure_time: datetime
-    price: int = Field(default=0, ge=0)
-    original_price: int = Field(default=0, ge=0)
+    price: float = Field(default=0, ge=0)
+    original_price: float = Field(default=0, ge=0)
 
 
 class CourseRuleUpdate(BaseModel):
     course_id: Optional[int] = None
     departure_location: Optional[str] = None
     departure_time: Optional[datetime] = None
-    price: Optional[int] = Field(default=None, ge=0)
-    original_price: Optional[int] = Field(default=None, ge=0)
+    price: Optional[float] = Field(default=None, ge=0)
+    original_price: Optional[float] = Field(default=None, ge=0)
 
 
 class CourseRuleInfo(BaseModel):
@@ -61,8 +61,8 @@ class CourseRuleInfo(BaseModel):
     course_id: int
     departure_location: str
     departure_time: datetime
-    price: int
-    original_price: int
+    price: float
+    original_price: float
 
     class Config:
         from_attributes = True
