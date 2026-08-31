@@ -6,11 +6,58 @@ from app.core.database import get_db
 from app.core.deps import get_current_user
 from app.core.config import get_settings
 from app.models.user import User
-from app.models.order import Orders
+from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guardian
+from app.core.security import aes_encrypt
 from app.schemas.common import Result
 
 router = APIRouter()
 settings = get_settings()
+
+
+STUDENT_FIELDS = (
+    "name", "gender", "height", "cloth", "birthday", "grade", "classes",
+    "minzu", "mobile", "id_type", "id_card", "health_status", "education", "discount", "allergy",
+)
+GUARDIAN_FIELDS = ("mobile", "name", "role", "id_type", "id_card")
+SENSITIVE_FIELDS = ("mobile", "id_card")
+
+
+def _pick(obj: dict, fields):
+    return {k: v for k, v in obj.items() if k in fields and v is not None}
+
+
+def _protect(data: dict) -> dict:
+    for key in SENSITIVE_FIELDS:
+        val = data.get(key)
+        if isinstance(val, str) and val:
+            data[key] = aes_encrypt(val)
+    return data
+
+
+def _save_students(db, order_id, students):
+    for row in students:
+        payload = _pick(row, STUDENT_FIELDS)
+        if not payload.get("name"):
+            continue
+        payload = _protect(payload)
+        student = Students(**payload)
+        db.add(student)
+        db.flush()
+        db.add(OrderStudent(order_id=order_id, student_id=student.id))
+    db.commit()
+
+
+def _save_guardians(db, order_id, guardians):
+    for row in guardians:
+        payload = _pick(row, GUARDIAN_FIELDS)
+        if not payload.get("mobile") and not payload.get("name"):
+            continue
+        payload = _protect(payload)
+        guardian = Guardian(**payload)
+        db.add(guardian)
+        db.flush()
+        db.add(OrderGuardian(order_id=order_id, guardian_id=guardian.id))
+    db.commit()
 
 
 @router.post("/prepay", response_model=Result)
@@ -40,6 +87,9 @@ def prepay(
     db.add(order)
     db.commit()
     db.refresh(order)
+
+    _save_students(db, order.id, body.get("students") or [])
+    _save_guardians(db, order.id, body.get("guardians") or [])
 
     if settings.TEST_PAYMENT:
         return Result.success("预支付成功", {
