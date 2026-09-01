@@ -100,9 +100,26 @@ def get_my_courses(
         if not course:
             continue
         first_rule = db.query(CourseRule).filter(CourseRule.course_id == cu.course_id).first()
-        if first_rule and first_rule.departure_time:
-            dt = first_rule.departure_time.replace(tzinfo=timezone.utc) if first_rule.departure_time.tzinfo is None else first_rule.departure_time
-            status = 1 if now < dt else 3
+
+        def _utc(dt):
+            if dt is None:
+                return None
+            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
+
+        start_dt = _utc(first_rule.start_time) if first_rule else None
+        end_dt = _utc(first_rule.end_time) if first_rule else None
+        if not start_dt:
+            start_dt = _utc(first_rule.departure_time) if first_rule else None
+
+        if start_dt and now < start_dt:
+            status = 1
+        elif end_dt and now > end_dt:
+            status = 2
+        elif start_dt:
+            status = 3
+        elif first_rule and first_rule.departure_time:
+            dep_dt = _utc(first_rule.departure_time)
+            status = 1 if now < dep_dt else 2
         else:
             status = 0
         result.append({
@@ -110,6 +127,8 @@ def get_my_courses(
             "name": course.name,
             "topic": course.topic,
             "departureTime": first_rule.departure_time if first_rule else None,
+            "startTime": first_rule.start_time if first_rule else None,
+            "endTime": first_rule.end_time if first_rule else None,
             "status": status,
         })
     return Result.success("查询成功", result)
