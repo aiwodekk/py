@@ -10,3 +10,6 @@ venv
 *.md
 .vscode
 .idea
+# 私钥/证书绝不进入镜像（用 docker-compose 只读挂载方式注入）
+app/cert/
+files/exports/
