@@ -1,6 +1,7 @@
 from contextlib import asynccontextmanager
 import logging
 from fastapi import FastAPI, Request
+from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import get_settings
 from app.core.logging import setup_logging
@@ -57,6 +58,14 @@ def create_app() -> FastAPI:
     app.add_middleware(PerformanceMiddleware)
     app.add_middleware(RequestLogMiddleware)
     app.add_middleware(ErrorLogMiddleware)
+
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=["*"],
+        allow_credentials=False,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
 
     app.add_exception_handler(AppError, app_error_handler)
     app.add_exception_handler(SQLAlchemyError, sqlalchemy_error_handler)

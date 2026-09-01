@@ -60,3 +60,4 @@ class CourseUser(Base):
     id = Column(Integer, primary_key=True, autoincrement=True)
     course_id = Column(Integer, ForeignKey("course.id"), nullable=False)
     user_id = Column(Integer, ForeignKey("user.id"), nullable=False)
+    status = Column(Integer, nullable=False, default=0, comment="参加状态: 0-已报名 1-已完成 2-取消")

@@ -77,6 +77,7 @@ CREATE TABLE IF NOT EXISTS `course_user` (
     `id` INT AUTO_INCREMENT PRIMARY KEY,
     `course_id` INT NOT NULL,
     `user_id` INT NOT NULL,
+    `status` INT NOT NULL DEFAULT 0 COMMENT '参加状态: 0-已报名 1-已完成 2-取消',
     FOREIGN KEY (`course_id`) REFERENCES `course`(`id`),
     FOREIGN KEY (`user_id`) REFERENCES `user`(`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

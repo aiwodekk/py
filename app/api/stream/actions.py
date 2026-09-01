@@ -283,7 +283,6 @@ def get_orders_by_mobile(
 
 @router.get("/actions/deleteMe", response_model=Result)
 def delete_me(
-    username: str = None,
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
 ):

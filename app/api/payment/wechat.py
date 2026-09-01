@@ -3,6 +3,7 @@ import logging
 from datetime import datetime, timezone
 from decimal import Decimal
 from fastapi import APIRouter, Depends, Request
+from fastapi.responses import JSONResponse
 from sqlalchemy.orm import Session
 from app.core.database import get_db
 from app.core.deps import get_current_user
@@ -161,10 +162,13 @@ def update_order_status(
 ):
     if current_user.role < 2:
         return Result.error(403, "权限不足")
-    pending = db.query(Orders).filter(Orders.status == 2).all()
-    for order in pending:
+    now = datetime.now(timezone.utc)
+    for order in db.query(Orders).filter(Orders.status == 2).yield_per(100):
         if order.create_time:
-            elapsed = (datetime.now(timezone.utc) - order.create_time.replace(tzinfo=timezone.utc)).total_seconds()
+            create_time = order.create_time
+            if create_time.tzinfo is None:
+                create_time = create_time.replace(tzinfo=timezone.utc)
+            elapsed = (now - create_time).total_seconds()
             if elapsed > 1800:
                 order.status = 0
     db.commit()
@@ -176,12 +180,16 @@ def update_all_order_status(
     db: Session = Depends(get_db),
     current_user: User = Depends(get_current_user),
 ):
+    """将超过30分钟仍未支付的订单批量设为取消。与 /update 逻辑一致，保留以兼容管理端前端。"""
     if current_user.role < 2:
         return Result.error(403, "权限不足")
-    pending = db.query(Orders).filter(Orders.status == 2).all()
-    for order in pending:
+    now = datetime.now(timezone.utc)
+    for order in db.query(Orders).filter(Orders.status == 2).yield_per(100):
         if order.create_time:
-            elapsed = (datetime.now(timezone.utc) - order.create_time.replace(tzinfo=timezone.utc)).total_seconds()
+            create_time = order.create_time
+            if create_time.tzinfo is None:
+                create_time = create_time.replace(tzinfo=timezone.utc)
+            elapsed = (now - create_time).total_seconds()
             if elapsed > 1800:
                 order.status = 0
     db.commit()
@@ -346,6 +354,11 @@ def alipay_notify(body: dict, db: Session = Depends(get_db)):
         return "failure"
 
 
+def _notify_json(code: str, message: str) -> JSONResponse:
+    """微信支付回调要求返回 application/json 格式。"""
+    return JSONResponse(content={"code": code, "message": message})
+
+
 async def wechat_notify(request: Request, db: Session = Depends(get_db)):
     """微信支付回调处理（注册在 /api/pay/notify/wxpay，与 .env WXPAY_NOTIFY_URL 一致）。"""
     try:
@@ -356,25 +369,25 @@ async def wechat_notify(request: Request, db: Session = Depends(get_db)):
         order_code = transaction.get("out_trade_no")
         trade_state = transaction.get("trade_state")
         if not order_code:
-            return {"code": "FAIL", "message": "缺少订单号"}
+            return _notify_json("FAIL", "缺少订单号")
         order = db.query(Orders).filter(Orders.code == order_code).first()
         if not order:
-            return {"code": "FAIL", "message": "订单不存在"}
+            return _notify_json("FAIL", "订单不存在")
         if trade_state == "SUCCESS":
             total_fen = (transaction.get("amount") or {}).get("total", 0)
             total_yuan = _fen_to_yuan(total_fen)
             if not _amounts_match(total_yuan, order.discount_price):
                 logger.error("微信支付金额与订单金额不一致 order=%s paid=%s expected=%s",
                              order_code, total_yuan, order.discount_price)
-                return {"code": "FAIL", "message": "金额不一致"}
+                return _notify_json("FAIL", "金额不一致")
             if order.status not in (3,):
                 order.status = 3
                 order.pay_method = 1
                 order.pay_time = datetime.now(timezone.utc)
                 order.discount_price = total_yuan
             db.commit()
-            return {"code": "SUCCESS", "message": "成功"}
-        return {"code": "SUCCESS", "message": "成功"}
+            return _notify_json("SUCCESS", "成功")
+        return _notify_json("SUCCESS", "成功")
     except Exception:
         logger.exception("微信支付回调处理失败")
-        return {"code": "FAIL", "message": "处理失败"}
+        return _notify_json("FAIL", "处理失败")

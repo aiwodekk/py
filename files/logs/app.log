@@ -4566,3 +4566,9 @@ dy=None client=172.19.0.1
 [2026-09-01 06:37:02] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
 [2026-09-01 06:37:02] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
 [2026-09-01 06:37:02] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-01 07:04:10] [INFO] [app.access] [request:cc35e9f13929] [user:-] REQ GET /api/stream/normal/information query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-01 07:04:10] [INFO] [app.access] [request:cc35e9f13929] [user:6] RES GET /api/stream/normal/information status=200 elapsed=44.6ms user=6
+[2026-09-01 07:04:13] [INFO] [app.access] [request:4be33bfc5d42] [user:-] REQ GET /api/stream/normal/courses/1 query={} body=None client=172.19.0.1
+[2026-09-01 07:04:13] [INFO] [app.access] [request:4be33bfc5d42] [user:6] RES GET /api/stream/normal/courses/1 status=200 elapsed=18.0ms user=6
+[2026-09-01 07:04:13] [INFO] [app.access] [request:04e956ad80ee] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-01 07:04:13] [INFO] [app.access] [request:04e956ad80ee] [user:6] RES GET /api/info/isLikeCourse status=200 elapsed=13.7ms user=6
