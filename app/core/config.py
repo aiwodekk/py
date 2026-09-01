@@ -25,6 +25,8 @@ class Settings(BaseSettings):
     WXPAY_MERCHANT_ID: str = ""
     WXPAY_API_V3_KEY: str = ""
     WXPAY_NOTIFY_URL: str = ""
+    WXPAY_SERIAL_NO: str = ""
+    WXPAY_PRIVATE_KEY_PATH: str = "app/cert/wechat/apiclient_key.pem"
 
     # Alipay
     ALIPAY_APP_ID: str = ""

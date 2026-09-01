@@ -1,6 +1,8 @@
 import uuid
+import logging
 from datetime import datetime, timezone
-from fastapi import APIRouter, Depends
+from decimal import Decimal
+from fastapi import APIRouter, Depends, Request
 from sqlalchemy.orm import Session
 from app.core.database import get_db
 from app.core.deps import get_current_user
@@ -8,8 +10,11 @@ from app.core.config import get_settings
 from app.models.user import User
 from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guardian
 from app.core.security import aes_encrypt
-from app.models.course import CourseRule
+from app.models.course import Course, CourseRule
 from app.schemas.common import Result
+from app.services.payment.wechat_v3 import WeChatPayV3, _fen_to_yuan, _amounts_match
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter()
 settings = get_settings()
@@ -99,14 +104,6 @@ def prepay(
     _save_students(db, order.id, body.get("students") or [])
     _save_guardians(db, order.id, body.get("guardians") or [])
 
-    if settings.TEST_PAYMENT:
-        return Result.success("预支付成功", {
-            "prepay_id": "mock_prepay_id",
-            "nonce_str": uuid.uuid4().hex,
-            "time_stamp": str(int(datetime.now().timestamp())),
-            "sign": "mock_sign",
-            "order_code": code,
-        })
     return Result.success("订单已创建", {"order_code": code})
 
 
@@ -121,31 +118,40 @@ def wechat_prepay(
         return Result.error(404, "订单不存在")
     if order.user_id != current_user.id:
         return Result.error(403, "权限不足")
+    if order.status not in (1, 2):
+        return Result.error(400, "订单状态不允许发起支付，请重新下单")
+
     if settings.TEST_PAYMENT:
         return Result.success("预支付成功", {
-            "prepay_id": "mock_prepay_id",
-            "nonce_str": uuid.uuid4().hex,
-            "time_stamp": str(int(datetime.now().timestamp())),
-            "sign": "mock_sign",
+            "appId": settings.WXPAY_APP_ID,
+            "timeStamp": str(int(datetime.now().timestamp())),
+            "nonceStr": uuid.uuid4().hex,
+            "package": "prepay_id=mock_prepay_id",
+            "signType": "RSA",
+            "paySign": "mock_sign",
+            "order_code": order_code,
         })
-    return Result.error(400, "支付功能未开启")
 
+    if not current_user.openid:
+        return Result.error(400, "缺少用户微信 openid，请先登录")
 
-@router.post("/wechat/notify", response_model=Result)
-def wechat_notify(body: dict, db: Session = Depends(get_db)):
-    order_code = body.get("out_trade_no")
-    if not order_code:
-        return Result.error(400, "缺少订单号")
-    order = db.query(Orders).filter(Orders.code == order_code).first()
-    if not order:
-        return Result.not_found()
-    if order.status not in (1, 2):
-        return Result.error(400, "订单状态不允许多次支付")
-    order.status = 3
-    order.pay_method = 1
-    order.pay_time = datetime.now(timezone.utc)
-    db.commit()
-    return Result.success("处理成功")
+    course = db.query(Course).filter(Course.id == order.course_id).first()
+    description = course.name if course else f"研学订单-{order.code}"
+
+    try:
+        pay = WeChatPayV3()
+        prepay_id = pay.jsapi_prepay(
+            out_trade_no=order.code,
+            description=description,
+            amount_yuan=order.discount_price,
+            openid=current_user.openid,
+        )
+        payment = pay.build_request_payment(prepay_id)
+        payment["order_code"] = order_code
+        return Result.success("预支付成功", payment)
+    except Exception as e:
+        logger.exception("发起微信支付失败 order=%s", order.code)
+        return Result.error(500, "发起微信支付失败")
 
 
 @router.get("/update", response_model=Result)
@@ -182,6 +188,37 @@ def update_all_order_status(
     return Result.success("更新成功")
 
 
+@router.get("/query", response_model=Result)
+def query_order(
+    order_code: str,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    order = db.query(Orders).filter(Orders.code == order_code).first()
+    if not order:
+        return Result.error(404, "订单不存在")
+    if order.user_id != current_user.id:
+        return Result.error(403, "权限不足")
+    try:
+        pay = WeChatPayV3()
+        tx = pay.query_order(order_code)
+        state = tx.get("trade_state")
+        if state == "SUCCESS" and order.status != 3:
+            total_fen = (tx.get("amount") or {}).get("total", 0)
+            total_yuan = _fen_to_yuan(total_fen)
+            if not _amounts_match(total_yuan, order.discount_price):
+                return Result.error(400, "支付金额与订单金额不一致")
+            order.status = 3
+            order.pay_method = 1
+            order.pay_time = datetime.now(timezone.utc)
+            order.discount_price = total_yuan
+            db.commit()
+        return Result.success("查询成功", {"trade_state": state, "order_code": order_code, "status": order.status})
+    except Exception as e:
+        logger.exception("查询支付状态失败 order=%s", order_code)
+        return Result.error(500, "查询支付状态失败")
+
+
 @router.get("/close", response_model=Result)
 def close_order(
     code: str,
@@ -193,6 +230,12 @@ def close_order(
         return Result.not_found()
     if order.user_id != current_user.id and current_user.role < 2:
         return Result.error(403, "权限不足")
+    try:
+        pay = WeChatPayV3()
+        if order.status == 2 and not settings.TEST_PAYMENT:
+            pay.close_order(code)
+    except Exception:
+        pass
     order.status = 0
     db.commit()
     return Result.success("关闭成功")
@@ -218,6 +261,41 @@ def refund_request(
     order.refund_time = datetime.now(timezone.utc)
     db.commit()
     return Result.success("退款申请已提交")
+
+
+@router.post("/refund", response_model=Result)
+def do_refund(
+    body: dict,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    if current_user.role < 2:
+        return Result.error(403, "权限不足")
+    order_code = body.get("code")
+    reason = body.get("reason", "已通过客服申请退款")
+    order = db.query(Orders).filter(Orders.code == order_code).first()
+    if not order:
+        return Result.not_found()
+    if order.status != 3:
+        return Result.error(400, "仅已支付订单可退款")
+    refund_code = f"RF{uuid.uuid4().hex[:16].upper()}"
+    try:
+        pay = WeChatPayV3()
+        refund = pay.refund(
+            out_trade_no=order.code,
+            out_refund_no=refund_code,
+            total_yuan=order.discount_price,
+            refund_yuan=order.discount_price,
+            reason=reason,
+        )
+        order.status = 4
+        order.comment = reason
+        order.refund_time = datetime.now(timezone.utc)
+        db.commit()
+        return Result.success("退款已发起", {"refund_code": refund_code})
+    except Exception as e:
+        logger.exception("发起退款失败 order=%s", order.code)
+        return Result.error(500, "退款失败")
 
 
 @router.get("/refund/order", response_model=Result)
@@ -266,3 +344,37 @@ def alipay_notify(body: dict, db: Session = Depends(get_db)):
         return "success"
     except Exception:
         return "failure"
+
+
+async def wechat_notify(request: Request, db: Session = Depends(get_db)):
+    """微信支付回调处理（注册在 /api/pay/notify/wxpay，与 .env WXPAY_NOTIFY_URL 一致）。"""
+    try:
+        body = (await request.body()).decode("utf-8")
+        headers = {k: v for k, v in request.headers.items()}
+        pay = WeChatPayV3()
+        transaction = pay.verify_and_decrypt(headers, body)
+        order_code = transaction.get("out_trade_no")
+        trade_state = transaction.get("trade_state")
+        if not order_code:
+            return {"code": "FAIL", "message": "缺少订单号"}
+        order = db.query(Orders).filter(Orders.code == order_code).first()
+        if not order:
+            return {"code": "FAIL", "message": "订单不存在"}
+        if trade_state == "SUCCESS":
+            total_fen = (transaction.get("amount") or {}).get("total", 0)
+            total_yuan = _fen_to_yuan(total_fen)
+            if not _amounts_match(total_yuan, order.discount_price):
+                logger.error("微信支付金额与订单金额不一致 order=%s paid=%s expected=%s",
+                             order_code, total_yuan, order.discount_price)
+                return {"code": "FAIL", "message": "金额不一致"}
+            if order.status not in (3,):
+                order.status = 3
+                order.pay_method = 1
+                order.pay_time = datetime.now(timezone.utc)
+                order.discount_price = total_yuan
+            db.commit()
+            return {"code": "SUCCESS", "message": "成功"}
+        return {"code": "SUCCESS", "message": "成功"}
+    except Exception:
+        logger.exception("微信支付回调处理失败")
+        return {"code": "FAIL", "message": "处理失败"}

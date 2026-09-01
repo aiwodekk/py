@@ -1,4 +1,5 @@
 from contextlib import asynccontextmanager
+import logging
 from fastapi import FastAPI, Request
 
 from app.core.config import get_settings
@@ -18,15 +19,29 @@ from app.api.admin import monitor as admin_monitor
 from app.api.stream import normal, file, actions, other
 from app.api.payment import wechat
 
+logger = logging.getLogger(__name__)
 settings = get_settings()
-logger = setup_logging()
+setup_logging()
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     logger.info("Application starting... version=%s", "0.2.0")
+    _validate_wxpay_config()
     yield
     logger.info("Application shutting down...")
+
+
+def _validate_wxpay_config():
+    """小程序登录 appid 与微信支付 appid 必须一致，否则 JSAPI 支付会失败。"""
+    if (settings.WXPAY_APP_ID and settings.WXPAY_MERCHANT_ID
+            and settings.WX_APPID and settings.WXPAY_APP_ID != settings.WX_APPID):
+        logger.warning(
+            "微信支付 appid(%s) 与小程序登录 appid(%s) 不一致，JSAPI 支付将可能失败，请检查 .env 配置",
+            settings.WXPAY_APP_ID, settings.WX_APPID,
+        )
+    if not settings.TEST_PAYMENT and settings.WXPAY_MERCHANT_ID and not settings.WXPAY_SERIAL_NO:
+        logger.warning("缺少 WXPAY_SERIAL_NO 配置，微信支付将无法发起")
 
 
 def create_app() -> FastAPI:
@@ -69,6 +84,9 @@ def create_app() -> FastAPI:
 
     # Payment routes
     app.include_router(wechat.router, prefix="/api/payment", tags=["支付"])
+
+    # WeChat Pay 回调路径(与 .env WXPAY_NOTIFY_URL 保持一致)
+    app.add_api_route("/api/pay/notify/wxpay", wechat.wechat_notify, methods=["POST"], tags=["支付"])
 
     # Static file serving for uploaded images
     file.mount_static(app)
