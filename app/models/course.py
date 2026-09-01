@@ -33,6 +33,8 @@ class CourseRule(Base):
     price = Column(Numeric(10, 2), nullable=False, comment="价格(元)")
     original_price = Column(Numeric(10, 2), nullable=False, comment="原价(元)")
     registration_deadline = Column(DateTime, nullable=True, comment="报名截止时间")
+    start_time = Column(DateTime, nullable=True, comment="课程开始时间")
+    end_time = Column(DateTime, nullable=True, comment="课程结束时间")
     create_time = Column(DateTime, server_default=func.now())
 
 

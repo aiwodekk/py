@@ -64,6 +64,8 @@ def upgrade() -> None:
         sa.Column("price", sa.Numeric(10, 2), nullable=False, comment="价格(元)"),
         sa.Column("original_price", sa.Numeric(10, 2), nullable=False, comment="原价(元)"),
         sa.Column("registration_deadline", sa.DateTime(), nullable=True, comment="报名截止时间"),
+        sa.Column("start_time", sa.DateTime(), nullable=True, comment="课程开始时间"),
+        sa.Column("end_time", sa.DateTime(), nullable=True, comment="课程结束时间"),
         sa.Column("create_time", sa.DateTime(), server_default=sa.func.now()),
         sa.PrimaryKeyConstraint("id"),
         sa.ForeignKeyConstraint(["course_id"], ["course.id"]),

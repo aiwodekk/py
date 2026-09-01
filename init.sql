@@ -50,6 +50,8 @@ CREATE TABLE IF NOT EXISTS `course_rule` (
     `price` DECIMAL(10,2) NOT NULL COMMENT '价格(元)',
     `original_price` DECIMAL(10,2) NOT NULL COMMENT '原价(元)',
     `registration_deadline` DATETIME NULL COMMENT '报名截止时间',
+    `start_time` DATETIME NULL COMMENT '课程开始时间',
+    `end_time` DATETIME NULL COMMENT '课程结束时间',
     `create_time` DATETIME DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (`course_id`) REFERENCES `course`(`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

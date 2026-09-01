@@ -49,6 +49,12 @@ class CourseRuleCreate(BaseModel):
     registration_deadline: Optional[datetime] = Field(
         default=None, validation_alias=AliasChoices("registration_deadline", "registrationDeadline")
     )
+    start_time: Optional[datetime] = Field(
+        default=None, validation_alias=AliasChoices("start_time", "startTime")
+    )
+    end_time: Optional[datetime] = Field(
+        default=None, validation_alias=AliasChoices("end_time", "endTime")
+    )
 
 
 class CourseRuleUpdate(BaseModel):
@@ -60,6 +66,12 @@ class CourseRuleUpdate(BaseModel):
     registration_deadline: Optional[datetime] = Field(
         default=None, validation_alias=AliasChoices("registration_deadline", "registrationDeadline")
     )
+    start_time: Optional[datetime] = Field(
+        default=None, validation_alias=AliasChoices("start_time", "startTime")
+    )
+    end_time: Optional[datetime] = Field(
+        default=None, validation_alias=AliasChoices("end_time", "endTime")
+    )
 
 
 class CourseRuleInfo(BaseModel):
@@ -70,6 +82,8 @@ class CourseRuleInfo(BaseModel):
     price: float
     original_price: float
     registration_deadline: Optional[datetime] = None
+    start_time: Optional[datetime] = None
+    end_time: Optional[datetime] = None
 
     class Config:
         from_attributes = True
