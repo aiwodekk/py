@@ -151,24 +151,3 @@ def delete_user_by_id_or_username(
     db.delete(user)
     db.commit()
     return Result.success("删除成功")
-
-
-@router.post("/getPhoneNumber", response_model=Result)
-def get_phone_number(body: dict):
-    code = body.get("code")
-    if not code:
-        return Result.error(400, "参数缺失")
-    try:
-        token_url = (
-            f"https://api.weixin.qq.com/cgi-bin/token"
-            f"?grant_type=client_credential&appid={settings.WX_APPID}&secret={settings.WX_APP_SECRET}"
-        )
-        token_resp = httpx.get(token_url, timeout=10)
-        token_data = token_resp.json()
-        if "access_token" not in token_data:
-            return Result.error(400, "获取access_token失败")
-        phone_url = f"https://api.weixin.qq.com/wxa/business/getuserphonenumber?access_token={token_data['access_token']}"
-        phone_resp = httpx.post(phone_url, json={"code": code}, timeout=10)
-        return Result.success("查询成功", phone_resp.json())
-    except Exception as e:
-        return Result.error(500, f"请求失败: {str(e)}")

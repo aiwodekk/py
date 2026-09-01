@@ -8,6 +8,7 @@ from app.core.config import get_settings
 from app.models.user import User
 from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guardian
 from app.core.security import aes_encrypt
+from app.models.course import CourseRule
 from app.schemas.common import Result
 
 router = APIRouter()
@@ -70,6 +71,13 @@ def prepay(
     course_rule_id = body.get("course_rule_id")
     if not course_id or not course_rule_id:
         return Result.error(400, "参数缺失")
+    rule = db.query(CourseRule).filter(CourseRule.id == course_rule_id).first()
+    if rule and rule.registration_deadline:
+        deadline = rule.registration_deadline
+        if deadline.tzinfo is None:
+            deadline = deadline.replace(tzinfo=timezone.utc)
+        if datetime.now(timezone.utc) > deadline:
+            return Result.error(400, "该班期已超过报名截止时间，无法报名")
     code = f"ORD{uuid.uuid4().hex[:16].upper()}"
     order = Orders(
         code=code,

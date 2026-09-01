@@ -349,3 +349,29 @@ def update_user_mobile(
     current_user.mobile = aes_encrypt(mobile)
     db.commit()
     return Result.success("更新成功")
+
+
+@router.post("/actions/getPhoneNumber", response_model=Result)
+def get_phone_number(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+):
+    from app.core.config import get_settings
+    settings = get_settings()
+    code = body.get("code")
+    if not code:
+        return Result.error(400, "参数缺失")
+    try:
+        token_url = (
+            f"https://api.weixin.qq.com/cgi-bin/token"
+            f"?grant_type=client_credential&appid={settings.WX_APPID}&secret={settings.WX_APP_SECRET}"
+        )
+        token_resp = httpx.get(token_url, timeout=10)
+        token_data = token_resp.json()
+        if "access_token" not in token_data:
+            return Result.error(400, "获取access_token失败")
+        phone_url = f"https://api.weixin.qq.com/wxa/business/getuserphonenumber?access_token={token_data['access_token']}"
+        phone_resp = httpx.post(phone_url, json={"code": code}, timeout=10)
+        return Result.success("查询成功", phone_resp.json())
+    except Exception as e:
+        return Result.error(500, f"请求失败: {str(e)}")
