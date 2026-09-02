@@ -1,5 +1,6 @@
 import hashlib
 import pathlib
+import posixpath
 from typing import Optional
 
 from app.core.config import get_settings
@@ -48,10 +49,14 @@ def store_file(file_bytes: bytes, original_filename: str) -> str:
 
 
 def get_file_path(filename: str) -> Optional[pathlib.Path]:
-    if not filename or "/" in filename or "\\" in filename or ".." in filename:
+    """前端可能传入 `/files/xxx`、`files/xxx` 或纯 `xxx`，统一取 basename 再查找。"""
+    if not filename:
+        return None
+    name = posixpath.basename(filename.replace("\\", "/"))
+    if not name or name in (".", ".."):
         return None
     storage_dir = _ensure_storage_dir()
-    path = storage_dir / filename
+    path = storage_dir / name
     if path.exists() and path.is_file():
         return path
     return None
