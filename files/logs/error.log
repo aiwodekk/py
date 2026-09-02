@@ -293,3 +293,9 @@ FROM course_user
 WHERE course_user.user_id = %(user_id_1)s]
 [parameters: {'user_id_1': 2}]
 (Background on this error at: https://sqlalche.me/e/20/e3q8) path=/api/info/course
+[2026-09-02 02:55:04] [ERROR] [app.error_handler] [request:2d922723742b] [user:-] Database error: (pymysql.err.OperationalError) (1054, "Unknown column 'course_user.status' in 'field list'")
+[SQL: SELECT course_user.id AS course_user_id, course_user.course_id AS course_user_course_id, course_user.user_id AS course_user_user_id, course_user.status AS course_user_status 
+FROM course_user 
+WHERE course_user.user_id = %(user_id_1)s]
+[parameters: {'user_id_1': 2}]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) path=/api/info/course
