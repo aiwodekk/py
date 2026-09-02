@@ -1429,3 +1429,986 @@ dy=None client=172.19.0.1
 [2026-09-02 03:20:27] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
 [2026-09-02 03:20:27] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
 [2026-09-02 03:20:27] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:21:20] [INFO] [app.access] [request:a3f4d219876e] [user:-] REQ GET /api/stream/normal/courses/1 query={} body=None client=172.19.0.1
+[2026-09-02 03:21:20] [INFO] [app.access] [request:a3f4d219876e] [user:2] RES GET /api/stream/normal/courses/1 status=200 elapsed=23.4ms user=2
+[2026-09-02 03:21:20] [INFO] [app.access] [request:6a8b6c99acef] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 03:21:20] [INFO] [app.access] [request:6a8b6c99acef] [user:2] RES GET /api/info/isLikeCourse status=200 elapsed=10.5ms user=2
+[2026-09-02 03:21:20] [INFO] [app.access] [request:7265617614ac] [user:-] REQ GET /api/stream/getImage query={'url': '/files/1157cd60d1bf91c8e8169e9378db7b65'} body=None client=172.19.0.1
+[2026-09-02 03:21:20] [INFO] [app.access] [request:5354a2a9b19d] [user:-] REQ GET /api/stream/getImage query={'url': '/files/f8c9042233abbf5a52013a923ff18b8f'} body=None client=172.19.0.1
+[2026-09-02 03:21:20] [INFO] [app.access] [request:6a8d89fadabc] [user:-] REQ GET /api/stream/getImage query={'url': '/files/2bf40aad659eeec76493cde221761d2c'} body=None client=172.19.0.1
+[2026-09-02 03:21:20] [INFO] [app.access] [request:a92b991bb2ca] [user:-] REQ GET /api/stream/getImage query={'url': '/files/98a55287dfdd73649c31c2349ca36fcc'} body=None client=172.19.0.1
+[2026-09-02 03:21:20] [INFO] [app.access] [request:7265617614ac] [user:-] RES GET /api/stream/getImage status=200 elapsed=9.5ms user=-
+[2026-09-02 03:21:20] [INFO] [app.access] [request:6a8d89fadabc] [user:-] RES GET /api/stream/getImage status=200 elapsed=7.2ms user=-
+[2026-09-02 03:21:20] [INFO] [app.access] [request:a92b991bb2ca] [user:-] RES GET /api/stream/getImage status=200 elapsed=8.8ms user=-
+[2026-09-02 03:21:21] [INFO] [app.access] [request:67452387b79b] [user:-] REQ GET /api/stream/getImage query={'url': '/files/1157cd60d1bf91c8e8169e9378db7b65'} body=None client=172.19.0.1
+[2026-09-02 03:21:21] [INFO] [app.access] [request:6ff3731de966] [user:-] REQ GET /api/stream/getImage query={'url': '/files/f8c9042233abbf5a52013a923ff18b8f'} body=None client=172.19.0.1
+[2026-09-02 03:21:21] [INFO] [app.access] [request:6559d257ec50] [user:-] REQ GET /api/stream/getImage query={'url': '/files/98a55287dfdd73649c31c2349ca36fcc'} body=None client=172.19.0.1
+[2026-09-02 03:21:21] [INFO] [app.access] [request:76d8d2896105] [user:-] REQ GET /api/stream/getImage query={'url': '/files/2bf40aad659eeec76493cde221761d2c'} body=None client=172.19.0.1
+[2026-09-02 03:21:21] [INFO] [app.access] [request:67452387b79b] [user:-] RES GET /api/stream/getImage status=200 elapsed=51.9ms user=-
+[2026-09-02 03:21:21] [INFO] [app.access] [request:6ff3731de966] [user:-] RES GET /api/stream/getImage status=200 elapsed=24.4ms user=-
+[2026-09-02 03:21:21] [INFO] [app.access] [request:76d8d2896105] [user:-] RES GET /api/stream/getImage status=200 elapsed=13.3ms user=-
+[2026-09-02 03:22:49] [INFO] [app.access] [request:8fba03fe3b49] [user:-] REQ POST /api/payment/prepay query={} body={'course_id': 1, 'course_rule_id': 1, 'departure_time': '2026-02-15T08:00:00', 'original_price': 0.02, 'discount_price': 0.02, 'num': 2, 'on_off': 0, 'personal_school': 0, 'students': [{'name': '1', 'gender': 2, 'height': 150, 'cloth': '110', 'education': '1', 'grade': '一年级', 'classes': '', 'mobile': '15632363321', 'id_card': '123242200001452525', 'allergy': '无', 'health_status': 2, 'health_desc': '1212'}, {'name': '2', 'gender': 1, 'height': 120, 'cloth': '110', 'education': '2', 'grade': '一年级', 'classes': '', 'mobile': '15632136312', 'id_card': '123242200001452525', 'allergy': '无', 'health_status': 1, 'health_desc': ''}], 'guardians': [{'name': '2', 'mobile': '15632393312', 'id_card': '123242200001452525', 'role': 1}]} client=172.19.0.1
+[2026-09-02 03:22:49] [INFO] [app.access] [request:8fba03fe3b49] [user:2] RES POST /api/payment/prepay status=200 elapsed=80.1ms user=2
+[2026-09-02 03:22:49] [INFO] [app.access] [request:892125ed41f3] [user:-] REQ GET /api/payment/wechat/prepay query={'order_code': 'ORD810BACC4EC6748C1'} body=None client=172.19.0.1
+[2026-09-02 03:22:49] [INFO] [app.access] [request:892125ed41f3] [user:2] RES GET /api/payment/wechat/prepay status=200 elapsed=12.2ms user=2
+[2026-09-02 03:22:52] [INFO] [app.access] [request:d39fa497da20] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:d39fa497da20] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=11.3ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:c166f3818f8d] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:4a1112c937dc] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:c166f3818f8d] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=10.6ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:4a1112c937dc] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=33.7ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:3492fd7b43e6] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:3492fd7b43e6] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=8.7ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:555d8fc4498c] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:ee399b9c2588] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=7.9ms user=1
+
+[2026-09-02 03:22:52] [INFO] [app.access] [request:9c368f64ff89] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:d2c8c857b161] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=9.0ms user=1
+
+[2026-09-02 03:22:52] [INFO] [app.access] [request:c847b8abb36f] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:c847b8abb36f] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=6.9ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:30fa32d60038] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:8ea017492bc7] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=8.6ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:30fa32d60038] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=9.1ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:a226b9ae8d92] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:08cca3edd2fa] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:a226b9ae8d92] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=14.3ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:08cca3edd2fa] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=16.9ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:2d61a85b215c] [user:-] REQ GET /api/basic/orders/ORD2026000030/students query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:344a1887eeaf] [user:-] REQ GET /api/basic/orders/ORD2026000030/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:2d61a85b215c] [user:1] RES GET /api/basic/orders/ORD2026000030/students status=200 elapsed=11.6ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:344a1887eeaf] [user:1] RES GET /api/basic/orders/ORD2026000030/guardians status=200 elapsed=16.5ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:29991503ae5d] [user:-] REQ GET /api/basic/orders/ORD2026000011/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:29991503ae5d] [user:1] RES GET /api/basic/orders/ORD2026000011/guardians status=200 elapsed=7.2ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:bf9bc42060e1] [user:-] REQ GET /api/basic/orders/ORD2026000018/students query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:4a2fb2204d51] [user:-] REQ GET /api/basic/orders/ORD2026000018/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:bf9bc42060e1] [user:1] RES GET /api/basic/orders/ORD2026000018/students status=200 elapsed=16.0ms user=1
+[2026-09-02 03:22:52] [INFO] [app.access] [request:4a2fb2204d51] [user:1] RES GET /api/basic/orders/ORD2026000018/guardians status=200 elapsed=16.8ms user=1
+[2026-09-02 03:23:19] [INFO] [app.access] [request:f0392198cfbe] [user:-] REQ GET /api/basic/orders/exportToExcel query={'filename': 'totalorders'} body=None client=172.19.0.1
+[2026-09-02 03:23:19] [INFO] [app.access] [request:f0392198cfbe] [user:1] RES GET /api/basic/orders/exportToExcel status=200 elapsed=65.8ms user=1
+[2026-09-02 03:24:35] [INFO] [app.access] [request:4d3437d30d3f] [user:-] REQ POST /api/basic/orders/offlineEntry query={} body={'num': 1, 'personal_school': 0} client=172.19.0.1
+[2026-09-02 03:24:35] [ERROR] [app.middleware] [request:4d3437d30d3f] [user:1] Unhandled exception: 'course_id' path=/api/basic/orders/offlineEntry traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/fastapi/routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/admin/order.py", line 308, in offline_entry
+    course_id=body["course_id"],
+              ~~~~^^^^^^^^^^^^^
+KeyError: 'course_id'
+
+[2026-09-02 03:30:22] [INFO] [app.access] [request:bb3ff7bc693d] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:bb3ff7bc693d] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=23.8ms user=1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:f8aa0a6b5c91] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:91e4a18e3a44] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:f8aa0a6b5c91] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=9.5ms user=1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:91e4a18e3a44] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=16.3ms user=1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:c125b148df12] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:7de5fa8eada9] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:c125b148df12] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=8.3ms user=1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:7de5fa8eada9] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=42.5ms user=1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:ed84bb4403fa] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:ed84bb4403fa] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=7.2ms user=1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:6cfaea1a2cb0] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:6cfaea1a2cb0] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=7.5ms user=1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:8d900dd9baa5] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:b0e773c76cba] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:8d900dd9baa5] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=13.2ms user=1
+[2026-09-02 03:30:22] [INFO] [app.access] [request:b0e773c76cba] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=14.0ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:7f7a35740296] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:bf2344360158] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:bf2344360158] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=12.3ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:7f7a35740296] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=16.5ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:5fcb82e41bcc] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:b13857c91368] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:5fcb82e41bcc] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=13.3ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:b13857c91368] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=14.1ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:5a8af49dae38] [user:-] REQ GET /api/basic/orders/ORD2026000030/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:23] [INFO] [app.access] [request:aabf6f61ddd6] [user:1] RES GET /api/basic/orders/ORD2026000030/guardians status=200 elapsed=9.9ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:bd347f06f62c] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:a7172cf2fbe7] [user:-] REQ GET /api/basic/orders/ORD2026000011/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:a7172cf2fbe7] [user:1] RES GET /api/basic/orders/ORD2026000011/guardians status=200 elapsed=11.0ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:bd347f06f62c] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=15.4ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:fdca49125fb1] [user:-] REQ GET /api/basic/orders/ORD2026000018/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:16e456c24017] [user:-] REQ GET /api/basic/orders/ORD2026000018/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:16e456c24017] [user:1] RES GET /api/basic/orders/ORD2026000018/guardians status=200 elapsed=11.5ms user=1
+[2026-09-02 03:30:23] [INFO] [app.access] [request:fdca49125fb1] [user:1] RES GET /api/basic/orders/ORD2026000018/students status=200 elapsed=16.0ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:b7d01eeed83a] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:b7d01eeed83a] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=10.3ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:38b4b6cd0236] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:045158ba05b7] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:38b4b6cd0236] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=10.7ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:045158ba05b7] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=12.7ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:ddfbab5b2ad5] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:d8eeaaaac415] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:d8eeaaaac415] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=7.6ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:9fab9eed0604] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:50ac339c4b4a] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:9fab9eed0604] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=13.1ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:50ac339c4b4a] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=13.2ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:01028790ec80] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:038522a1b87e] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:01028790ec80] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=28.5ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:038522a1b87e] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=20.2ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:0a5fe3b72ab5] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:e8d767e156c4] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=9.3ms user=1
+
+[2026-09-02 03:30:28] [INFO] [app.access] [request:be25190885bd] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:28] [INFO] [app.access] [request:93288a2bed75] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=9.8ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:30e5590779de] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:367bd3076841] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=10.4ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:db50413b1c27] [user:-] REQ GET /api/basic/orders/ORD2026000030/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:d358096704a6] [user:1] RES GET /api/basic/orders/ORD2026000030/students status=200 elapsed=7.1ms user=1
+
+[2026-09-02 03:30:28] [INFO] [app.access] [request:f280bf42f4aa] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:0650fbba70e8] [user:-] REQ GET /api/basic/orders/ORD2026000011/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:f280bf42f4aa] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=13.4ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:0650fbba70e8] [user:1] RES GET /api/basic/orders/ORD2026000011/guardians status=200 elapsed=14.0ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:483c176f53bd] [user:-] REQ GET /api/basic/orders/ORD2026000018/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:6bb794bc7fd0] [user:-] REQ GET /api/basic/orders/ORD2026000018/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:6bb794bc7fd0] [user:1] RES GET /api/basic/orders/ORD2026000018/guardians status=200 elapsed=12.4ms user=1
+[2026-09-02 03:30:28] [INFO] [app.access] [request:483c176f53bd] [user:1] RES GET /api/basic/orders/ORD2026000018/students status=200 elapsed=19.3ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:9cbbdf561b95] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:9cbbdf561b95] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=8.3ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:b5b262475ac0] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:39] [INFO] [app.access] [request:b5b262475ac0] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=12.4ms user=1
+
+[2026-09-02 03:30:39] [INFO] [app.access] [request:a5d23464e6fa] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:68aa036b7184] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=9.6ms user=1
+
+[2026-09-02 03:30:39] [INFO] [app.access] [request:e9cd4053d5f0] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:5ee7b6d3932d] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:e9cd4053d5f0] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=19.0ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:5ee7b6d3932d] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=18.4ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:0a398e25ecbe] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:96e227db8d63] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:0a398e25ecbe] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=15.6ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:96e227db8d63] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=16.8ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:16b571339a11] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:2dd9ae3b15d8] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=7.9ms user=1
+
+[2026-09-02 03:30:39] [INFO] [app.access] [request:2b75f44cb5ab] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:f53146c89896] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=10.3ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:160b659d6f4b] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:39] [INFO] [app.access] [request:e9e0fe19dac7] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=7.4ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:3526a14c5eff] [user:-] REQ GET /api/basic/orders/ORD2026000030/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:39] [INFO] [app.access] [request:baf9e2d71861] [user:1] RES GET /api/basic/orders/ORD2026000030/guardians status=200 elapsed=8.5ms user=1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:580462853f2c] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:39] [INFO] [app.access] [request:580462853f2c] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=9.9ms user=1
+
+[2026-09-02 03:30:39] [INFO] [app.access] [request:249d2de37438] [user:-] REQ GET /api/basic/orders/ORD2026000018/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:39] [INFO] [app.access] [request:35f1fa85136c] [user:1] RES GET /api/basic/orders/ORD2026000018/students status=200 elapsed=8.2ms user=1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:e5a2b8a264fc] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:e5a2b8a264fc] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=7.0ms user=1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:dcbaae465e9c] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:dcbaae465e9c] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=7.9ms user=1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:bdb54887cc3a] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:8f2218eb3ce4] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:bdb54887cc3a] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=14.5ms user=1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:8f2218eb3ce4] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=15.0ms user=1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:7318d5b0da64] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:284248a07bc2] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=11.9ms user=1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:9279bdc87492] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:9279bdc87492] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=8.6ms user=1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:21c1003b8401] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:21c1003b8401] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=8.5ms user=1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:c98a2f64ff53] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=8.5ms user=1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:896b34305147] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:896b34305147] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=9.7ms user=1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:d10717de8ce3] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:8112e1a05f1d] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=10.6ms user=1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:005e0485ea24] [user:-] REQ GET /api/basic/orders/ORD2026000030/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:44] [INFO] [app.access] [request:a27cc79ce73f] [user:1] RES GET /api/basic/orders/ORD2026000030/students status=200 elapsed=12.3ms user=1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:46b55b3a4ecf] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:46b55b3a4ecf] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=8.6ms user=1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:7c1f57cbc324] [user:-] REQ GET /api/basic/orders/ORD2026000018/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:30:44] [INFO] [app.access] [request:7c1f57cbc324] [user:1] RES GET /api/basic/orders/ORD2026000018/students status=200 elapsed=9.7ms user=1
+
+[2026-09-02 03:30:54] [INFO] [app.access] [request:17d8170ab4c9] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:17d8170ab4c9] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=17.1ms user=1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:33773535b859] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:1ab3b31918d4] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:33773535b859] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=11.1ms user=1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:1ab3b31918d4] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=22.2ms user=1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:68509a7ad93f] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:629ca9caba74] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:629ca9caba74] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=16.2ms user=1
+[2026-09-02 03:30:54] [INFO] [app.access] [request:68509a7ad93f] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=22.8ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:48decd6fe5eb] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:48decd6fe5eb] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=9.1ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:46a651db290b] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:14ac78e2547b] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:14ac78e2547b] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=13.0ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:46a651db290b] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=21.1ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:0891919f8bd8] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:e1da39dac835] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:0891919f8bd8] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=12.9ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:e1da39dac835] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=13.6ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:3c37ac2b0e3a] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:24456464aefe] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:3c37ac2b0e3a] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=17.1ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:24456464aefe] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=17.0ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:bebd3d6dc0fd] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:3cd9d92fa303] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:bebd3d6dc0fd] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=15.6ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:3cd9d92fa303] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=15.0ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:303c61ec5123] [user:-] REQ GET /api/basic/orders/ORD2026000030/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:c62bb2ee5fe3] [user:-] REQ GET /api/basic/orders/ORD2026000030/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:c62bb2ee5fe3] [user:1] RES GET /api/basic/orders/ORD2026000030/guardians status=200 elapsed=15.8ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:303c61ec5123] [user:1] RES GET /api/basic/orders/ORD2026000030/students status=200 elapsed=20.8ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:5fa3e059cc95] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:b9bcbaccc684] [user:-] REQ GET /api/basic/orders/ORD2026000011/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:5fa3e059cc95] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=14.5ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:b9bcbaccc684] [user:1] RES GET /api/basic/orders/ORD2026000011/guardians status=200 elapsed=15.1ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:77711c2e47c7] [user:-] REQ GET /api/basic/orders/ORD2026000018/students query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:6a286e237cce] [user:-] REQ GET /api/basic/orders/ORD2026000018/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:6a286e237cce] [user:1] RES GET /api/basic/orders/ORD2026000018/guardians status=200 elapsed=13.3ms user=1
+[2026-09-02 03:30:55] [INFO] [app.access] [request:77711c2e47c7] [user:1] RES GET /api/basic/orders/ORD2026000018/students status=200 elapsed=18.1ms user=1
+[2026-09-02 03:31:20] [INFO] [app.main] [request:-] [user:-] Application shutting down...
+[2026-09-02 03:31:20] [INFO] [app.main] [request:-] [user:-] Application shutting down...
+[2026-09-02 03:31:20] [INFO] [app.main] [request:-] [user:-] Application shutting down...
+[2026-09-02 03:31:23] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:31:23] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:31:23] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:31:23] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:31:39] [INFO] [app.access] [request:a7a3a926719d] [user:-] REQ GET /api/basic/orders/offlineTemplate query={} body=None client=172.19.0.1
+[2026-09-02 03:31:39] [INFO] [app.access] [request:a7a3a926719d] [user:2] RES GET /api/basic/orders/offlineTemplate status=200 elapsed=22.7ms user=2
+[2026-09-02 03:32:35] [INFO] [app.access] [request:c077a9ad11a0] [user:-] REQ POST /api/basic/orders/offlineEntry query={} body=None client=172.19.0.1
+[2026-09-02 03:32:35] [INFO] [app.access] [request:c077a9ad11a0] [user:2] RES POST /api/basic/orders/offlineEntry status=200 elapsed=61.4ms user=2
+[2026-09-02 03:33:11] [INFO] [app.access] [request:77ead60c9d25] [user:-] REQ GET /api/basic/orders/exportToExcel query={} body=None client=172.19.0.1
+[2026-09-02 03:33:11] [INFO] [app.access] [request:77ead60c9d25] [user:2] RES GET /api/basic/orders/exportToExcel status=200 elapsed=74.6ms user=2
+[2026-09-02 03:34:00] [INFO] [app.access] [request:d22880bfe1aa] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:d22880bfe1aa] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=41.0ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:479cafd6679e] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:018db02ce56c] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/students status=200 elapsed=9.3ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:479cafd6679e] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/guardians status=200 elapsed=11.4ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:126bc9eeac53] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:f9598aff56c6] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=11.9ms user=1
+
+[2026-09-02 03:34:00] [INFO] [app.access] [request:ff90960f8097] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:34:00] [INFO] [app.access] [request:a07484022ab7] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=8.2ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:febd793709a8] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:1d68be0617ff] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=7.1ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:febd793709a8] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=8.2ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:18e76a8ef00c] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:748bccef22c6] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:748bccef22c6] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=10.3ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:18e76a8ef00c] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=16.6ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:6b4b6f192489] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:6f3ef58e8805] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:6f3ef58e8805] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=8.9ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:6b4b6f192489] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=17.8ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:865ad3d48b4e] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:34:00] [INFO] [app.access] [request:129f8d82847c] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=7.2ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:251242083495] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:6980c3139c14] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:6980c3139c14] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=10.9ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:251242083495] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=15.4ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:23625c95c2fa] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:42cb461e9df1] [user:-] REQ GET /api/basic/orders/ORD2026000011/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:42cb461e9df1] [user:1] RES GET /api/basic/orders/ORD2026000011/guardians status=200 elapsed=11.4ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:23625c95c2fa] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=16.6ms user=1
+[2026-09-02 03:34:00] [INFO] [app.access] [request:c0555840484d] [user:-] REQ GET /api/basic/orders/ORD2026000030/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:01] [INFO] [app.access] [request:0459826a87db] [user:-] REQ GET /api/basic/orders/ORD2026000030/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:01] [INFO] [app.access] [request:c0555840484d] [user:1] RES GET /api/basic/orders/ORD2026000030/students status=200 elapsed=9.0ms user=1
+[2026-09-02 03:34:01] [INFO] [app.access] [request:0459826a87db] [user:1] RES GET /api/basic/orders/ORD2026000030/guardians status=200 elapsed=35.2ms user=1
+[2026-09-02 03:34:03] [INFO] [app.access] [request:dc27ee3efee1] [user:-] REQ GET /api/basic/orders/offlineTemplate query={} body=None client=172.19.0.1
+[2026-09-02 03:34:03] [INFO] [app.access] [request:dc27ee3efee1] [user:1] RES GET /api/basic/orders/offlineTemplate status=200 elapsed=8.2ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:e1716def5c95] [user:-] REQ POST /api/basic/orders/offlineEntry query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:e1716def5c95] [user:1] RES POST /api/basic/orders/offlineEntry status=200 elapsed=27.2ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:bce1b8c87cc9] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:bce1b8c87cc9] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=12.6ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:a2c2cde6b184] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:d9285dcc05b3] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:a2c2cde6b184] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/students status=200 elapsed=9.1ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:d9285dcc05b3] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians status=200 elapsed=14.6ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:c8d187d21da8] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:69a1164600b4] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:c8d187d21da8] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/students status=200 elapsed=12.3ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:69a1164600b4] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/guardians status=200 elapsed=12.1ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:60ed5a9d2883] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:ade8ff45387b] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:ade8ff45387b] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=10.5ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:60ed5a9d2883] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=13.6ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:25f2da579d12] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:34:35] [INFO] [app.access] [request:4e3b25de6060] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=6.6ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:a33d9a1a0048] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:a33d9a1a0048] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=6.8ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:875021345e2d] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:bf1ea1939b35] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=6.6ms user=1
+
+[2026-09-02 03:34:35] [INFO] [app.access] [request:42d7012d73a2] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:0f179b931486] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:42d7012d73a2] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=12.2ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:0f179b931486] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=12.0ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:e5f560377c3d] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:f3552b0ff8b1] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:f3552b0ff8b1] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=6.6ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:dbfeda66650a] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:dbfeda66650a] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=6.0ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:c8834b60edc1] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:0dbd3839d7f7] [user:-] REQ GET /api/basic/orders/ORD2026000011/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:0dbd3839d7f7] [user:1] RES GET /api/basic/orders/ORD2026000011/guardians status=200 elapsed=9.0ms user=1
+[2026-09-02 03:34:35] [INFO] [app.access] [request:c8834b60edc1] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=13.2ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:7b92ab9fb97b] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:7b92ab9fb97b] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=11.9ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:4c28b9a163c6] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/students query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:93edecaa33f5] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:4c28b9a163c6] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/students status=200 elapsed=8.1ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:93edecaa33f5] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians status=200 elapsed=13.8ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:5b64ccf7cba6] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/students query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:75d41ec59d19] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:5b64ccf7cba6] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/students status=200 elapsed=9.8ms user=1
+
+[2026-09-02 03:36:25] [INFO] [app.access] [request:919a7d516f5e] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:63b2f0ef2737] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=8.0ms user=1
+
+[2026-09-02 03:36:25] [INFO] [app.access] [request:da80d25c2ffd] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:45574c680138] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:da80d25c2ffd] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=14.4ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:45574c680138] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=15.8ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:1ec723c29771] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:1ec723c29771] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=7.5ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:3fa2ba7c104d] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:36:25] [INFO] [app.access] [request:ca35ffcf7cae] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=7.8ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:f656ed050e43] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:778517c222a1] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:778517c222a1] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=12.8ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:f656ed050e43] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=17.4ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:8fef758f7ca9] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:36:25] [INFO] [app.access] [request:d08c1f53aee6] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=6.7ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:0ec6a217d729] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:aea00adff4e8] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:aea00adff4e8] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=11.1ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:0ec6a217d729] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=14.7ms user=1
+[2026-09-02 03:36:25] [INFO] [app.access] [request:ab6f6920c8ff] [user:-] REQ GET /api/basic/orders/ORD2026000011/students query={} body=None client=172.19.0.1
+
+[2026-09-02 03:36:25] [INFO] [app.access] [request:ab6f6920c8ff] [user:1] RES GET /api/basic/orders/ORD2026000011/students status=200 elapsed=8.1ms user=1
+
+[2026-09-02 03:37:22] [INFO] [app.access] [request:44e832610d1a] [user:-] REQ GET /api/basic/courses query={} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:44e832610d1a] [user:1] RES GET /api/basic/courses status=200 elapsed=20.7ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:fcc9c41f09ba] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:fcc9c41f09ba] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.3ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:91e5ae183c59] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '9'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:91e5ae183c59] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.3ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:87ca207b03ba] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '6'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:87ca207b03ba] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.7ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:0bc500c094a3] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '2'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:0bc500c094a3] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.6ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:1133c7109c8b] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '8'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:1133c7109c8b] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.2ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:444da7fb666e] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '5'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:444da7fb666e] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.5ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:fd75e09ed705] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '4'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:fd75e09ed705] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.3ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:bb63817c76db] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '3'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:bb63817c76db] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.9ms user=1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:f68f116e4043] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '7'} body=None client=172.19.0.1
+[2026-09-02 03:37:22] [INFO] [app.access] [request:f68f116e4043] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.6ms user=1
+[2026-09-02 03:40:28] [INFO] [app.main] [request:-] [user:-] Application shutting down...
+[2026-09-02 03:40:28] [INFO] [app.main] [request:-] [user:-] Application shutting down...
+[2026-09-02 03:40:31] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:40:31] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:40:31] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:40:31] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-02 03:40:54] [INFO] [app.access] [request:cd044108deeb] [user:-] REQ GET /api/basic/orders/offlineTemplate query={} body=None client=172.19.0.1
+[2026-09-02 03:40:54] [INFO] [app.access] [request:cd044108deeb] [user:2] RES GET /api/basic/orders/offlineTemplate status=200 elapsed=31.4ms user=2
+[2026-09-02 03:40:54] [INFO] [app.access] [request:8d1eb0d42230] [user:-] REQ POST /api/basic/orders/offlineEntry query={} body=None client=172.19.0.1
+[2026-09-02 03:40:54] [INFO] [app.access] [request:8d1eb0d42230] [user:2] RES POST /api/basic/orders/offlineEntry status=200 elapsed=59.5ms user=2
+[2026-09-02 05:13:29] [INFO] [app.access] [request:b74bb8a4c23d] [user:-] REQ GET /api/stream/getImage query={'url': '/files/fa84117e74612cad44b4a4679b3627b1'} body=None client=172.19.0.1
+[2026-09-02 05:13:29] [INFO] [app.access] [request:b74bb8a4c23d] [user:-] RES GET /api/stream/getImage status=200 elapsed=14.7ms user=-
+[2026-09-02 05:13:29] [INFO] [app.access] [request:36d790a1696b] [user:-] REQ GET /api/info/user query={} body=None client=172.19.0.1
+[2026-09-02 05:13:29] [INFO] [app.access] [request:36d790a1696b] [user:2] RES GET /api/info/user status=200 elapsed=159.7ms user=2
+[2026-09-02 05:14:43] [INFO] [app.access] [request:fbc76ca2c16c] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:c824b86cb276] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:fbc76ca2c16c] [user:-] RES GET /api/stream/courseCarousel status=200 elapsed=21.2ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:c824b86cb276] [user:-] RES GET /api/stream/commentedCourse status=200 elapsed=43.5ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:69c268fdd170] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:8e72984ffc9e] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:0beaf2190229] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:4b70673451ed] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:69c268fdd170] [user:-] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=14.4ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:8e72984ffc9e] [user:-] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=14.4ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:512e81f155bc] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:0beaf2190229] [user:-] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=21.6ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:4b70673451ed] [user:-] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=21.8ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:512e81f155bc] [user:-] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=15.1ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:af9f63ebf25d] [user:-] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=18.0ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:6372b109fdd1] [user:-] REQ GET /api/stream/normal/courses/7/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:2099b2bc99ba] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:53533b9eb68a] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:43] [INFO] [app.access] [request:6372b109fdd1] [user:-] RES GET /api/stream/normal/courses/7/pictures status=200 elapsed=9.7ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:2099b2bc99ba] [user:-] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=63.0ms user=-
+[2026-09-02 05:14:43] [INFO] [app.access] [request:53533b9eb68a] [user:-] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=65.5ms user=-
+[2026-09-02 05:14:56] [INFO] [app.access] [request:3bbc0e366565] [user:-] REQ GET /api/stream/normal/courses query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:14:56] [INFO] [app.access] [request:3bbc0e366565] [user:-] RES GET /api/stream/normal/courses status=200 elapsed=14.9ms user=-
+[2026-09-02 05:14:56] [INFO] [app.access] [request:8ab6c47fd79a] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:14:56] [INFO] [app.access] [request:8ab6c47fd79a] [user:-] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=6.4ms user=-
+[2026-09-02 05:15:17] [INFO] [app.access] [request:a07634cfe0f3] [user:-] REQ POST /api/auth/login/wx query={} body={'code': '***'} client=172.19.0.1
+[2026-09-02 05:15:17] [INFO] [app.access] [request:a07634cfe0f3] [user:-] RES POST /api/auth/login/wx status=200 elapsed=260.9ms user=-
+[2026-09-02 05:15:17] [INFO] [app.access] [request:a98ccfa7c91d] [user:-] REQ GET /api/info/user query={} body=None client=172.19.0.1
+[2026-09-02 05:15:17] [INFO] [app.access] [request:a98ccfa7c91d] [user:6] RES GET /api/info/user status=200 elapsed=8.2ms user=6
+[2026-09-02 05:15:17] [INFO] [app.access] [request:d09d200f27d2] [user:-] REQ GET /api/stream/getImage query={'url': '/files/31daa2b427cf1258b74f910d4d3cc81a'} body=None client=172.19.0.1
+[2026-09-02 05:15:17] [INFO] [app.access] [request:d09d200f27d2] [user:-] RES GET /api/stream/getImage status=200 elapsed=6.2ms user=-
+[2026-09-02 05:15:24] [INFO] [app.access] [request:e90780fbf4d1] [user:-] REQ POST /api/actions/getPhoneNumber query={} body={'code': '***'} client=172.19.0.1
+[2026-09-02 05:15:25] [INFO] [app.access] [request:e90780fbf4d1] [user:6] RES POST /api/actions/getPhoneNumber status=200 elapsed=819.0ms user=6
+[2026-09-02 05:15:25] [INFO] [app.access] [request:360eed35788a] [user:-] REQ POST /api/actions/updateUserMobile query={} body={'mobile': '15632393312'} client=172.19.0.1
+[2026-09-02 05:15:25] [INFO] [app.access] [request:360eed35788a] [user:6] RES POST /api/actions/updateUserMobile status=200 elapsed=22.6ms user=6
+[2026-09-02 05:15:38] [INFO] [app.access] [request:2df568a05b30] [user:-] REQ GET /api/stream/normal/courses query={'page': '1', 'size': '10', 'home_foreign': '0'} body=None client=172.19.0.1
+[2026-09-02 05:15:38] [INFO] [app.access] [request:2df568a05b30] [user:6] RES GET /api/stream/normal/courses status=200 elapsed=11.8ms user=6
+[2026-09-02 05:15:38] [INFO] [app.access] [request:509261deee2f] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:38] [INFO] [app.access] [request:e31f5dc42bca] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:38] [INFO] [app.access] [request:aa90fd8cb581] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:38] [INFO] [app.access] [request:abf564c89fa0] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:38] [INFO] [app.access] [request:8415b795c985] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:38] [INFO] [app.access] [request:aa90fd8cb581] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=15.0ms user=6
+[2026-09-02 05:15:38] [INFO] [app.access] [request:e31f5dc42bca] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=17.4ms user=6
+[2026-09-02 05:15:38] [INFO] [app.access] [request:abf564c89fa0] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=18.9ms user=6
+[2026-09-02 05:15:38] [INFO] [app.access] [request:8415b795c985] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=14.7ms user=6
+[2026-09-02 05:15:45] [INFO] [app.access] [request:d29e4af1f6d7] [user:-] REQ GET /api/stream/normal/courses query={'page': '1', 'size': '10', 'home_foreign': '0'} body=None client=172.19.0.1
+[2026-09-02 05:15:45] [INFO] [app.access] [request:d29e4af1f6d7] [user:6] RES GET /api/stream/normal/courses status=200 elapsed=9.4ms user=6
+[2026-09-02 05:15:45] [INFO] [app.access] [request:b4c9a71c68ad] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:45] [INFO] [app.access] [request:f826b51d604a] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:45] [INFO] [app.access] [request:4ad019c6b05d] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:45] [INFO] [app.access] [request:0f866f010ea6] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:45] [INFO] [app.access] [request:da6ea570959c] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:45] [INFO] [app.access] [request:a2eb4bcf1f1e] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:15:45] [INFO] [app.access] [request:b4c9a71c68ad] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=25.1ms user=6
+[2026-09-02 05:15:45] [INFO] [app.access] [request:da6ea570959c] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=8.6ms user=6
+[2026-09-02 05:15:45] [INFO] [app.access] [request:a2eb4bcf1f1e] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=10.4ms user=6
+[2026-09-02 05:15:45] [INFO] [app.access] [request:0f866f010ea6] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=35.1ms user=6
+[2026-09-02 05:16:04] [INFO] [app.access] [request:79fc0c22b40c] [user:-] REQ GET /api/stream/normal/courses query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:16:04] [INFO] [app.access] [request:79fc0c22b40c] [user:6] RES GET /api/stream/normal/courses status=200 elapsed=9.7ms user=6
+[2026-09-02 05:16:04] [INFO] [app.access] [request:11c3e228d195] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:04] [INFO] [app.access] [request:11c3e228d195] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=10.6ms user=6
+[2026-09-02 05:16:09] [INFO] [app.access] [request:aae6524ef447] [user:-] REQ GET /api/stream/normal/courses query={'page': '1', 'size': '10', 'home_foreign': '1'} body=None client=172.19.0.1
+[2026-09-02 05:16:09] [INFO] [app.access] [request:aae6524ef447] [user:6] RES GET /api/stream/normal/courses status=200 elapsed=13.0ms user=6
+[2026-09-02 05:16:09] [INFO] [app.access] [request:ec011ba86e1c] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:09] [INFO] [app.access] [request:72d60c5cbf69] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:09] [INFO] [app.access] [request:ec011ba86e1c] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=13.0ms user=6
+0.1
+[2026-09-02 05:16:09] [INFO] [app.access] [request:72d60c5cbf69] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=12.3ms user=6
+[2026-09-02 05:16:09] [INFO] [app.access] [request:b89999655b7b] [user:6] RES GET /api/stream/normal/courses/7/pictures status=200 elapsed=10.0ms user=6
+[2026-09-02 05:16:13] [INFO] [app.access] [request:369cf13f65e1] [user:-] REQ GET /api/stream/normal/courses query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:16:13] [INFO] [app.access] [request:369cf13f65e1] [user:6] RES GET /api/stream/normal/courses status=200 elapsed=12.1ms user=6
+[2026-09-02 05:16:13] [INFO] [app.access] [request:9dae92ae54c4] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:13] [INFO] [app.access] [request:9d90028bfd8d] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:13] [INFO] [app.access] [request:e98d7e928c08] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:13] [INFO] [app.access] [request:98fcd5aa2496] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:13] [INFO] [app.access] [request:9dae92ae54c4] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=19.4ms user=6
+[2026-09-02 05:16:13] [INFO] [app.access] [request:501f64ca84fe] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=18.6ms user=6
+[2026-09-02 05:16:13] [INFO] [app.access] [request:38d50e3feefd] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:13] [INFO] [app.access] [request:380f6a7f0ca6] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:13] [INFO] [app.access] [request:21a19d1e66e4] [user:-] REQ GET /api/stream/normal/courses/7/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:13] [INFO] [app.access] [request:380f6a7f0ca6] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=8.7ms user=6
+[2026-09-02 05:16:13] [INFO] [app.access] [request:21a19d1e66e4] [user:6] RES GET /api/stream/normal/courses/7/pictures status=200 elapsed=8.4ms user=6
+[2026-09-02 05:16:13] [INFO] [app.access] [request:98fcd5aa2496] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=31.6ms user=6
+[2026-09-02 05:16:13] [INFO] [app.access] [request:38d50e3feefd] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=18.2ms user=6
+[2026-09-02 05:16:18] [INFO] [app.access] [request:a20e6de58931] [user:-] REQ GET /api/stream/normal/courses/1 query={} body=None client=172.19.0.1
+[2026-09-02 05:16:18] [INFO] [app.access] [request:a20e6de58931] [user:6] RES GET /api/stream/normal/courses/1 status=200 elapsed=14.6ms user=6
+[2026-09-02 05:16:18] [INFO] [app.access] [request:7cb15c6a624b] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 05:16:18] [INFO] [app.access] [request:7cb15c6a624b] [user:6] RES GET /api/info/isLikeCourse status=200 elapsed=10.8ms user=6
+[2026-09-02 05:16:18] [INFO] [app.access] [request:d00ee2d9eca6] [user:-] REQ GET /api/stream/getImage query={'url': '/files/2bf40aad659eeec76493cde221761d2c'} body=None client=172.19.0.1
+[2026-09-02 05:16:18] [INFO] [app.access] [request:3cd61de8c36f] [user:-] REQ GET /api/stream/getImage query={'url': '/files/f8c9042233abbf5a52013a923ff18b8f'} body=None client=172.19.0.1
+[2026-09-02 05:16:18] [INFO] [app.access] [request:8b932add13dd] [user:-] RES GET /api/stream/getImage status=200 elapsed=10.2ms user=-
+[2026-09-02 05:16:18] [INFO] [app.access] [request:d00ee2d9eca6] [user:-] RES GET /api/stream/getImage status=200 elapsed=14.6ms user=-
+[2026-09-02 05:16:18] [INFO] [app.access] [request:3cd61de8c36f] [user:-] RES GET /api/stream/getImage status=200 elapsed=12.1ms user=-
+[2026-09-02 05:16:18] [INFO] [app.access] [request:fd549e84bafd] [user:-] REQ GET /api/stream/getImage query={'url': '/files/98a55287dfdd73649c31c2349ca36fcc'} body=None client=172.19.0.1
+[2026-09-02 05:16:18] [INFO] [app.access] [request:02b8f4652e33] [user:-] REQ GET /api/stream/getImage query={'url': '/files/f8c9042233abbf5a52013a923ff18b8f'} body=None client=172.19.0.1
+[2026-09-02 05:16:18] [INFO] [app.access] [request:b4861550208a] [user:-] REQ GET /api/stream/getImage query={'url': '/files/1157cd60d1bf91c8e8169e9378db7b65'} body=None client=172.19.0.1
+[2026-09-02 05:16:18] [INFO] [app.access] [request:fd549e84bafd] [user:-] RES GET /api/stream/getImage status=200 elapsed=7.5ms user=-
+[2026-09-02 05:16:18] [INFO] [app.access] [request:02b8f4652e33] [user:-] RES GET /api/stream/getImage status=200 elapsed=8.6ms user=-
+9eeec76493cde221761d2c'} body=None client=172.19.0.1
+[2026-09-02 05:16:18] [INFO] [app.access] [request:b4861550208a] [user:-] RES GET /api/stream/getImage status=200 elapsed=14.9ms user=-
+[2026-09-02 05:16:18] [INFO] [app.access] [request:dc443513c5d6] [user:-] RES GET /api/stream/getImage status=200 elapsed=14.3ms user=-
+[2026-09-02 05:16:30] [INFO] [app.access] [request:89ed752cca40] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+dy=None client=172.19.0.1
+[2026-09-02 05:16:30] [INFO] [app.access] [request:89ed752cca40] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=10.7ms user=6
+[2026-09-02 05:16:30] [INFO] [app.access] [request:cacb238553f2] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=11.5ms user=6
+[2026-09-02 05:16:30] [INFO] [app.access] [request:e65698b1e3ca] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-02 05:16:30] [INFO] [app.access] [request:e65698b1e3ca] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=6.9ms user=6
+[2026-09-02 05:17:20] [INFO] [app.access] [request:be4a42fdd89f] [user:-] REQ GET /api/basic/courses/pictures query={'id': '1'} body=None client=172.19.0.1
+[2026-09-02 05:17:20] [INFO] [app.access] [request:be4a42fdd89f] [user:1] RES GET /api/basic/courses/pictures status=200 elapsed=11.0ms user=1
+[2026-09-02 05:17:20] [INFO] [app.access] [request:38990f07cb63] [user:-] REQ GET /api/stream/getImage query={'url': '/files/1157cd60d1bf91c8e8169e9378db7b65'} body=None client=172.19.0.1
+[2026-09-02 05:17:20] [INFO] [app.access] [request:a250dc6ebcf9] [user:-] REQ GET /api/stream/getImage query={'url': '/files/2bf40aad659eeec76493cde221761d2c'} body=None client=172.19.0.1
+[2026-09-02 05:17:20] [INFO] [app.access] [request:c7a643bde4f4] [user:-] REQ GET /api/stream/getImage query={'url': '/files/98a55287dfdd73649c31c2349ca36fcc'} body=None client=172.19.0.1
+[2026-09-02 05:17:20] [INFO] [app.access] [request:191068ad8c84] [user:-] RES GET /api/stream/getImage status=200 elapsed=6.5ms user=-
+[2026-09-02 05:17:20] [INFO] [app.access] [request:a250dc6ebcf9] [user:-] RES GET /api/stream/getImage status=200 elapsed=7.4ms user=-
+[2026-09-02 05:17:57] [INFO] [app.access] [request:1b36e3694f7f] [user:-] REQ GET /api/stream/normal/courses/1 query={} body=None client=172.19.0.1
+[2026-09-02 05:17:57] [INFO] [app.access] [request:1b36e3694f7f] [user:6] RES GET /api/stream/normal/courses/1 status=200 elapsed=18.4ms user=6
+[2026-09-02 05:17:57] [INFO] [app.access] [request:c796edf25da8] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 05:17:57] [INFO] [app.access] [request:c796edf25da8] [user:6] RES GET /api/info/isLikeCourse status=200 elapsed=9.3ms user=6
+[2026-09-02 05:40:45] [INFO] [app.access] [request:121e5d80ce94] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:121e5d80ce94] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=20.1ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:435b2b3aea3a] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:a2a39769547a] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:435b2b3aea3a] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=11.9ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:a2a39769547a] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/guardians status=200 elapsed=17.6ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:2fa0de43c91e] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:2fa0de43c91e] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians status=200 elapsed=7.6ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:8ec09245d601] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:dc8d55ee6da1] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/students status=200 elapsed=6.6ms user=1
+
+[2026-09-02 05:40:45] [INFO] [app.access] [request:0b37d92941dd] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:40:45] [INFO] [app.access] [request:0b37d92941dd] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=7.7ms user=1
+
+[2026-09-02 05:40:45] [INFO] [app.access] [request:ecbc3d6d0532] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:40:45] [INFO] [app.access] [request:ecbc3d6d0532] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=8.3ms user=1
+
+[2026-09-02 05:40:45] [INFO] [app.access] [request:d8851ae1337f] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:40:45] [INFO] [app.access] [request:d8851ae1337f] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=7.0ms user=1
+
+[2026-09-02 05:40:45] [INFO] [app.access] [request:671759ee2689] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:5d4751506232] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:671759ee2689] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=14.7ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:5d4751506232] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=15.7ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:9d172da5b60f] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:9d172da5b60f] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=7.6ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:2796a242c695] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:40:45] [INFO] [app.access] [request:4f90d0543655] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=7.8ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:f330713f90a4] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:43945cdf313d] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:f330713f90a4] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=15.4ms user=1
+[2026-09-02 05:40:45] [INFO] [app.access] [request:43945cdf313d] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=15.5ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:1ae73188892a] [user:-] REQ POST /api/basic/orders/actions/changeStatus query={} body={'code': '***', 'id': 37, 'status': 5} client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:1ae73188892a] [user:1] RES POST /api/basic/orders/actions/changeStatus status=200 elapsed=13.6ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:dd98584098bf] [user:-] REQ POST /api/basic/orders/refund/action query={} body={'code': '***', 'reason': '强制终止订单并退款', 'action': 'y', 'amount': '4000.00'} client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:dd98584098bf] [user:1] RES POST /api/basic/orders/refund/action status=200 elapsed=12.6ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:c860b5b2df01] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:c860b5b2df01] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=7.7ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:4ba5cc38c4a7] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:66b1680c14f2] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:4ba5cc38c4a7] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=7.1ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:66b1680c14f2] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/guardians status=200 elapsed=24.3ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:6bf0f234e7f6] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:9ae7f98860ef] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:6bf0f234e7f6] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/students status=200 elapsed=10.4ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:9ae7f98860ef] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians status=200 elapsed=10.3ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:ccbd50d7f80a] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:2b78ebf789d3] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:ccbd50d7f80a] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/students status=200 elapsed=6.4ms user=1
+
+[2026-09-02 05:40:51] [INFO] [app.access] [request:b437ff9ef775] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:980f16a53150] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=6.3ms user=1
+
+[2026-09-02 05:40:51] [INFO] [app.access] [request:f434392081b7] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:0e79b2959e3d] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=6.3ms user=1
+
+[2026-09-02 05:40:51] [INFO] [app.access] [request:16b999b75ab9] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:098d9608c0d1] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:098d9608c0d1] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=9.9ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:16b999b75ab9] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=15.8ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:8d37fe7c701c] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:c5e74df30354] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:8d37fe7c701c] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=12.4ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:c5e74df30354] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=12.2ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:0f445201eb39] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:1ae23833caab] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:0f445201eb39] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=10.4ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:1ae23833caab] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=11.1ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:63c7dd35af66] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:c0c0482a5ea3] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:63c7dd35af66] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=12.3ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:c0c0482a5ea3] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=12.8ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:0310ddd3dd8d] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:e8b155534b04] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:0310ddd3dd8d] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=13.5ms user=1
+[2026-09-02 05:40:51] [INFO] [app.access] [request:e8b155534b04] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=11.6ms user=1
+[2026-09-02 05:41:07] [INFO] [app.access] [request:0d00a4597305] [user:-] REQ GET /api/basic/orders/exportToExcel query={'filename': 'totalorders'} body=None client=172.19.0.1
+[2026-09-02 05:41:08] [INFO] [app.access] [request:0d00a4597305] [user:1] RES GET /api/basic/orders/exportToExcel status=200 elapsed=97.3ms user=1
+[2026-09-02 05:41:55] [INFO] [app.access] [request:7f2a11c9a29f] [user:-] REQ GET /api/basic/orders/refund/list query={} body=None client=172.19.0.1
+[2026-09-02 05:41:55] [INFO] [app.access] [request:7f2a11c9a29f] [user:1] RES GET /api/basic/orders/refund/list status=200 elapsed=8.6ms user=1
+[2026-09-02 05:41:55] [INFO] [app.access] [request:cf1f280f94de] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+[2026-09-02 05:41:55] [INFO] [app.access] [request:513802be67c7] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:55] [INFO] [app.access] [request:cf1f280f94de] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=10.9ms user=1
+[2026-09-02 05:41:55] [INFO] [app.access] [request:513802be67c7] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/guardians status=200 elapsed=12.1ms user=1
+[2026-09-02 05:41:56] [INFO] [app.access] [request:2a58aaaf6963] [user:-] REQ GET /api/basic/schools query={} body=None client=172.19.0.1
+[2026-09-02 05:41:56] [INFO] [app.access] [request:2a58aaaf6963] [user:1] RES GET /api/basic/schools status=200 elapsed=21.7ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:c4e27305c016] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:c4e27305c016] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=7.8ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:1c5225363f5f] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:92440c024217] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:1c5225363f5f] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=16.8ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:92440c024217] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/guardians status=200 elapsed=16.4ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:e3996168b5ac] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:e3996168b5ac] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians status=200 elapsed=6.0ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:10cb663c70f6] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:10cb663c70f6] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/guardians status=200 elapsed=6.6ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:6d14e4c3800f] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:b17f258e3a42] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:b17f258e3a42] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=10.9ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:6d14e4c3800f] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=14.8ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:34b06fb31321] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:b545325a2aa5] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:34b06fb31321] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=12.1ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:b545325a2aa5] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=12.0ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:dee5de95694d] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:f2c20e1c154a] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=6.8ms user=1
+
+[2026-09-02 05:41:57] [INFO] [app.access] [request:c0c179bcb862] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:c0c179bcb862] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=6.1ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:ef43d85ffd12] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:87030d4df8a1] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=6.7ms user=1
+
+[2026-09-02 05:41:57] [INFO] [app.access] [request:f3e0fad37d12] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:f3e0fad37d12] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=6.0ms user=1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:09dd1afc0e86] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:41:57] [INFO] [app.access] [request:9c0ce5c8eb38] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=6.5ms user=1
+
+[2026-09-02 05:41:58] [INFO] [app.access] [request:4498d169aed0] [user:-] REQ GET /api/basic/courses query={} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:4498d169aed0] [user:1] RES GET /api/basic/courses status=200 elapsed=13.6ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:cfd670879e32] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:cfd670879e32] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.9ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:231601ddd491] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '9'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:231601ddd491] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.4ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:1f0bf404b465] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '6'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:1f0bf404b465] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.5ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:28f3660823c3] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '2'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:28f3660823c3] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.0ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:df427559afa8] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '8'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:df427559afa8] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.3ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:4cda7d0d79f7] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '5'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:4cda7d0d79f7] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=9.3ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:dd3a03884bb5] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '4'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:dd3a03884bb5] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=15.6ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:b7e678b5062e] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '3'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:b7e678b5062e] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=14.9ms user=1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:e6be51ecc30a] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '7'} body=None client=172.19.0.1
+[2026-09-02 05:41:58] [INFO] [app.access] [request:e6be51ecc30a] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=10.2ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:a9ea177908e0] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:a9ea177908e0] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=7.1ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:484d090e690a] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:d4d869dc9462] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:d4d869dc9462] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/guardians status=200 elapsed=10.2ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:484d090e690a] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=14.4ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:1cfe1c82a5c5] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/students query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:4bc6d10e37d4] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:1cfe1c82a5c5] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/students status=200 elapsed=12.6ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:4bc6d10e37d4] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians status=200 elapsed=15.0ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:bfbe78798243] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:bfbe78798243] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/guardians status=200 elapsed=6.7ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:604382f75167] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:604382f75167] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=6.0ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:b46037bb7f73] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=6.7ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:6a2bc313dbb6] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:7203e0f10eaa] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=6.5ms user=1
+
+[2026-09-02 05:42:00] [INFO] [app.access] [request:5f4f9860e90e] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:5f4f9860e90e] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=7.3ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:395b1fbc7a78] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:395b1fbc7a78] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=6.8ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:60f9227be346] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:c884887a1d31] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=7.5ms user=1
+
+[2026-09-02 05:42:00] [INFO] [app.access] [request:35b72c196c64] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:42:00] [INFO] [app.access] [request:df5073feaf61] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=7.6ms user=1
+[2026-09-02 05:42:00] [INFO] [app.access] [request:11d174477bb3] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:42:00] [INFO] [app.access] [request:11d174477bb3] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=7.5ms user=1
+
+[2026-09-02 05:43:26] [INFO] [app.access] [request:a04dc97670df] [user:-] REQ GET /api/basic/courses query={} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:a04dc97670df] [user:1] RES GET /api/basic/courses status=200 elapsed=18.0ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:ff5bc8694e23] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:ff5bc8694e23] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=10.7ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:08bf1b376a47] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '9'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:08bf1b376a47] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.7ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:1927d91a6557] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '6'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:1927d91a6557] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.2ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:3b574bc731e0] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '2'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:3b574bc731e0] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=12.0ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:8b6bd506db70] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '8'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:8b6bd506db70] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=19.0ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:a03e70b0af0f] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '5'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:a03e70b0af0f] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.9ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:7845ea12dab6] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '4'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:7845ea12dab6] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=18.1ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:b2f63f29d604] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '3'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:b2f63f29d604] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=11.3ms user=1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:ceadbb510191] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '7'} body=None client=172.19.0.1
+[2026-09-02 05:43:26] [INFO] [app.access] [request:ceadbb510191] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.3ms user=1
+[2026-09-02 05:43:28] [INFO] [app.access] [request:055df201a572] [user:-] REQ GET /api/basic/orders/refund/list query={} body=None client=172.19.0.1
+[2026-09-02 05:43:28] [INFO] [app.access] [request:055df201a572] [user:1] RES GET /api/basic/orders/refund/list status=200 elapsed=7.3ms user=1
+[2026-09-02 05:43:28] [INFO] [app.access] [request:1800bd8ff0eb] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:43:28] [INFO] [app.access] [request:1800bd8ff0eb] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=6.8ms user=1
+
+[2026-09-02 05:43:29] [INFO] [app.access] [request:5d8e731733d5] [user:-] REQ GET /api/basic/schools query={} body=None client=172.19.0.1
+[2026-09-02 05:43:29] [INFO] [app.access] [request:5d8e731733d5] [user:1] RES GET /api/basic/schools status=200 elapsed=8.3ms user=1
+[2026-09-02 05:43:30] [INFO] [app.access] [request:1a27a487bdd0] [user:-] REQ GET /api/basic/information query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:43:30] [INFO] [app.access] [request:1a27a487bdd0] [user:1] RES GET /api/basic/information status=200 elapsed=9.1ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:642b3dcce5ec] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:642b3dcce5ec] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=12.6ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:acf3a2bc9277] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:7690093f3c68] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=7.0ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:acf3a2bc9277] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/guardians status=200 elapsed=7.6ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:98b3405a4b34] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/students query={} body=None client=172.19.0.1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:0b173e62b425] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:98b3405a4b34] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/students status=200 elapsed=12.8ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:0b173e62b425] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians status=200 elapsed=13.5ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:dfe22e95a5df] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:3300708df7c0] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/students status=200 elapsed=6.5ms user=1
+
+[2026-09-02 05:43:32] [INFO] [app.access] [request:e9006347e26d] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:43:32] [INFO] [app.access] [request:e9006347e26d] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=6.8ms user=1
+
+[2026-09-02 05:43:32] [INFO] [app.access] [request:2f83d257b751] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:43:32] [INFO] [app.access] [request:d9f6e8b667b1] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=7.5ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:c2adcad190ae] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:43:32] [INFO] [app.access] [request:fd2afa24eca9] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=7.8ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:6f1deab04588] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:3dea376a8ade] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=7.3ms user=1
+
+[2026-09-02 05:43:32] [INFO] [app.access] [request:acb1b2a43265] [user:-] REQ GET /api/basic/orders/ORD2026000007/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:acb1b2a43265] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=7.4ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:c73955704a11] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:43:32] [INFO] [app.access] [request:2fa0a56d902e] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=7.3ms user=1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:92ea1b29f253] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:43:32] [INFO] [app.access] [request:5ef9027a969a] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=8.6ms user=1
+
+[2026-09-02 05:44:05] [INFO] [app.access] [request:0d36b8cee79a] [user:-] REQ GET /api/basic/courses query={} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:0d36b8cee79a] [user:1] RES GET /api/basic/courses status=200 elapsed=30.1ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:d06855104f24] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:d06855104f24] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=9.3ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:675c3296763a] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '9'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:675c3296763a] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=9.2ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:b1d150ee24bc] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '6'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:b1d150ee24bc] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.6ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:7a447807d104] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '2'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:7a447807d104] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.1ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:3620317de4a4] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '8'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:3620317de4a4] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.2ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:6f2134378cd4] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '5'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:6f2134378cd4] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=21.8ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:dacf8cc60239] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '4'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:dacf8cc60239] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=20.1ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:6e8b36d1ff03] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '3'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:6e8b36d1ff03] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=9.4ms user=1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:cacec83a090d] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '7'} body=None client=172.19.0.1
+[2026-09-02 05:44:05] [INFO] [app.access] [request:cacec83a090d] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=9.4ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:98af1987b3cb] [user:-] REQ GET /api/basic/courses query={} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:98af1987b3cb] [user:1] RES GET /api/basic/courses status=200 elapsed=15.6ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:18532e3d64a8] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:18532e3d64a8] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.4ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:9ed0f558b102] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '9'} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:9ed0f558b102] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=9.2ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:c467dca73655] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '6'} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:c467dca73655] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=11.7ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:bdf64f742c0c] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '2'} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:bdf64f742c0c] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.1ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:f8c71af2dee0] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '8'} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:f8c71af2dee0] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.6ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:6c9df0616750] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '5'} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:6c9df0616750] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.7ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:ac52770f2280] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '4'} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:ac52770f2280] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.0ms user=1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:a2494ca8bc1d] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '3'} body=None client=172.19.0.1
+[2026-09-02 05:44:07] [INFO] [app.access] [request:a2494ca8bc1d] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=8.3ms user=1
+[2026-09-02 05:44:08] [INFO] [app.access] [request:858fc2ef463f] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '7'} body=None client=172.19.0.1
+[2026-09-02 05:44:08] [INFO] [app.access] [request:858fc2ef463f] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.5ms user=1
+[2026-09-02 05:44:13] [INFO] [app.access] [request:9dcea8ec9422] [user:-] REQ GET /api/basic/courses/courseRulePictures query={'courseRuleId': '1'} body=None client=172.19.0.1
+[2026-09-02 05:44:13] [INFO] [app.access] [request:9dcea8ec9422] [user:1] RES GET /api/basic/courses/courseRulePictures status=200 elapsed=10.7ms user=1
+[2026-09-02 05:45:12] [INFO] [app.access] [request:ecf2db357136] [user:-] REQ GET /api/basic/courses query={} body=None client=172.19.0.1
+[2026-09-02 05:45:12] [INFO] [app.access] [request:ecf2db357136] [user:1] RES GET /api/basic/courses status=200 elapsed=16.5ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:5d3993c877ed] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '1'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:5d3993c877ed] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.3ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:4c4aaa5830b3] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '9'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:4c4aaa5830b3] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.9ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:95661c44a7ed] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '6'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:95661c44a7ed] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.2ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:eeed25270736] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '2'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:eeed25270736] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.9ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:9d3a87c788a5] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '8'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:9d3a87c788a5] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.5ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:4974014bd04f] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '5'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:4974014bd04f] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=7.1ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:8f1786e09f04] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '4'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:8f1786e09f04] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.2ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:995d2ecf99a3] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '3'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:995d2ecf99a3] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=6.5ms user=1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:5408f9be915d] [user:-] REQ GET /api/basic/courses/getCourseRulesOfCourse query={'courseId': '7'} body=None client=172.19.0.1
+[2026-09-02 05:45:13] [INFO] [app.access] [request:5408f9be915d] [user:1] RES GET /api/basic/courses/getCourseRulesOfCourse status=200 elapsed=5.9ms user=1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:146ecf07793f] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:146ecf07793f] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=15.1ms user=1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:e86581b4bf80] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:e86581b4bf80] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=10.9ms user=1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:b7ef8e2d1588] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:4edbe937c15f] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/students status=200 elapsed=8.9ms user=1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:41ff7d0a6fec] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/students query={} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:cd0c57fb5d59] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:cd0c57fb5d59] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/guardians status=200 elapsed=6.8ms user=1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:9475d86e91c2] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:9475d86e91c2] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=7.2ms user=1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:290b045243cf] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:290b045243cf] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=6.5ms user=1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:c11a15f6c7d8] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:dd72e45dced6] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=6.4ms user=1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:bb7d1d1e9daf] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:bb7d1d1e9daf] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=6.1ms user=1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:5c0050e82f41] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:5c0050e82f41] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=6.6ms user=1
+
+[2026-09-02 05:45:20] [INFO] [app.access] [request:a64092d49718] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:3f3fcc174ba4] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:a64092d49718] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=11.8ms user=1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:3f3fcc174ba4] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=12.7ms user=1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:01b24a239ae5] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:45:20] [INFO] [app.access] [request:612943580b50] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=7.4ms user=1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:84c38ba3c29b] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:84c38ba3c29b] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=10.5ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:924724f8a349] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:1be06ef907b4] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/guardians status=200 elapsed=7.7ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:924724f8a349] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=8.9ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:4d874d3437ec] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:4d874d3437ec] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/students status=200 elapsed=8.1ms user=1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:1e8f1121efb4] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:1e8f1121efb4] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/guardians status=200 elapsed=6.5ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:6437b38e5c20] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:67a79f233eb1] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:6437b38e5c20] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/students status=200 elapsed=7.8ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:67a79f233eb1] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=12.5ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:f3ee0fb67735] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:ed963ab8efc9] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/students status=200 elapsed=9.6ms user=1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:fbe3950feaca] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:fbe3950feaca] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=7.0ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:ab6a12a3cee7] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:ab6a12a3cee7] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=6.8ms user=1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:abf60bca5117] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:72d1b37d3cfb] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=6.3ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:fa91816af00c] [user:-] REQ GET /api/basic/orders/ORD2026000017/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:a9d2f838cb63] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=6.8ms user=1
+
+[2026-09-02 05:46:42] [INFO] [app.access] [request:ff0cb80ac63f] [user:-] REQ GET /api/basic/orders/ORD2026000005/students query={} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:dec4dd5f5ab4] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:dec4dd5f5ab4] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=9.9ms user=1
+[2026-09-02 05:46:42] [INFO] [app.access] [request:ff0cb80ac63f] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=14.0ms user=1
