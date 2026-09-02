@@ -62,6 +62,7 @@ class Students(Base):
     education = Column(String(30), comment="学校/教育")
     discount = Column(Integer, comment="折扣")
     allergy = Column(String(500), comment="过敏史")
+    health_desc = Column(String(500), comment="健康情况说明")
 
 
 class Guardian(Base):

@@ -29,6 +29,7 @@ class StudentCreate(BaseModel):
     id_type: Optional[int] = None
     id_card: Optional[str] = None
     health_status: Optional[int] = None
+    health_desc: Optional[str] = None
     education: Optional[str] = None
     discount: Optional[int] = None
     allergy: Optional[str] = None

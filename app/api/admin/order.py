@@ -422,7 +422,7 @@ def export_to_excel(
         "订单序号", "订单编号", "课程id", "线路id", "用户id", "出发时间",
         "订单价格", "订单创建时间", "支付时间", "报名途径", "线上还是线下订单", "订单状态",
         "姓名", "性别", "学校", "年级", "班级", "手机号", "身份证号",
-        "过敏史", "健康状况", "身高", "衣服尺码", "监护人手机号", "监护人姓名",
+        "过敏史", "健康状况", "健康情况说明", "身高", "衣服尺码", "监护人手机号", "监护人姓名",
         "监护人关系", "监护人身份证号",
     ]
     ws.append(headers)
@@ -464,6 +464,7 @@ def export_to_excel(
             aes_decrypt(stu.id_card) if stu and stu.id_card else "",
             stu.allergy if stu else "",
             stu.health_status if stu else "",
+            stu.health_desc if stu else "",
             stu.height if stu else "",
             stu.cloth if stu else "",
             aes_decrypt(gua.mobile) if gua and gua.mobile else "",
