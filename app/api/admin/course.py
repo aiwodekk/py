@@ -104,6 +104,7 @@ def update_course_action(body: dict, db: Session = Depends(get_db)):
 
 @router.post("/addRules", response_model=Result)
 def add_rules(body: List[dict], db: Session = Depends(get_db)):
+    created = []
     for rule_data in body:
         rule = CourseRule(
             course_id=rule_data.get("course_id"),
@@ -116,8 +117,10 @@ def add_rules(body: List[dict], db: Session = Depends(get_db)):
             end_time=rule_data.get("end_time", rule_data.get("endTime")),
         )
         db.add(rule)
+        db.flush()
+        created.append(rule.id)
     db.commit()
-    return Result.success("添加成功")
+    return Result.success("添加成功", created)
 
 
 @router.delete("/deletePictureOfCourse", response_model=Result)

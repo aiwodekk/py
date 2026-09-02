@@ -280,3 +280,16 @@ Traceback (most recent call last):
                 ^^^^
 NameError: name 'Path' is not defined
 
+[2026-09-02 02:54:09] [ERROR] [app.error_handler] [request:37037b17f736] [user:-] Database error: (pymysql.err.OperationalError) (1054, "Unknown column 'course_user.status' in 'field list'")
+[SQL: SELECT course_user.id AS course_user_id, course_user.course_id AS course_user_course_id, course_user.user_id AS course_user_user_id, course_user.status AS course_user_status 
+FROM course_user 
+WHERE course_user.user_id = %(user_id_1)s AND course_user.course_id = %(course_id_1)s 
+ LIMIT %(param_1)s]
+[parameters: {'user_id_1': 2, 'course_id_1': 1, 'param_1': 1}]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) path=/api/info/isLikeCourse
+[2026-09-02 02:54:40] [ERROR] [app.error_handler] [request:ee1923b7703f] [user:-] Database error: (pymysql.err.OperationalError) (1054, "Unknown column 'course_user.status' in 'field list'")
+[SQL: SELECT course_user.id AS course_user_id, course_user.course_id AS course_user_course_id, course_user.user_id AS course_user_user_id, course_user.status AS course_user_status 
+FROM course_user 
+WHERE course_user.user_id = %(user_id_1)s]
+[parameters: {'user_id_1': 2}]
+(Background on this error at: https://sqlalche.me/e/20/e3q8) path=/api/info/course
