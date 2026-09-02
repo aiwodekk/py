@@ -5,7 +5,7 @@ from app.core.database import get_db
 from app.core.deps import get_current_user, require_roles
 from app.models.user import User, UserRole
 from app.models.course import Course, CourseRule, CoursePicture, CourseRulePicture, CourseUser
-from app.schemas.common import Result
+from app.schemas.common import Result, _serialize
 from app.schemas.course import CourseCreate, CourseRuleCreate, CourseRuleUpdate
 
 router = APIRouter(dependencies=[Depends(require_roles(UserRole.SUPER_ADMIN.value, UserRole.ADMIN.value))])
@@ -226,6 +226,16 @@ def delete_picture_of_course_rule(courseRuleId: int, body: dict, db: Session = D
 
 # ===== CRUD routes =====
 
+def _course_pictures(db: Session, course_id: int) -> List[str]:
+    return [p.url for p in db.query(CoursePicture).filter(CoursePicture.course_id == course_id).all()]
+
+
+def _serialize_course(db: Session, course) -> dict:
+    d = _serialize(course)
+    d["pictures"] = _course_pictures(db, course.id)
+    return d
+
+
 @router.get("", response_model=Result)
 def get_courses(
     name: Optional[str] = Query(None),
@@ -241,7 +251,8 @@ def get_courses(
         q = q.filter(Course.topic.like(f"%{topic}%"))
     total = q.count()
     courses = q.order_by(Course.weight.desc()).offset((page - 1) * size).limit(size).all()
-    return Result.success("请求成功", {"items": courses, "total": total})
+    items = [_serialize_course(db, c) for c in courses]
+    return Result.success("请求成功", {"items": items, "total": total})
 
 
 @router.get("/{course_id}", response_model=Result)
@@ -249,7 +260,7 @@ def get_course(course_id: int, db: Session = Depends(get_db)):
     course = db.query(Course).filter(Course.id == course_id).first()
     if not course:
         return Result.not_found()
-    return Result.success("请求成功", course)
+    return Result.success("请求成功", _serialize_course(db, course))
 
 
 @router.get("/{course_id}/pictures", response_model=Result)

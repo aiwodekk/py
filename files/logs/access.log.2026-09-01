@@ -35,7 +35,8 @@ ses/1/pictures status=200 elapsed=21.7ms user=-
 [2026-09-01 01:00:54] [INFO] [app.access] [request:3b328c510cc6] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
 [2026-09-01 01:00:54] [INFO] [app.access] [request:23701452c900] [user:-] REQ GET /api/stream/normal/courses/7/pictures query={} body=None client=172.19.0.1
 [2026-09-01 01:00:54] [INFO] [app.access] [request:da78a9e8d23b] [user:-] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=17.9ms user=-
-[2026-09-01 01:00:54] [INFO] [app.access] [request:acdb3665eebd] [user:-] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=24.9ms user=-
+[2026-09-01 01:00:54] [INFO] [app[2026-09-02 02:19:05] [INFO] [app] [request:-] [user:-] Application shutting down...
+s status=200 elapsed=24.9ms user=-
 [2026-09-01 01:00:54] [INFO] [app.access] [request:3b328c510cc6] [user:-] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=20.6ms user=-
 [2026-09-01 01:00:54] [INFO] [app.access] [request:23701452c900] [user:-] RES GET /api/stream/normal/courses/7/pictures status=200 elapsed=22.3ms user=-
 [2026-09-01 01:00:56] [INFO] [app.access] [request:6a3efedabb37] [user:-] REQ GET /api/stream/normal/courses/1 query={} body=None client=172.19.0.1
