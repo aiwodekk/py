@@ -7,6 +7,15 @@ from app.core.config import get_settings
 settings = get_settings()
 
 
+class SafeFormatter(logging.Formatter):
+    """在 format() 时对缺失字段做兜底，避免第三方 logger(如 starlette)触发 KeyError。"""
+
+    def format(self, record):
+        record.request_id = getattr(record, "request_id", "-")
+        record.user_id = getattr(record, "user_id", "-")
+        return super().format(record)
+
+
 class ContextFilter(logging.Filter):
     def filter(self, record):
         record.request_id = getattr(record, "request_id", "-")
@@ -26,7 +35,7 @@ def setup_logging() -> logging.Logger:
     if root_logger.handlers:
         return root_logger
 
-    fmt = logging.Formatter(
+    fmt = SafeFormatter(
         "[%(asctime)s] [%(levelname)s] [%(name)s] [request:%(request_id)s] [user:%(user_id)s] %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
     )

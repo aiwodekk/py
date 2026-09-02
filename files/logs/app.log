@@ -4572,3 +4572,79 @@ dy=None client=172.19.0.1
 [2026-09-01 07:04:13] [INFO] [app.access] [request:4be33bfc5d42] [user:6] RES GET /api/stream/normal/courses/1 status=200 elapsed=18.0ms user=6
 [2026-09-01 07:04:13] [INFO] [app.access] [request:04e956ad80ee] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '1'} body=None client=172.19.0.1
 [2026-09-01 07:04:13] [INFO] [app.access] [request:04e956ad80ee] [user:6] RES GET /api/info/isLikeCourse status=200 elapsed=13.7ms user=6
+[2026-09-01 07:57:29] [INFO] [app] [request:-] [user:-] Application shutting down...
+[2026-09-01 07:58:15] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-01 07:58:15] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-01 07:58:15] [INFO] [app] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-01 09:43:34] [INFO] [app.access] [request:301dfb99f414] [user:-] REQ GET /api/info/order query={} body=None client=172.19.0.1
+[2026-09-01 09:43:34] [INFO] [app.access] [request:301dfb99f414] [user:6] RES GET /api/info/order status=200 elapsed=246.5ms user=6
+[2026-09-01 09:43:34] [INFO] [app.access] [request:caacf15533ef] [user:-] REQ GET /api/stream/normal/courses/1 query={} body=None client=172.19.0.1
+[2026-09-01 09:43:35] [INFO] [app.access] [request:caacf15533ef] [user:6] RES GET /api/stream/normal/courses/1 status=200 elapsed=27.2ms user=6
+[2026-09-01 09:43:40] [INFO] [app.access] [request:871cfa15c5c1] [user:-] REQ GET /api/info/getLikeCourse query={} body=None client=172.19.0.1
+[2026-09-01 09:43:40] [INFO] [app.access] [request:871cfa15c5c1] [user:6] RES GET /api/info/getLikeCourse status=200 elapsed=22.3ms user=6
+[2026-09-01 09:43:40] [INFO] [app.access] [request:134c6c89f591] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-01 09:43:40] [INFO] [app.access] [request:134c6c89f591] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=6.4ms user=6
+[2026-09-02 00:59:29] [INFO] [app.access] [request:d1ab5d832800] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:3146aef16c74] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:3146aef16c74] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=107.4ms user=6
+
+[2026-09-02 00:59:29] [INFO] [app.access] [request:d6b3b4bd9036] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:5f3da67c04ca] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:5ed74238a3d0] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:37c030cadb06] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:9bdd8684721f] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:d6b3b4bd9036] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=23.7ms user=6
+[2026-09-02 00:59:29] [INFO] [app.access] [request:5f3da67c04ca] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=25.8ms user=6
+[2026-09-02 00:59:29] [INFO] [app.access] [request:37c030cadb06] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=17.7ms user=6
+[2026-09-02 00:59:29] [INFO] [app.access] [request:6a58ba934b2a] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:5ed74238a3d0] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=29.9ms user=6
+[2026-09-02 00:59:29] [INFO] [app.access] [request:1532ab2a0c87] [user:-] REQ GET /api/stream/normal/courses/7/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:f319a025d760] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:1532ab2a0c87] [user:6] RES GET /api/stream/normal/courses/7/pictures status=200 elapsed=11.0ms user=6
+[2026-09-02 00:59:29] [INFO] [app.access] [request:f319a025d760] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=9.4ms user=6
+
+[2026-09-02 00:59:29] [INFO] [app.access] [request:da54bfe4eb0d] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-02 00:59:29] [INFO] [app.access] [request:da54bfe4eb0d] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=82.1ms user=6
+[2026-09-02 01:07:07] [INFO] [app.access] [request:f6b64c4a6064] [user:-] REQ GET /api/stream/normal/information query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 01:07:07] [INFO] [app.access] [request:f6b64c4a6064] [user:6] RES GET /api/stream/normal/information status=200 elapsed=23.2ms user=6
+[2026-09-02 01:10:26] [INFO] [app.access] [request:2e4c48feac42] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:cc5e4a4650ab] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:2e4c48feac42] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=22.9ms user=6
+[2026-09-02 01:10:26] [INFO] [app.access] [request:cc5e4a4650ab] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=32.0ms user=6
+[2026-09-02 01:10:26] [INFO] [app.access] [request:0c4515cc97ad] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:80e7c332e3e7] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:0c4515cc97ad] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=7.4ms user=6
+.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:f07db9a59ce2] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:6d681372871d] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:7328f57c757d] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:400a7742be60] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:80e7c332e3e7] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=19.7ms user=6
+[2026-09-02 01:10:26] [INFO] [app.access] [request:c5aa8a5df47d] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:a531ce1c34eb] [user:-] REQ GET /api/stream/normal/courses/7/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:10:26] [INFO] [app.access] [request:6d681372871d] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=17.1ms user=6
+[2026-09-02 01:10:26] [INFO] [app.access] [request:400a7742be60] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=15.8ms user=6
+[2026-09-02 01:10:26] [INFO] [app.access] [request:c5aa8a5df47d] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=9.6ms user=6
+[2026-09-02 01:10:26] [INFO] [app.access] [request:7328f57c757d] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=21.8ms user=6
+[2026-09-02 01:10:26] [INFO] [app.access] [request:a531ce1c34eb] [user:6] RES GET /api/stream/normal/courses/7/pictures status=200 elapsed=19.2ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:2f9abb6fc98f] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:151d4cd86aca] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:151d4cd86aca] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=10.6ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:2f9abb6fc98f] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=13.4ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:dfecc56dbd22] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:57dae527ce45] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:becc35f87d3a] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:38d2282ead3f] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:0f1e9ceeee27] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:060f4310717c] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:dfecc56dbd22] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=13.1ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:becc35f87d3a] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=12.6ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:57dae527ce45] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=18.2ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:3edc39e2186b] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:84c3def682cf] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:060f4310717c] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=15.8ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:3edc39e2186b] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=8.6ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:84c3def682cf] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=7.4ms user=6
+.0.1
+[2026-09-02 01:22:24] [INFO] [app.access] [request:38d2282ead3f] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=27.3ms user=6
+[2026-09-02 01:22:24] [INFO] [app.access] [request:9cca41793f8d] [user:6] RES GET /api/stream/normal/courses/7/pictures status=200 elapsed=13.0ms user=6
