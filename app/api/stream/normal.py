@@ -1,7 +1,7 @@
 from typing import Optional
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
-from sqlalchemy import desc
+from sqlalchemy import desc, or_
 from app.core.database import get_db
 from app.core.deps import get_current_user
 from app.models.user import User
@@ -34,6 +34,7 @@ def get_user_info(user_id: int, db: Session = Depends(get_db)):
 def list_courses(
     topic: Optional[str] = Query(None),
     home_foreign: Optional[int] = Query(None),
+    keyword: Optional[str] = Query(None),
     page: int = Query(1, ge=1),
     size: int = Query(10, ge=1, le=100),
     db: Session = Depends(get_db),
@@ -43,6 +44,15 @@ def list_courses(
         q = q.filter(Course.topic == topic)
     if home_foreign is not None:
         q = q.filter(Course.home_foreign == home_foreign)
+    if keyword:
+        pattern = f"%{keyword}%"
+        q = q.filter(or_(
+            Course.name.like(pattern),
+            Course.schedule.like(pattern),
+            Course.topic.like(pattern),
+            Course.position.like(pattern),
+            Course.introduction.like(pattern),
+        ))
     total = q.count()
     courses = q.order_by(Course.weight.desc()).offset((page - 1) * size).limit(size).all()
     return Result.success("请求成功", {"items": courses, "total": total})
