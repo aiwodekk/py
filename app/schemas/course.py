@@ -12,8 +12,8 @@ class CourseCreate(BaseModel):
     duration_night: int = Field(..., ge=0)
     position: str = Field(..., max_length=20)
     weight: int = Field(default=0, ge=0)
-    introduction: str = Field(..., max_length=2000)
-    feature: str = Field(..., max_length=2000)
+    introduction: str = Field(..., max_length=60000)
+    feature: str = Field(..., max_length=60000)
     service: Optional[str] = None
     schedule: Optional[str] = None
     home_foreign: int = Field(default=0)

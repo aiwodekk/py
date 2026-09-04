@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, DateTime, Numeric, ForeignKey
+from sqlalchemy import Column, Integer, String, Text, DateTime, Numeric, ForeignKey
 from sqlalchemy.sql import func
 from app.core.database import Base
 
@@ -15,8 +15,8 @@ class Course(Base):
     duration_night = Column(Integer, nullable=False, comment="持续夜晚数")
     position = Column(String(20), nullable=False, comment="课程地点")
     weight = Column(Integer, nullable=False, default=0, comment="权重")
-    introduction = Column(String(2000), nullable=False, comment="课程介绍")
-    feature = Column(String(2000), nullable=False, comment="课程特色")
+    introduction = Column(Text, nullable=False, comment="课程介绍")
+    feature = Column(Text, nullable=False, comment="课程特色")
     service = Column(String(2000), comment="课程服务/封面图片")
     schedule = Column(String(2000), comment="课程安排/搜索关键词")
     home_foreign = Column(Integer, nullable=False, default=0, comment="0-国内 1-国外")
