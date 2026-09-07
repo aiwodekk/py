@@ -20,6 +20,7 @@ class StudentCreate(BaseModel):
     name: str
     gender: Optional[int] = None
     height: Optional[int] = None
+    weight: Optional[float] = None
     cloth: Optional[str] = None
     birthday: Optional[date] = None
     grade: Optional[str] = None

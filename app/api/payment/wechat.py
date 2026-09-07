@@ -22,7 +22,7 @@ settings = get_settings()
 
 
 STUDENT_FIELDS = (
-    "name", "gender", "height", "cloth", "birthday", "grade", "classes",
+    "name", "gender", "height", "weight", "cloth", "birthday", "grade", "classes",
     "minzu", "mobile", "id_type", "id_card", "health_status", "health_desc", "education", "discount", "allergy",
 )
 GUARDIAN_FIELDS = ("mobile", "name", "role", "id_type", "id_card")

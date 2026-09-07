@@ -50,6 +50,7 @@ class Students(Base):
     name = Column(String(30), nullable=False, comment="姓名")
     gender = Column(Integer, comment="性别")
     height = Column(Integer, comment="身高cm")
+    weight = Column(Numeric(5, 2), comment="体重kg")
     cloth = Column(String(30), comment="衣服尺码")
     birthday = Column(DateTime, comment="生日")
     grade = Column(String(30), comment="年级")
