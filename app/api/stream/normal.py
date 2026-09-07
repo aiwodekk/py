@@ -10,6 +10,7 @@ from app.models.post import Post, PostPicture, PostLiker
 from app.models.comment import Comment
 from app.models.information import Information
 from app.models.school import School
+from app.models.cloth_size import ClothSize, ClothSizePicture
 from app.schemas.common import Result
 
 router = APIRouter()
@@ -76,6 +77,26 @@ def get_course_detail(course_id: int, db: Session = Depends(get_db)):
 def get_course_pictures(course_id: int, db: Session = Depends(get_db)):
     pictures = db.query(CoursePicture).filter(CoursePicture.course_id == course_id).all()
     return Result.success("请求成功", [p.url for p in pictures])
+
+
+@router.get("/normal/cloth-sizes", response_model=Result)
+def list_cloth_sizes(db: Session = Depends(get_db)):
+    sizes = db.query(ClothSize).order_by(ClothSize.sort_order, ClothSize.id).all()
+    result = []
+    for s in sizes:
+        pictures = (
+            db.query(ClothSizePicture)
+            .filter(ClothSizePicture.cloth_size_id == s.id)
+            .order_by(ClothSizePicture.sort_order, ClothSizePicture.id)
+            .all()
+        )
+        result.append({
+            "id": s.id,
+            "name": s.name,
+            "sort_order": s.sort_order,
+            "pictures": [p.url for p in pictures],
+        })
+    return Result.success("请求成功", result)
 
 
 @router.get("/normal/posts", response_model=Result)

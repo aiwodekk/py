@@ -34,3 +34,1305 @@
 [2026-09-07 02:03:07] [INFO] [app.access] [request:eadd029a83bb] [user:6] RES GET /api/dislikeCourse status=200 elapsed=11.8ms user=6
 [2026-09-07 02:03:08] [INFO] [app.access] [request:7f27019abfab] [user:-] REQ GET /api/likeCourse query={'courseId': '11'} body=None client=172.19.0.1
 [2026-09-07 02:03:08] [INFO] [app.access] [request:7f27019abfab] [user:6] RES GET /api/likeCourse status=200 elapsed=12.0ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:53756d13f90c] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:82e9918b8c81] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:53756d13f90c] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=15.7ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:82e9918b8c81] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=29.0ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:6b8361745509] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:993b66815423] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:4a027a483473] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:00b20f03a6d6] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:da2ccb0f4e23] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:6e66d3855180] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:993b66815423] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=14.9ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:541b712bcf68] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:fdf560aa311a] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:00b20f03a6d6] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=20.6ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:4a027a483473] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=25.8ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:8d8257145d02] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:541b712bcf68] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=18.0ms user=6
+0.1
+[2026-09-07 02:11:43] [INFO] [app.access] [request:da2ccb0f4e23] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=30.1ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:8d8257145d02] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=15.7ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:fdf560aa311a] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=34.0ms user=6
+[2026-09-07 02:11:43] [INFO] [app.access] [request:6a50f8006078] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=25.4ms user=6
+[2026-09-07 02:11:45] [INFO] [app.access] [request:6a29ba3bb212] [user:-] REQ GET /api/stream/normal/courses/11 query={} body=None client=172.19.0.1
+[2026-09-07 02:11:45] [INFO] [app.access] [request:6a29ba3bb212] [user:6] RES GET /api/stream/normal/courses/11 status=200 elapsed=8.3ms user=6
+[2026-09-07 02:11:45] [INFO] [app.access] [request:67140a627fd4] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '11'} body=None client=172.19.0.1
+[2026-09-07 02:11:45] [INFO] [app.access] [request:67140a627fd4] [user:6] RES GET /api/info/isLikeCourse status=200 elapsed=7.0ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:2befac3c0365] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:10b6743192fc] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:2befac3c0365] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=17.9ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:10b6743192fc] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=17.4ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:18cbbe3dddb9] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:dc37da23e887] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:5c65fa42a99a] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:44de0c688ea3] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:18cbbe3dddb9] [user:6] RES GET /api/stream/normal/courses/11/pictures status=200 elapsed=23.7ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:6bd5fa25b6a9] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:44de0c688ea3] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=8.8ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:5c65fa42a99a] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=14.1ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:f0b27ec6436f] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:d9ad714e67fc] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:894171b77602] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=9.4ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:d9ad714e67fc] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=6.7ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:f0b27ec6436f] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=11.4ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:14ba0aaa4278] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 02:12:12] [INFO] [app.access] [request:14ba0aaa4278] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=24.2ms user=6
+[2026-09-07 02:12:12] [INFO] [app.access] [request:6bd5fa25b6a9] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=56.1ms user=6
+[2026-09-07 02:12:13] [INFO] [app.access] [request:132b478a5844] [user:-] REQ GET /api/stream/normal/courses/11 query={} body=None client=172.19.0.1
+[2026-09-07 02:12:13] [INFO] [app.access] [request:132b478a5844] [user:6] RES GET /api/stream/normal/courses/11 status=200 elapsed=13.0ms user=6
+[2026-09-07 02:12:13] [INFO] [app.access] [request:ae67e98db37c] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '11'} body=None client=172.19.0.1
+[2026-09-07 02:12:13] [INFO] [app.access] [request:ae67e98db37c] [user:6] RES GET /api/info/isLikeCourse status=200 elapsed=11.0ms user=6
+[2026-09-07 06:18:38] [INFO] [app.access] [request:05080b425c32] [user:-] REQ GET /api/basic/orders/getOrdersMultiple query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:05080b425c32] [user:1] RES GET /api/basic/orders/getOrdersMultiple status=200 elapsed=148.6ms user=1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:ddff17e4af4f] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/guardians query={} body=None client=172.19.0.1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:293f29614174] [user:-] REQ GET /api/basic/orders/OFF1CAC8C41795B494C/students query={} body=None client=172.19.0.1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:ddff17e4af4f] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/guardians status=200 elapsed=43.9ms user=1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:293f29614174] [user:1] RES GET /api/basic/orders/OFF1CAC8C41795B494C/students status=200 elapsed=106.6ms user=1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:f4d22c1bf50a] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/students query={} body=None client=172.19.0.1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:c3764ff82d3d] [user:-] REQ GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians query={} body=None client=172.19.0.1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:f4d22c1bf50a] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/students status=200 elapsed=25.8ms user=1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:c3764ff82d3d] [user:1] RES GET /api/basic/orders/OFFA695AB7F3A2A449E/guardians status=200 elapsed=96.0ms user=1
+[2026-09-07 06:18:38] [INFO] [app.access] [request:83776b64f618] [user:-] REQ GET /api/basic/orders/OFFA7DB16455E5844E6/students query={} body=None client=172.19.0.1
+
+[2026-09-07 06:18:38] [INFO] [app.access] [request:bedaa4e75a77] [user:1] RES GET /api/basic/orders/OFFA7DB16455E5844E6/guardians status=200 elapsed=17.0ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:4070b687b652] [user:-] REQ GET /api/basic/orders/ORD810BACC4EC6748C1/students query={} body=None client=172.19.0.1
+
+[2026-09-07 06:18:39] [INFO] [app.access] [request:2fc7177639fa] [user:1] RES GET /api/basic/orders/ORD810BACC4EC6748C1/guardians status=200 elapsed=8.6ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:2ec859de1842] [user:-] REQ GET /api/basic/orders/ORD90BAB962D2AE4133/guardians query={} body=None client=172.19.0.1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:2ec859de1842] [user:1] RES GET /api/basic/orders/ORD90BAB962D2AE4133/guardians status=200 elapsed=10.3ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:8385c2019917] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/students query={} body=None client=172.19.0.1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:d2cd651052c7] [user:-] REQ GET /api/basic/orders/ORDDFB337C87DDC4196/guardians query={} body=None client=172.19.0.1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:8385c2019917] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/students status=200 elapsed=11.6ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:d2cd651052c7] [user:1] RES GET /api/basic/orders/ORDDFB337C87DDC4196/guardians status=200 elapsed=11.8ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:dc5b8d1cbc7c] [user:-] REQ GET /api/basic/orders/ORDDC8F7211A8224015/guardians query={} body=None client=172.19.0.1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:dc5b8d1cbc7c] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/guardians status=200 elapsed=7.5ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:e722942d77b6] [user:1] RES GET /api/basic/orders/ORDDC8F7211A8224015/students status=200 elapsed=9.4ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:16a97a60a752] [user:-] REQ GET /api/basic/orders/ORD2026000007/students query={} body=None client=172.19.0.1
+
+[2026-09-07 06:18:39] [INFO] [app.access] [request:a92dc5524537] [user:1] RES GET /api/basic/orders/ORD2026000007/guardians status=200 elapsed=6.3ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:16a97a60a752] [user:1] RES GET /api/basic/orders/ORD2026000007/students status=200 elapsed=6.8ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:abfcc3aeae66] [user:-] REQ GET /api/basic/orders/ORD2026000017/students query={} body=None client=172.19.0.1
+
+[2026-09-07 06:18:39] [INFO] [app.access] [request:711507e19bf3] [user:1] RES GET /api/basic/orders/ORD2026000017/guardians status=200 elapsed=7.0ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:abfcc3aeae66] [user:1] RES GET /api/basic/orders/ORD2026000017/students status=200 elapsed=7.9ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:3ecaa34d8da7] [user:-] REQ GET /api/basic/orders/ORD2026000005/guardians query={} body=None client=172.19.0.1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:3ecaa34d8da7] [user:1] RES GET /api/basic/orders/ORD2026000005/guardians status=200 elapsed=6.6ms user=1
+[2026-09-07 06:18:39] [INFO] [app.access] [request:afad2fac1291] [user:1] RES GET /api/basic/orders/ORD2026000005/students status=200 elapsed=7.5ms user=1
+[2026-09-07 06:18:43] [INFO] [app.access] [request:54dbba7f9a5c] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:18:43] [WARNING] [app.access] [request:54dbba7f9a5c] [user:1] RES GET /api/basic/cloth-sizes status=404 elapsed=5.6ms user=1
+[2026-09-07 06:18:45] [INFO] [app.access] [request:ff330ffb5b2d] [user:-] REQ GET /api/basic/information query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:18:45] [INFO] [app.access] [request:ff330ffb5b2d] [user:1] RES GET /api/basic/information status=200 elapsed=27.6ms user=1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:f3c183949b49] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:fe8a7335cd6d] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:f3c183949b49] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=21.8ms user=6
+
+[2026-09-07 06:19:24] [INFO] [app.access] [request:adade9ba5ebc] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:d671179a4f2e] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:1e44c75cd632] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:55312ca14c16] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:adade9ba5ebc] [user:6] RES GET /api/stream/normal/courses/11/pictures status=200 elapsed=13.4ms user=6
+.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:55312ca14c16] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=10.1ms user=6
+0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:d671179a4f2e] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=19.1ms user=6
+[2026-09-07 06:19:24] [INFO] [app.access] [request:8cb42270b42d] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=12.1ms user=6
+[2026-09-07 06:19:24] [INFO] [app.access] [request:03cab1f510f9] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:1e44c75cd632] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=20.2ms user=6
+0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:5c6c18fabac0] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=14.9ms user=6
+[2026-09-07 06:19:24] [INFO] [app.access] [request:cf7a5a990580] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:24] [INFO] [app.access] [request:cf7a5a990580] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=9.9ms user=6
+[2026-09-07 06:19:24] [INFO] [app.access] [request:f82374a2f37c] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=126.7ms user=6
+[2026-09-07 06:19:31] [INFO] [app.access] [request:2ac9e3f90a9c] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:191e35d4e940] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:2ac9e3f90a9c] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=19.0ms user=6
+[2026-09-07 06:19:31] [INFO] [app.access] [request:191e35d4e940] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=22.5ms user=6
+[2026-09-07 06:19:31] [INFO] [app.access] [request:b3ed1d77cd69] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:b52f52e03816] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:b3ed1d77cd69] [user:6] RES GET /api/stream/normal/courses/11/pictures status=200 elapsed=9.5ms user=6
+0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:ec4aede62462] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:a28868d02d85] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:b52f52e03816] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=20.3ms user=6
+[2026-09-07 06:19:31] [INFO] [app.access] [request:2009a118c1f6] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:37bd13be8e30] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:ec4aede62462] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=10.4ms user=6
+[2026-09-07 06:19:31] [INFO] [app.access] [request:e6c4c6acd1bf] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:a28868d02d85] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=14.8ms user=6
+0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:e6c4c6acd1bf] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=9.8ms user=6
+[2026-09-07 06:19:31] [INFO] [app.access] [request:37bd13be8e30] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=16.5ms user=6
+[2026-09-07 06:19:31] [INFO] [app.access] [request:3f6ceeda2dc3] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=10.2ms user=6
+[2026-09-07 06:19:31] [INFO] [app.access] [request:bde88e871cbb] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:31] [INFO] [app.access] [request:bde88e871cbb] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=12.5ms user=6
+[2026-09-07 06:19:45] [INFO] [app.access] [request:3fc7fccf27f9] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:c429b14bd10f] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:c429b14bd10f] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=10.6ms user=6
+[2026-09-07 06:19:45] [INFO] [app.access] [request:3fc7fccf27f9] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=13.9ms user=6
+[2026-09-07 06:19:45] [INFO] [app.access] [request:1f690ed3117e] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:aeb188c8b62a] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:429e0a975a32] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:aeb188c8b62a] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=7.9ms user=6
+[2026-09-07 06:19:45] [INFO] [app.access] [request:06e9d3906cd9] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:6c1975005f1a] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:c571ec5b161a] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=7.6ms user=6
+6
+[2026-09-07 06:19:45] [INFO] [app.access] [request:6c1975005f1a] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=6.5ms user=6
+[2026-09-07 06:19:45] [INFO] [app.access] [request:2dddf28b2d73] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:429e0a975a32] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=21.3ms user=6
+0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:2dddf28b2d73] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=6.2ms user=6
+
+[2026-09-07 06:19:45] [INFO] [app.access] [request:c78c2f86ccec] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=7.4ms user=6
+[2026-09-07 06:19:45] [INFO] [app.access] [request:ebfcc828617f] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:45] [INFO] [app.access] [request:ebfcc828617f] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=8.4ms user=6
+[2026-09-07 06:19:56] [INFO] [app.access] [request:a207ed70e2c2] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:e181309f5ecb] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:a207ed70e2c2] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=23.4ms user=6
+[2026-09-07 06:19:56] [INFO] [app.access] [request:e181309f5ecb] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=34.9ms user=6
+[2026-09-07 06:19:56] [INFO] [app.access] [request:52c1aa8d0bba] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:2351832166bf] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:2351832166bf] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=8.3ms user=6
+0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:c08a6b7f09ca] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:a9d65818c94d] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:26a102d93d32] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:65f615c67e0d] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:426e0bfddbd7] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:c44015b128f0] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:a9d65818c94d] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=16.7ms user=6
+[2026-09-07 06:19:56] [INFO] [app.access] [request:26a102d93d32] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=18.6ms user=6
+2026-09-07 06:19:56] [INFO] [app.access] [request:426e0bfddbd7] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=14.9ms user=6
+[2026-09-07 06:19:56] [INFO] [app.access] [request:2582b213385c] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:19:56] [INFO] [app.access] [request:2582b213385c] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=10.8ms user=6
+[2026-09-07 06:20:02] [INFO] [app.access] [request:a1af9776b20c] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:ae10c107f2b4] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:a1af9776b20c] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=13.8ms user=6
+[2026-09-07 06:20:02] [INFO] [app.access] [request:ae10c107f2b4] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=14.7ms user=6
+[2026-09-07 06:20:02] [INFO] [app.access] [request:28b19ba1ce8c] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:4982a125c19b] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:d3e8080a16e9] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:6cb3a68f9d6e] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:19dfccd54231] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:8127db8b6bfe] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:6cb3a68f9d6e] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=10.4ms user=6
+[2026-09-07 06:20:02] [INFO] [app.access] [request:73cf407a8eaa] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:3baadb246b1e] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:049f031c67f0] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:8127db8b6bfe] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=12.3ms user=6
+[2026-09-07 06:20:02] [INFO] [app.access] [request:73cf407a8eaa] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=10.2ms user=6
+[2026-09-07 06:20:02] [INFO] [app.access] [request:d3e8080a16e9] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=25.5ms user=6
+[2026-09-07 06:20:02] [INFO] [app.access] [request:19dfccd54231] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=23.8ms user=6
+[2026-09-07 06:20:02] [INFO] [app.access] [request:e07ad6aee7cf] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:02] [INFO] [app.access] [request:049f031c67f0] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=21.0ms user=6
+[2026-09-07 06:20:03] [INFO] [app.access] [request:e07ad6aee7cf] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=14.3ms user=6
+[2026-09-07 06:20:09] [INFO] [app.access] [request:be09354b06ed] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:20:09] [INFO] [app.access] [request:6de9907c7e85] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:20:09] [INFO] [app.access] [request:be09354b06ed] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=13.8ms user=6
+[2026-09-07 06:20:09] [INFO] [app.access] [request:6de9907c7e85] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=11.0ms user=6
+[2026-09-07 06:20:09] [INFO] [app.access] [request:5e4bdb62b20e] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:09] [INFO] [app.access] [request:f232914a272f] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:09] [INFO] [app.access] [request:5e4bdb62b20e] [user:6] RES GET /api/stream/normal/courses/11/pictures status=200 elapsed=8.6ms user=6
+0.1
+[2026-09-07 06:20:09] [INFO] [app.access] [request:708de402c53c] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:09] [INFO] [app.access] [request:acbb1ee69fd0] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:10] [INFO] [app.access] [request:708de402c53c] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=8.2ms user=6
+[2026-09-07 06:20:10] [INFO] [app.access] [request:f232914a272f] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=19.9ms user=6
+[2026-09-07 06:20:10] [INFO] [app.access] [request:0e5468a85fe0] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:10] [INFO] [app.access] [request:1a93a6bf21c4] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:10] [INFO] [app.access] [request:4de7a3680ef9] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=22.9ms user=6
+0.1
+[2026-09-07 06:20:10] [INFO] [app.access] [request:981e54e1c4e3] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=23.6ms user=6
+[2026-09-07 06:20:10] [INFO] [app.access] [request:a647efc88b4a] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=8.2ms user=6
+
+[2026-09-07 06:20:10] [INFO] [app.access] [request:1a93a6bf21c4] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=22.6ms user=6
+[2026-09-07 06:20:10] [INFO] [app.access] [request:3e8c18143143] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:10] [INFO] [app.access] [request:3e8c18143143] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=9.5ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:46aab24bc517] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:c0a0e1e4616b] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:46aab24bc517] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=11.6ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:7d73ea953998] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:40494cbb0c38] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:0becd8732efd] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:40494cbb0c38] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=6.2ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:2fc031990eee] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:b5f78a26b97c] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:7d73ea953998] [user:6] RES GET /api/stream/normal/courses/11/pictures status=200 elapsed=12.6ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:0becd8732efd] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=6.9ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:eb6f033d3e5f] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:2fc031990eee] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=7.1ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:1770d8bcd74e] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:c89607e82a9f] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:069be9831103] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=16.5ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:eb6f033d3e5f] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=9.3ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:c89607e82a9f] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=6.5ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:b5f78a26b97c] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=16.0ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:1770d8bcd74e] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=10.7ms user=6
+[2026-09-07 06:20:25] [INFO] [app.access] [request:0d751111a8af] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:20:25] [INFO] [app.access] [request:0d751111a8af] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=6.9ms user=6
+[2026-09-07 06:20:55] [INFO] [app.main] [request:-] [user:-] Application shutting down...
+[2026-09-07 06:20:55] [INFO] [app.main] [request:-] [user:-] Application shutting down...
+[2026-09-07 06:20:58] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-07 06:20:58] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-07 06:20:58] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-09-07 06:21:10] [INFO] [app.access] [request:b1aa12cc5735] [user:-] REQ GET /api/stream/normal/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:21:10] [INFO] [app.access] [request:b1aa12cc5735] [user:-] RES GET /api/stream/normal/cloth-sizes status=200 elapsed=27.5ms user=-
+[2026-09-07 06:21:24] [INFO] [app.access] [request:a27ebc86ee9f] [user:-] REQ GET /openapi.json query={} body=None client=172.19.0.1
+[2026-09-07 06:21:25] [INFO] [app.access] [request:a27ebc86ee9f] [user:-] RES GET /openapi.json status=200 elapsed=69.7ms user=-
+[2026-09-07 06:21:44] [INFO] [app.access] [request:6f38c712a836] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:21:44] [INFO] [app.access] [request:6f38c712a836] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=12.0ms user=1
+[2026-09-07 06:21:51] [INFO] [app.access] [request:282f6236eb43] [user:-] REQ POST /api/basic/cloth-sizes query={} body={'sort_order': 99, 'name': 'XXXL'} client=172.19.0.1
+[2026-09-07 06:21:51] [INFO] [app.access] [request:282f6236eb43] [user:1] RES POST /api/basic/cloth-sizes status=200 elapsed=18.7ms user=1
+[2026-09-07 06:21:51] [INFO] [app.access] [request:19bcfac0b1b6] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '9'} body={'urls': ['/files/mock1', '/files/mock2']} client=172.19.0.1
+[2026-09-07 06:21:51] [INFO] [app.access] [request:19bcfac0b1b6] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=19.3ms user=1
+[2026-09-07 06:21:51] [INFO] [app.access] [request:acfc8b59df58] [user:-] REQ DELETE /api/basic/cloth-sizes/pictures/29716 query={} body=None client=172.19.0.1
+[2026-09-07 06:21:51] [INFO] [app.access] [request:acfc8b59df58] [user:1] RES DELETE /api/basic/cloth-sizes/pictures/29716 status=200 elapsed=8.2ms user=1
+[2026-09-07 06:21:51] [INFO] [app.access] [request:f5f64ba851b0] [user:-] REQ DELETE /api/basic/cloth-sizes/9 query={} body=None client=172.19.0.1
+[2026-09-07 06:21:51] [INFO] [app.access] [request:f5f64ba851b0] [user:1] RES DELETE /api/basic/cloth-sizes/9 status=200 elapsed=14.3ms user=1
+[2026-09-07 06:21:56] [INFO] [app.access] [request:42742aebcd50] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:21:56] [INFO] [app.access] [request:42742aebcd50] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=9.9ms user=1
+[2026-09-07 06:24:44] [INFO] [app.access] [request:a927069317f4] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:24:44] [INFO] [app.access] [request:a927069317f4] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=27.9ms user=1
+[2026-09-07 06:24:49] [INFO] [app.access] [request:d8537f798b91] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:24:49] [INFO] [app.access] [request:d8537f798b91] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=12.5ms user=1
+[2026-09-07 06:24:58] [INFO] [app.access] [request:b473c9687070] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:24:58] [INFO] [app.access] [request:b473c9687070] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=8.7ms user=1
+[2026-09-07 06:24:58] [INFO] [app.access] [request:8877f4702b69] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '1'} body={'urls': ['/files/65e837cc4adf75e581018363073f238d']} client=172.19.0.1
+[2026-09-07 06:24:58] [INFO] [app.access] [request:8877f4702b69] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=13.3ms user=1
+[2026-09-07 06:24:58] [INFO] [app.access] [request:257f48932e9b] [user:-] REQ GET /api/stream/getImage query={'url': '/files/65e837cc4adf75e581018363073f238d'} body=None client=172.19.0.1
+[2026-09-07 06:24:58] [INFO] [app.access] [request:257f48932e9b] [user:-] RES GET /api/stream/getImage status=200 elapsed=3.9ms user=-
+[2026-09-07 06:24:59] [INFO] [app.access] [request:5293443ac183] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:24:59] [INFO] [app.access] [request:5293443ac183] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=12.6ms user=1
+[2026-09-07 06:25:09] [INFO] [app.access] [request:c252f0cd0517] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:25:09] [INFO] [app.access] [request:c252f0cd0517] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=6.8ms user=1
+[2026-09-07 06:25:09] [INFO] [app.access] [request:d549d3256d8d] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '2'} body={'urls': ['/files/3514b5e9be823f8f3b0aa25cfebd296b']} client=172.19.0.1
+[2026-09-07 06:25:09] [INFO] [app.access] [request:d549d3256d8d] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=12.3ms user=1
+[2026-09-07 06:25:09] [INFO] [app.access] [request:9d11dca7ec6c] [user:-] REQ GET /api/stream/getImage query={'url': '/files/3514b5e9be823f8f3b0aa25cfebd296b'} body=None client=172.19.0.1
+[2026-09-07 06:25:09] [INFO] [app.access] [request:9d11dca7ec6c] [user:-] RES GET /api/stream/getImage status=200 elapsed=4.8ms user=-
+[2026-09-07 06:25:10] [INFO] [app.access] [request:aec97996f203] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:25:10] [INFO] [app.access] [request:aec97996f203] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=10.9ms user=1
+[2026-09-07 06:25:15] [INFO] [app.access] [request:773efeb36c89] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:25:15] [INFO] [app.access] [request:773efeb36c89] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=10.8ms user=1
+[2026-09-07 06:25:15] [INFO] [app.access] [request:324c904ec351] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '3'} body={'urls': ['/files/c4fdcfa25e066f4d41c8fd330a630289']} client=172.19.0.1
+[2026-09-07 06:25:15] [INFO] [app.access] [request:324c904ec351] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=12.9ms user=1
+[2026-09-07 06:25:15] [INFO] [app.access] [request:fc48ff6fd612] [user:-] REQ GET /api/stream/getImage query={'url': '/files/c4fdcfa25e066f4d41c8fd330a630289'} body=None client=172.19.0.1
+[2026-09-07 06:25:15] [INFO] [app.access] [request:fc48ff6fd612] [user:-] RES GET /api/stream/getImage status=200 elapsed=3.8ms user=-
+[2026-09-07 06:25:16] [INFO] [app.access] [request:6be341a066b8] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:25:16] [INFO] [app.access] [request:6be341a066b8] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=9.6ms user=1
+[2026-09-07 06:25:23] [INFO] [app.access] [request:4d35893bdfff] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:25:23] [INFO] [app.access] [request:4d35893bdfff] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=20.0ms user=1
+[2026-09-07 06:25:23] [INFO] [app.access] [request:3b2c6cd57197] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '4'} body={'urls': ['/files/5289a25ef508dc54e9876fa84089424b']} client=172.19.0.1
+[2026-09-07 06:25:23] [INFO] [app.access] [request:3b2c6cd57197] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=13.3ms user=1
+[2026-09-07 06:25:24] [INFO] [app.access] [request:21a6bc450169] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:25:24] [INFO] [app.access] [request:21a6bc450169] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=11.0ms user=1
+[2026-09-07 06:25:29] [INFO] [app.access] [request:5b1a7867142a] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:25:29] [INFO] [app.access] [request:5b1a7867142a] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=8.7ms user=1
+[2026-09-07 06:25:29] [INFO] [app.access] [request:5e25f1e37046] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '5'} body={'urls': ['/files/86a59ef7240cc3d7bc2ae2f552338393']} client=172.19.0.1
+[2026-09-07 06:25:29] [INFO] [app.access] [request:5e25f1e37046] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=12.4ms user=1
+[2026-09-07 06:25:30] [INFO] [app.access] [request:b90b0570d06f] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:25:30] [INFO] [app.access] [request:b90b0570d06f] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=12.8ms user=1
+[2026-09-07 06:25:35] [INFO] [app.access] [request:b3308025b852] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:25:35] [INFO] [app.access] [request:b3308025b852] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=9.2ms user=1
+[2026-09-07 06:25:35] [INFO] [app.access] [request:31642b32ece4] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '6'} body={'urls': ['/files/f839d76f015f94d55ef7b8097b9421a6']} client=172.19.0.1
+[2026-09-07 06:25:35] [INFO] [app.access] [request:31642b32ece4] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=13.8ms user=1
+[2026-09-07 06:25:36] [INFO] [app.access] [request:f6c16c82bdc5] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:25:36] [INFO] [app.access] [request:f6c16c82bdc5] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=12.7ms user=1
+[2026-09-07 06:25:45] [INFO] [app.access] [request:7c1c1b66c070] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:25:45] [INFO] [app.access] [request:7c1c1b66c070] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=8.8ms user=1
+[2026-09-07 06:25:45] [INFO] [app.access] [request:29c369040cdc] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '7'} body={'urls': ['/files/63bb6da8eab467826dfca3116836587b']} client=172.19.0.1
+[2026-09-07 06:25:45] [INFO] [app.access] [request:29c369040cdc] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=15.8ms user=1
+[2026-09-07 06:25:45] [INFO] [app.access] [request:be086a550be6] [user:-] REQ GET /api/stream/getImage query={'url': '/files/63bb6da8eab467826dfca3116836587b'} body=None client=172.19.0.1
+[2026-09-07 06:25:45] [INFO] [app.access] [request:be086a550be6] [user:-] RES GET /api/stream/getImage status=200 elapsed=3.8ms user=-
+[2026-09-07 06:25:46] [INFO] [app.access] [request:1e91ae4fa50d] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:25:46] [INFO] [app.access] [request:1e91ae4fa50d] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=10.7ms user=1
+[2026-09-07 06:25:53] [INFO] [app.access] [request:ff288d5a6301] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:25:53] [INFO] [app.access] [request:ff288d5a6301] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=8.5ms user=1
+[2026-09-07 06:25:53] [INFO] [app.access] [request:76717717f848] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '8'} body={'urls': ['/files/fc83631ccf91167baad0fc282778d74b']} client=172.19.0.1
+[2026-09-07 06:25:53] [INFO] [app.access] [request:76717717f848] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=14.2ms user=1
+[2026-09-07 06:25:53] [INFO] [app.access] [request:867c9b3eb7b8] [user:-] REQ GET /api/stream/getImage query={'url': '/files/fc83631ccf91167baad0fc282778d74b'} body=None client=172.19.0.1
+[2026-09-07 06:25:53] [INFO] [app.access] [request:867c9b3eb7b8] [user:-] RES GET /api/stream/getImage status=200 elapsed=9.6ms user=-
+[2026-09-07 06:25:57] [INFO] [app.access] [request:eecc3d38047e] [user:-] REQ POST /api/stream/uploadImage query={} body=None client=172.19.0.1
+[2026-09-07 06:25:57] [INFO] [app.access] [request:eecc3d38047e] [user:1] RES POST /api/stream/uploadImage status=200 elapsed=8.6ms user=1
+[2026-09-07 06:25:57] [INFO] [app.access] [request:9355d959fe74] [user:-] REQ POST /api/basic/cloth-sizes/pictures query={'size_id': '8'} body={'urls': ['/files/65e837cc4adf75e581018363073f238d']} client=172.19.0.1
+[2026-09-07 06:25:57] [INFO] [app.access] [request:9355d959fe74] [user:1] RES POST /api/basic/cloth-sizes/pictures status=200 elapsed=11.9ms user=1
+[2026-09-07 06:25:58] [INFO] [app.access] [request:abd850fb9f98] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:25:58] [INFO] [app.access] [request:abd850fb9f98] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=10.6ms user=1
+[2026-09-07 06:27:22] [INFO] [app.access] [request:6f803f67d28e] [user:-] REQ GET /api/stream/normal/courses/11 query={} body=None client=172.19.0.1
+[2026-09-07 06:27:22] [INFO] [app.access] [request:6f803f67d28e] [user:6] RES GET /api/stream/normal/courses/11 status=200 elapsed=15.3ms user=6
+[2026-09-07 06:27:22] [INFO] [app.access] [request:0cf9d19899be] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '11'} body=None client=172.19.0.1
+[2026-09-07 06:27:22] [INFO] [app.access] [request:0cf9d19899be] [user:6] RES GET /api/info/isLikeCourse status=200 elapsed=9.7ms user=6
+[2026-09-07 06:27:26] [INFO] [app.access] [request:13de045bc4ee] [user:-] REQ GET /api/stream/normal/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:27:26] [INFO] [app.access] [request:13de045bc4ee] [user:6] RES GET /api/stream/normal/cloth-sizes status=200 elapsed=16.5ms user=6
+[2026-09-07 06:27:28] [INFO] [app.access] [request:96c045b9fe18] [user:-] REQ GET /files/65e837cc4adf75e581018363073f238d query={} body=None client=172.19.0.1
+[2026-09-07 06:27:28] [ERROR] [app.middleware] [request:96c045b9fe18] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/65e837cc4adf75e581018363073f238d traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:31] [INFO] [app.access] [request:3d3296da101a] [user:-] REQ GET /files/3514b5e9be823f8f3b0aa25cfebd296b query={} body=None client=172.19.0.1
+[2026-09-07 06:27:31] [ERROR] [app.middleware] [request:3d3296da101a] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/3514b5e9be823f8f3b0aa25cfebd296b traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:32] [INFO] [app.access] [request:6980cd83b886] [user:-] REQ GET /files/c4fdcfa25e066f4d41c8fd330a630289 query={} body=None client=172.19.0.1
+[2026-09-07 06:27:32] [ERROR] [app.middleware] [request:6980cd83b886] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/c4fdcfa25e066f4d41c8fd330a630289 traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:32] [INFO] [app.access] [request:53c165b89862] [user:-] REQ GET /files/c4fdcfa25e066f4d41c8fd330a630289 query={} body=None client=172.19.0.1
+[2026-09-07 06:27:32] [ERROR] [app.middleware] [request:53c165b89862] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/c4fdcfa25e066f4d41c8fd330a630289 traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:42] [INFO] [app.access] [request:d01e8612f329] [user:-] REQ GET /files/65e837cc4adf75e581018363073f238d query={} body=None client=172.19.0.1
+[2026-09-07 06:27:42] [ERROR] [app.middleware] [request:d01e8612f329] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/65e837cc4adf75e581018363073f238d traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:42] [INFO] [app.access] [request:5b4279666886] [user:-] REQ GET /files/3514b5e9be823f8f3b0aa25cfebd296b query={} body=None client=172.19.0.1
+[2026-09-07 06:27:42] [ERROR] [app.middleware] [request:5b4279666886] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/3514b5e9be823f8f3b0aa25cfebd296b traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:42] [INFO] [app.access] [request:7060297772bf] [user:-] REQ GET /files/3514b5e9be823f8f3b0aa25cfebd296b query={} body=None client=172.19.0.1
+[2026-09-07 06:27:42] [ERROR] [app.middleware] [request:7060297772bf] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/3514b5e9be823f8f3b0aa25cfebd296b traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:43] [INFO] [app.access] [request:a9de6575f2fa] [user:-] REQ GET /files/63bb6da8eab467826dfca3116836587b query={} body=None client=172.19.0.1
+[2026-09-07 06:27:43] [ERROR] [app.middleware] [request:a9de6575f2fa] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/63bb6da8eab467826dfca3116836587b traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:44] [INFO] [app.access] [request:cfb9e3bc2b63] [user:-] REQ GET /files/65e837cc4adf75e581018363073f238d query={} body=None client=172.19.0.1
+[2026-09-07 06:27:44] [ERROR] [app.middleware] [request:cfb9e3bc2b63] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/65e837cc4adf75e581018363073f238d traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:44] [INFO] [app.access] [request:9cfdc1f854e8] [user:-] REQ GET /files/fc83631ccf91167baad0fc282778d74b query={} body=None client=172.19.0.1
+[2026-09-07 06:27:44] [ERROR] [app.middleware] [request:9cfdc1f854e8] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/fc83631ccf91167baad0fc282778d74b traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:27:44] [INFO] [app.access] [request:39631fc8412f] [user:-] REQ GET /files/fc83631ccf91167baad0fc282778d74b query={} body=None client=172.19.0.1
+[2026-09-07 06:27:44] [ERROR] [app.middleware] [request:39631fc8412f] [user:-] Unhandled exception: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given path=/files/fc83631ccf91167baad0fc282778d74b traceback=Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/streams/memory.py", line 133, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/app/app/core/middleware.py", line 85, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/middleware.py", line 60, in dispatch
+    response: Response = await call_next(request)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 189, in __call__
+    with collapse_excgroups():
+  File "/usr/local/lib/python3.11/contextlib.py", line 158, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_utils.py", line 93, in collapse_excgroups
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 191, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/core/monitor.py", line 94, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/usr/local/lib/python3.11/site-packages/starlette/middleware/exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.11/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/routing.py", line 485, in handle
+    await self.app(scope, receive, send)
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 103, in __call__
+    response = await self.get_response(path, scope)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/starlette/staticfiles.py", line 122, in get_response
+    full_path, stat_result = await anyio.to_thread.run_sync(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anyio/_backends/_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/api/stream/file.py", line 22, in lookup_path
+    full, stat = super().lookup_path(path, stat_result)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: StaticFiles.lookup_path() takes 2 positional arguments but 3 were given
+
+[2026-09-07 06:28:51] [INFO] [app.access] [request:3d7c699f3d94] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:28:51] [INFO] [app.access] [request:6393914f1b1b] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:28:51] [INFO] [app.access] [request:6393914f1b1b] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=15.2ms user=6
+[2026-09-07 06:28:51] [INFO] [app.access] [request:3d7c699f3d94] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=19.1ms user=6
+[2026-09-07 06:28:51] [INFO] [app.access] [request:cd32b0c56a27] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:51] [INFO] [app.access] [request:b3b50472f38b] [user:-] REQ GET /api/stream/normal/courses/6/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:51] [INFO] [app.access] [request:25365903aee6] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:51] [INFO] [app.access] [request:a34dc6461ba4] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=118.5ms user=6
+[2026-09-07 06:28:51] [INFO] [app.access] [request:afcdb191d1d2] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:51] [INFO] [app.access] [request:afcdb191d1d2] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=79.7ms user=6
+
+[2026-09-07 06:28:51] [INFO] [app.access] [request:3da2cb624cab] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:51] [INFO] [app.access] [request:a25b04d876fd] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=181.1ms user=6
+[2026-09-07 06:28:51] [INFO] [app.access] [request:3da2cb624cab] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=24.8ms user=6
+[2026-09-07 06:28:51] [INFO] [app.access] [request:dcb93548c93e] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:51] [INFO] [app.access] [request:b3b50472f38b] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=171.0ms user=6
+[2026-09-07 06:28:51] [INFO] [app.access] [request:615e9c78e46b] [user:6] RES GET /api/stream/normal/courses/5/pictures status=200 elapsed=50.1ms user=6
+[2026-09-07 06:28:51] [INFO] [app.access] [request:25365903aee6] [user:6] RES GET /api/stream/normal/courses/9/pictures status=200 elapsed=154.2ms user=6
+[2026-09-07 06:28:51] [INFO] [app.access] [request:dcb93548c93e] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=27.8ms user=6
+[2026-09-07 06:28:57] [INFO] [app.access] [request:f2b0d7cea71d] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:e088132afba8] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:f2b0d7cea71d] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=16.4ms user=6
+[2026-09-07 06:28:57] [INFO] [app.access] [request:e088132afba8] [user:6] RES GET /api/stream/commentedCourse status=200 elapsed=34.8ms user=6
+[2026-09-07 06:28:57] [INFO] [app.access] [request:8a96532afcbb] [user:-] REQ GET /api/stream/normal/courses/11/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:407dc8dea86e] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:8a96532afcbb] [user:6] RES GET /api/stream/normal/courses/11/pictures status=200 elapsed=10.2ms user=6
+.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:2d4b637c373d] [user:-] REQ GET /api/stream/normal/courses/9/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:fb8afd6df585] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:1e76d8b576b4] [user:6] RES GET /api/stream/normal/courses/6/pictures status=200 elapsed=9.5ms user=6
+
+[2026-09-07 06:28:57] [INFO] [app.access] [request:688c0c907745] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:407dc8dea86e] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=31.9ms user=6
+[2026-09-07 06:28:57] [INFO] [app.access] [request:d780dd3f9aa1] [user:-] REQ GET /api/stream/normal/courses/5/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:688c0c907745] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=20.1ms user=6
+[2026-09-07 06:28:57] [INFO] [app.access] [request:fb8afd6df585] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=41.0ms user=6
+0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:e5022a0c908c] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-07 06:28:57] [INFO] [app.access] [request:f203f85bd3bd] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=23.1ms user=6
+[2026-09-07 06:28:57] [INFO] [app.access] [request:e5022a0c908c] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=17.7ms user=6
+[2026-09-07 06:29:27] [INFO] [app.access] [request:80f80ba8e275] [user:-] REQ GET /api/stream/normal/courses/11 query={} body=None client=172.19.0.1
+[2026-09-07 06:29:27] [INFO] [app.access] [request:80f80ba8e275] [user:6] RES GET /api/stream/normal/courses/11 status=200 elapsed=16.7ms user=6
+[2026-09-07 06:29:27] [INFO] [app.access] [request:73ce521655f5] [user:-] REQ GET /api/info/isLikeCourse query={'courseId': '11'} body=None client=172.19.0.1
+[2026-09-07 06:29:27] [INFO] [app.access] [request:73ce521655f5] [user:6] RES GET /api/info/isLikeCourse status=200 elapsed=13.1ms user=6
+[2026-09-07 06:29:31] [INFO] [app.access] [request:3305f9abe626] [user:-] REQ GET /api/stream/normal/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 06:29:31] [INFO] [app.access] [request:3305f9abe626] [user:6] RES GET /api/stream/normal/cloth-sizes status=200 elapsed=12.4ms user=6
+[2026-09-07 06:29:34] [INFO] [app.access] [request:a506ba3eff87] [user:-] REQ GET /api/stream/getImage query={'url': '/files/63bb6da8eab467826dfca3116836587b'} body=None client=172.19.0.1
+[2026-09-07 06:29:34] [INFO] [app.access] [request:a506ba3eff87] [user:-] RES GET /api/stream/getImage status=200 elapsed=5.0ms user=-
+[2026-09-07 06:29:35] [INFO] [app.access] [request:03e9e08c10aa] [user:-] REQ GET /api/stream/getImage query={'url': '/files/fc83631ccf91167baad0fc282778d74b'} body=None client=172.19.0.1
+[2026-09-07 06:29:35] [INFO] [app.access] [request:03e9e08c10aa] [user:-] RES GET /api/stream/getImage status=200 elapsed=5.1ms user=-
+[2026-09-07 06:48:15] [INFO] [app.access] [request:d6371f4c1a13] [user:-] REQ GET /api/stream/getImage query={'url': '/files/63bb6da8eab467826dfca3116836587b'} body=None client=172.19.0.1
+[2026-09-07 06:48:15] [INFO] [app.access] [request:d6371f4c1a13] [user:-] RES GET /api/stream/getImage status=200 elapsed=4.8ms user=-
+[2026-09-07 07:54:04] [INFO] [app.access] [request:14b786166678] [user:-] REQ GET /api/basic/cloth-sizes query={} body=None client=172.19.0.1
+[2026-09-07 07:54:04] [INFO] [app.access] [request:14b786166678] [user:1] RES GET /api/basic/cloth-sizes status=200 elapsed=129.0ms user=1
+[2026-09-07 07:54:04] [INFO] [app.access] [request:312c3e7f558b] [user:-] REQ GET /api/stream/getImage query={'url': '/files/63bb6da8eab467826dfca3116836587b'} body=None client=172.19.0.1
+[2026-09-07 07:54:04] [INFO] [app.access] [request:312c3e7f558b] [user:-] RES GET /api/stream/getImage status=200 elapsed=17.9ms user=-
+[2026-09-07 07:54:04] [INFO] [app.access] [request:a84e5f9d5a3c] [user:-] REQ GET /api/stream/getImage query={'url': '/files/fc83631ccf91167baad0fc282778d74b'} body=None client=172.19.0.1
+[2026-09-07 07:54:04] [INFO] [app.access] [request:a84e5f9d5a3c] [user:-] RES GET /api/stream/getImage status=200 elapsed=54.8ms user=-
