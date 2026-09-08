@@ -52,6 +52,7 @@ def get_my_orders(
             "on_off": order.on_off,
             "course_picture": pic.url if pic else None,
             "personal_school": order.personal_school,
+            "signature_url": order.signature_url,
         }
         result.append(item)
     return Result.success("查询成功", result)
@@ -85,6 +86,26 @@ def get_my_order(
         "students": students,
         "guardians": guardians,
     })
+
+
+@router.post("/info/order/{code}/signature", response_model=Result)
+def save_order_signature(
+    code: str,
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    order = db.query(Orders).filter(Orders.code == code).first()
+    if not order:
+        return Result.error(404, "订单不存在")
+    if order.user_id != current_user.id:
+        return Result.error(403, "权限不足")
+    signature_url = body.get("signature_url")
+    if not signature_url:
+        return Result.error(400, "签名不能为空")
+    order.signature_url = str(signature_url)
+    db.commit()
+    return Result.success("签署成功", {"code": order.code, "signature_url": order.signature_url})
 
 
 @router.get("/info/course", response_model=Result)
