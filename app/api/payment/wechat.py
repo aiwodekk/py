@@ -97,6 +97,7 @@ def prepay(
         status=2,
         on_off=body.get("on_off", 0),
         personal_school=body.get("personal_school", 0),
+        signature_url=body.get("signature_url"),
     )
     db.add(order)
     db.commit()

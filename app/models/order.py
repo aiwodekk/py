@@ -24,6 +24,7 @@ class Orders(Base):
     on_off = Column(Integer, nullable=False, default=0, comment="0-线上 1-线下")
     course_picture = Column(String(2083), comment="课程照片")
     personal_school = Column(Integer, nullable=False, default=0, comment="0-个人 1-学校")
+    signature_url = Column(String(2083), comment="行前告知书电子签名图片URL")
     updated = Column(Integer, nullable=False, default=0, comment="0-未更新 1-已更新")
 
 

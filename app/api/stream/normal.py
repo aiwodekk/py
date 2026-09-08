@@ -11,6 +11,7 @@ from app.models.comment import Comment
 from app.models.information import Information
 from app.models.school import School
 from app.models.cloth_size import ClothSize, ClothSizePicture
+from app.models.pre_trip_notice import PreTripNotice
 from app.schemas.common import Result
 
 router = APIRouter()
@@ -97,6 +98,18 @@ def list_cloth_sizes(db: Session = Depends(get_db)):
             "pictures": [p.url for p in pictures],
         })
     return Result.success("请求成功", result)
+
+
+@router.get("/normal/pre-trip-notice", response_model=Result)
+def get_pre_trip_notice(db: Session = Depends(get_db)):
+    notice = db.query(PreTripNotice).order_by(PreTripNotice.id.asc()).first()
+    if not notice:
+        return Result.success("请求成功", {"content": ""})
+    return Result.success("请求成功", {
+        "id": notice.id,
+        "content": notice.content,
+        "update_time": notice.update_time.isoformat() if notice.update_time else None,
+    })
 
 
 @router.get("/normal/posts", response_model=Result)
