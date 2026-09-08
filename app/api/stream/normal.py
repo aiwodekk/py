@@ -12,6 +12,7 @@ from app.models.information import Information
 from app.models.school import School
 from app.models.cloth_size import ClothSize, ClothSizePicture
 from app.models.pre_trip_notice import PreTripNotice
+from app.models.service_agreement import ServiceAgreement
 from app.schemas.common import Result
 from app.core.timeutil import to_local_iso
 
@@ -110,6 +111,18 @@ def get_pre_trip_notice(db: Session = Depends(get_db)):
         "id": notice.id,
         "content": notice.content,
         "update_time": to_local_iso(notice.update_time),
+    })
+
+
+@router.get("/normal/service-agreement", response_model=Result)
+def get_service_agreement(db: Session = Depends(get_db)):
+    agg = db.query(ServiceAgreement).order_by(ServiceAgreement.id.asc()).first()
+    if not agg:
+        return Result.success("请求成功", {"content": ""})
+    return Result.success("请求成功", {
+        "id": agg.id,
+        "content": agg.content,
+        "update_time": to_local_iso(agg.update_time),
     })
 
 

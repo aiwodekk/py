@@ -18,6 +18,7 @@ from app.api.auth import utils as auth_utils
 from app.api.admin import course, order, user as admin_user, post as admin_post, school, information
 from app.api.admin import cloth_size as admin_cloth_size
 from app.api.admin import pre_trip_notice as admin_pre_trip_notice
+from app.api.admin import service_agreement as admin_service_agreement
 from app.api.admin import monitor as admin_monitor
 from app.api.stream import normal, file, actions, other
 from app.api.payment import wechat
@@ -87,6 +88,7 @@ def create_app() -> FastAPI:
     app.include_router(information.router, prefix="/api/basic/information", tags=["管理端-资讯"])
     app.include_router(admin_cloth_size.router, prefix="/api/basic/cloth-sizes", tags=["管理端-衣服尺码"])
     app.include_router(admin_pre_trip_notice.router, prefix="/api/basic/pre-trip-notice", tags=["管理端-行前告知书"])
+    app.include_router(admin_service_agreement.router, prefix="/api/basic/service-agreement", tags=["管理端-服务协议"])
     app.include_router(admin_monitor.router, prefix="/api/basic/monitor", tags=["管理端-监控"])
 
     # Stream (normal user) routes
