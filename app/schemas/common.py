@@ -1,8 +1,12 @@
 from pydantic import BaseModel, Field
 from typing import Optional, Any
+from datetime import datetime
+from app.core.timeutil import to_local_iso
 
 
 def _serialize(obj):
+    if isinstance(obj, datetime):
+        return to_local_iso(obj)
     if isinstance(obj, list):
         return [_serialize(item) for item in obj]
     if isinstance(obj, dict):
@@ -11,9 +15,7 @@ def _serialize(obj):
         d = {}
         for c in obj.__table__.columns:
             val = getattr(obj, c.name)
-            if hasattr(val, "isoformat"):
-                val = val.isoformat()
-            d[c.name] = val
+            d[c.name] = to_local_iso(val)
         return d
     return obj
 

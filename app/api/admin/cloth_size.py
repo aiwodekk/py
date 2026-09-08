@@ -7,6 +7,7 @@ from app.core.deps import require_roles
 from app.models.user import UserRole
 from app.models.cloth_size import ClothSize, ClothSizePicture
 from app.schemas.common import Result
+from app.core.timeutil import to_local_iso
 
 router = APIRouter(dependencies=[Depends(require_roles(UserRole.SUPER_ADMIN.value, UserRole.ADMIN.value))])
 
@@ -22,7 +23,7 @@ def _serialize_size_with_pictures(db: Session, size: ClothSize) -> dict:
         "id": size.id,
         "name": size.name,
         "sort_order": size.sort_order,
-        "create_time": size.create_time.isoformat() if size.create_time else None,
+        "create_time": to_local_iso(size.create_time),
         "pictures": [{"id": p.id, "url": p.url, "sort_order": p.sort_order} for p in pics],
     }
 

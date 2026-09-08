@@ -14,6 +14,7 @@ from app.models.user import User, UserRole
 from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guardian
 from app.models.course import Course
 from app.schemas.common import Result
+from app.core.timeutil import to_local
 from openpyxl import Workbook, load_workbook
 
 settings = get_settings()
@@ -611,8 +612,8 @@ def export_to_excel(
                 order.user_id,
                 str(order.departure_time) if order.departure_time else "",
                 order.discount_price,
-                str(order.create_time) if order.create_time else "",
-                str(order.pay_time) if order.pay_time else "",
+                str(to_local(order.create_time)) if order.create_time else "",
+                str(to_local(order.pay_time)) if order.pay_time else "",
                 "学校" if order.personal_school else "个人",
                 "线下" if order.on_off else "线上",
                 order.status,
@@ -690,7 +691,7 @@ def export_table(
         if v is None:
             return ""
         if isinstance(v, datetime):
-            return str(v)
+            return str(to_local(v))
         return v
 
     for row in rows:

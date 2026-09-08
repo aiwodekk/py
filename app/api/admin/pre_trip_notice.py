@@ -5,6 +5,7 @@ from app.core.deps import require_roles
 from app.models.user import UserRole
 from app.models.pre_trip_notice import PreTripNotice
 from app.schemas.common import Result
+from app.core.timeutil import to_local_iso
 
 router = APIRouter(dependencies=[Depends(require_roles(UserRole.SUPER_ADMIN.value, UserRole.ADMIN.value))])
 
@@ -25,7 +26,7 @@ def get_pre_trip_notice(db: Session = Depends(get_db)):
     return Result.success("请求成功", {
         "id": notice.id,
         "content": notice.content,
-        "update_time": notice.update_time.isoformat() if notice.update_time else None,
+        "update_time": to_local_iso(notice.update_time),
     })
 
 
@@ -41,5 +42,5 @@ def update_pre_trip_notice(body: dict, db: Session = Depends(get_db)):
     return Result.success("更新成功", {
         "id": notice.id,
         "content": notice.content,
-        "update_time": notice.update_time.isoformat() if notice.update_time else None,
+        "update_time": to_local_iso(notice.update_time),
     })

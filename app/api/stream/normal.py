@@ -13,6 +13,7 @@ from app.models.school import School
 from app.models.cloth_size import ClothSize, ClothSizePicture
 from app.models.pre_trip_notice import PreTripNotice
 from app.schemas.common import Result
+from app.core.timeutil import to_local_iso
 
 router = APIRouter()
 
@@ -108,7 +109,7 @@ def get_pre_trip_notice(db: Session = Depends(get_db)):
     return Result.success("请求成功", {
         "id": notice.id,
         "content": notice.content,
-        "update_time": notice.update_time.isoformat() if notice.update_time else None,
+        "update_time": to_local_iso(notice.update_time),
     })
 
 

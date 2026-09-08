@@ -1,5 +1,6 @@
 import logging
 import sys
+import time
 from pathlib import Path
 from logging.handlers import RotatingFileHandler, TimedRotatingFileHandler
 from app.core.config import get_settings
@@ -7,8 +8,15 @@ from app.core.config import get_settings
 settings = get_settings()
 
 
+def _utc8(secs):
+    """日志时间统一显示为北京时间(UTC+8)。"""
+    return time.gmtime(secs + 8 * 3600)
+
+
 class SafeFormatter(logging.Formatter):
     """在 format() 时对缺失字段做兜底，避免第三方 logger(如 starlette)触发 KeyError。"""
+
+    converter = staticmethod(_utc8)
 
     def format(self, record):
         record.request_id = getattr(record, "request_id", "-")

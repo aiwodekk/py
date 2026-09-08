@@ -7,6 +7,7 @@ from app.models.user import User, UserRole
 from app.models.post import Post, PostPicture, PostLiker
 from app.models.comment import Comment
 from app.schemas.common import Result
+from app.core.timeutil import to_local_iso
 
 router = APIRouter(dependencies=[Depends(require_roles(UserRole.SUPER_ADMIN.value, UserRole.ADMIN.value))])
 
@@ -27,7 +28,7 @@ def get_post_comments_by_query(postId: int = Query(...), db: Session = Depends(g
         result.append({
             "id": c.id, "post_id": c.post_id, "user_id": c.user_id,
             "content": c.content, "parent_id": c.parent_id,
-            "create_time": c.create_time.isoformat() if c.create_time else None,
+            "create_time": to_local_iso(c.create_time),
             "username": user.username if user else None,
             "nickname": user.nick_name if user else None,
             "avatar": user.avatar_url if user else None,
@@ -55,7 +56,7 @@ def get_post(post_id: int, db: Session = Depends(get_db)):
     pictures = [p.url for p in db.query(PostPicture).filter(PostPicture.post_id == post_id).all()]
     data = {c.name: getattr(post, c.name) for c in Post.__table__.columns}
     if data.get("create_time"):
-        data["create_time"] = data["create_time"].isoformat()
+        data["create_time"] = to_local_iso(data["create_time"])
     data["pictures"] = pictures
     return Result.success("请求成功", data)
 
