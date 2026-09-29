@@ -13,11 +13,12 @@ from app.core.deps import require_roles, get_current_user
 from app.core.config import get_settings
 from app.core.security import aes_decrypt, aes_encrypt
 from app.models.user import User, UserRole
-from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guardian
+from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guardian, OrderSignature
 from app.models.course import Course
 from app.schemas.common import Result
 from app.core.timeutil import to_local
 from app.services.payment.wechat_v3 import WeChatPayV3
+from app.services.order_signature import record_signature
 from openpyxl import Workbook, load_workbook
 
 settings = get_settings()
@@ -151,6 +152,20 @@ def get_order_guardians(order_code: str, db: Session = Depends(get_db)):
         .all()
     )
     return Result.success("请求成功", [_model_to_dict(g) for g in rows])
+
+
+@router.get("/{order_code}/signatures", response_model=Result)
+def get_order_signatures(order_code: str, db: Session = Depends(get_db)):
+    order = db.query(Orders).filter(Orders.code == order_code).first()
+    if not order:
+        return Result.not_found()
+    rows = (
+        db.query(OrderSignature)
+        .filter(OrderSignature.order_id == order.id)
+        .order_by(OrderSignature.version.desc())
+        .all()
+    )
+    return Result.success("请求成功", rows)
 
 
 @router.post("/{order_code}/students", response_model=Result)
@@ -569,9 +584,13 @@ def update_order(body: dict, db: Session = Depends(get_db)):
     order = q.first()
     if not order:
         return Result.not_found()
+    # 签名走历史表，不能被通用 setattr 覆盖，否则会丢版本
+    signature_url = body.pop("signature_url", None)
     for key, val in body.items():
         if key not in ("id", "code") and hasattr(order, key):
             setattr(order, key, val)
+    if signature_url:
+        record_signature(db, order, str(signature_url))
     db.commit()
     return Result.success("更新成功")
 

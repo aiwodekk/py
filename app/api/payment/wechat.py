@@ -15,6 +15,7 @@ from app.core.timeutil import LOCAL_TZ, as_local
 from app.models.course import Course, CourseRule
 from app.schemas.common import Result
 from app.services.payment.wechat_v3 import WeChatPayV3, _fen_to_yuan, _amounts_match
+from app.services.order_signature import record_signature
 
 logger = logging.getLogger(__name__)
 
@@ -96,11 +97,15 @@ def prepay(
         status=2,
         on_off=body.get("on_off", 0),
         personal_school=body.get("personal_school", 0),
-        signature_url=body.get("signature_url"),
     )
     db.add(order)
     db.commit()
     db.refresh(order)
+
+    signature_url = body.get("signature_url")
+    if signature_url:
+        record_signature(db, order, str(signature_url))
+        db.commit()
 
     _save_students(db, order.id, body.get("students") or [])
     _save_guardians(db, order.id, body.get("guardians") or [])

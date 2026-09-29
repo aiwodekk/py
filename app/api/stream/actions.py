@@ -8,9 +8,10 @@ from app.core.security import hash_password, verify_password, aes_encrypt
 from app.core.timeutil import LOCAL_TZ, as_local
 from app.models.user import User
 from app.models.course import Course, CourseRule, CourseUser, CoursePicture
-from app.models.order import Orders, OrderStudent, Students, Guardian, OrderGuardian
+from app.models.order import Orders, OrderStudent, Students, Guardian, OrderGuardian, OrderSignature
 from app.models.post import Post, PostPicture, PostLiker
 from app.schemas.common import Result
+from app.services.order_signature import record_signature
 
 router = APIRouter()
 
@@ -104,9 +105,29 @@ def save_order_signature(
     signature_url = body.get("signature_url")
     if not signature_url:
         return Result.error(400, "签名不能为空")
-    order.signature_url = str(signature_url)
+    record_signature(db, order, str(signature_url))
     db.commit()
     return Result.success("签署成功", {"code": order.code, "signature_url": order.signature_url})
+
+
+@router.get("/info/order/{code}/signatures", response_model=Result)
+def get_order_signatures(
+    code: str,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    order = db.query(Orders).filter(Orders.code == code).first()
+    if not order:
+        return Result.error(404, "订单不存在")
+    if order.user_id != current_user.id:
+        return Result.error(403, "权限不足")
+    rows = (
+        db.query(OrderSignature)
+        .filter(OrderSignature.order_id == order.id)
+        .order_by(OrderSignature.version.desc())
+        .all()
+    )
+    return Result.success("查询成功", rows)
 
 
 @router.get("/info/course", response_model=Result)

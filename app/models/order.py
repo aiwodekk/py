@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, DateTime, ForeignKey, BigInteger, Text, Numeric
+from sqlalchemy import Column, Integer, String, DateTime, ForeignKey, BigInteger, Text, Numeric, UniqueConstraint
 from sqlalchemy.sql import func
 from app.core.database import Base
 
@@ -26,6 +26,19 @@ class Orders(Base):
     personal_school = Column(Integer, nullable=False, default=0, comment="0-个人 1-学校")
     signature_url = Column(String(2083), comment="行前告知书电子签名图片URL")
     updated = Column(Integer, nullable=False, default=0, comment="0-未更新 1-已更新")
+
+
+class OrderSignature(Base):
+    __tablename__ = "order_signature"
+    __table_args__ = (
+        UniqueConstraint("order_id", "version", name="uq_order_signature_order_version"),
+    )
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    order_id = Column(Integer, ForeignKey("orders.id"), nullable=False, comment="订单id")
+    version = Column(Integer, nullable=False, comment="签名版本号,从1开始递增")
+    signature_url = Column(String(2083), nullable=False, comment="行前告知书电子签名图片URL")
+    create_time = Column(DateTime, server_default=func.now(), comment="签署时间")
 
 
 class OrderStudent(Base):
