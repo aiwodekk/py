@@ -33,11 +33,24 @@ services:
       WXPAY_PRIVATE_KEY_PEM: ${WXPAY_PRIVATE_KEY_PEM:-}
       WXPAY_PRIVATE_KEY_PATH: ${WXPAY_PRIVATE_KEY_PATH:-app/cert/wechat/apiclient_key.pem}
       TEST_PAYMENT: ${TEST_PAYMENT:-false}
+      # RELOAD=1 时以 --reload 单进程模式运行，源码挂载后改完即生效
+      RELOAD: ${RELOAD:-0}
 
     volumes:
       - ./files:/home/bupt/ResearchSystem/files
       # 若使用文件方式私钥，可挂载宿主目录（可选）
       - ./app/cert:/app/app/cert:ro
+      - ./app/wecht:/app/app/wecht:ro
+      # 挂载源码，配合 RELOAD=1 实现改完即生效（无需重建镜像）
+      - ./app:/app/app
+      - ./alembic:/app/alembic
+      - ./alembic.ini:/app/alembic.ini
+    command: >
+      sh -c "if [ \"$$RELOAD\" = \"1\" ]; then
+        exec uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload --reload-dir /app/app;
+      else
+        exec uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 4;
+      fi"
     depends_on:
       - db
 

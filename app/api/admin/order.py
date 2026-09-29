@@ -1,8 +1,10 @@
 import io
 import os
 import uuid
+import logging
 from pathlib import Path
 from datetime import datetime, timezone
+from decimal import Decimal, InvalidOperation
 from typing import Optional
 from fastapi import APIRouter, Depends, Query, Response, UploadFile, File
 from sqlalchemy.orm import Session
@@ -15,9 +17,12 @@ from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guar
 from app.models.course import Course
 from app.schemas.common import Result
 from app.core.timeutil import to_local
+from app.services.payment.wechat_v3 import WeChatPayV3
 from openpyxl import Workbook, load_workbook
 
 settings = get_settings()
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter(dependencies=[Depends(require_roles(UserRole.SUPER_ADMIN.value, UserRole.ADMIN.value))])
 
@@ -510,16 +515,44 @@ def refund_order(body: dict, db: Session = Depends(get_db)):
     if not order:
         return Result.not_found()
     if action == "y":
-        order.status = 4
+        if order.pay_time is None:
+            return Result.error(400, "该订单未支付，无法退款")
+        if amount is None:
+            refund_yuan = Decimal(str(order.discount_price))
+        else:
+            try:
+                refund_yuan = Decimal(str(amount))
+            except (ValueError, TypeError, InvalidOperation):
+                return Result.error(400, "退款金额不合法")
+        if refund_yuan <= 0:
+            return Result.error(400, "退款金额必须大于0")
+        total_yuan = order.discount_price
+        refund_code = f"RF{uuid.uuid4().hex[:16].upper()}"
+        try:
+            pay = WeChatPayV3()
+            pay.refund(
+                out_trade_no=order.code,
+                out_refund_no=refund_code,
+                total_yuan=total_yuan,
+                refund_yuan=refund_yuan,
+                reason=reason,
+            )
+        except Exception as e:
+            logger.exception("发起微信退款失败 order=%s", order.code)
+            return Result.error(500, f"微信退款发起失败: {e}")
+        order.status = 6
         order.comment = reason
         order.refund_time = datetime.now(timezone.utc)
         if amount is not None:
-            order.discount_price = amount
+            order.discount_price = refund_yuan
+        db.commit()
+        return Result.success("处理成功", {"refund_code": refund_code})
     elif action == "n":
         order.status = 1
         order.comment = reason
-    db.commit()
-    return Result.success("处理成功")
+        db.commit()
+        return Result.success("处理成功")
+    return Result.error(400, "无效的操作类型")
 
 
 @router.post("/updateOrder", response_model=Result)

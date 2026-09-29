@@ -1,7 +1,7 @@
 from pydantic import BaseModel, Field
 from typing import Optional, Any
 from datetime import datetime
-from app.core.timeutil import to_local_iso
+from app.core.timeutil import to_local_iso, as_stored_iso, LOCAL_NAIVE_TABLES
 
 
 def _serialize(obj):
@@ -12,10 +12,11 @@ def _serialize(obj):
     if isinstance(obj, dict):
         return {k: _serialize(v) for k, v in obj.items()}
     if hasattr(obj, "__tablename__"):
+        naive = obj.__tablename__ in LOCAL_NAIVE_TABLES
         d = {}
         for c in obj.__table__.columns:
             val = getattr(obj, c.name)
-            d[c.name] = to_local_iso(val)
+            d[c.name] = as_stored_iso(val) if naive else to_local_iso(val)
         return d
     return obj
 

@@ -7,7 +7,7 @@ class Course(Base):
     __tablename__ = "course"
 
     id = Column(Integer, primary_key=True, autoincrement=True)
-    name = Column(String(40), nullable=False, comment="课程名称")
+    name = Column(String(100), nullable=False, comment="课程名称")
     creator = Column(Integer, nullable=False, comment="创建者id")
     topic = Column(String(30), nullable=False, comment="课程主题")
     student = Column(String(30), nullable=False, comment="面向人群")

@@ -15,7 +15,7 @@ class Orders(Base):
     original_price = Column(Numeric(10, 2), nullable=False, comment="原价(元)")
     discount_price = Column(Numeric(10, 2), nullable=False, comment="折扣价(元)")
     num = Column(Integer, nullable=False, comment="购买数量")
-    status = Column(Integer, nullable=False, comment="订单状态: 0-已取消 1-初始 2-未支付 3-成功 4-退款 5-其他")
+    status = Column(Integer, nullable=False, comment="订单状态: 0-已取消 1-初始 2-未支付 3-成功 4-退款申请中 5-其他 6-退款成功")
     pay_method = Column(Integer, comment="支付方式: 1-微信 2-支付宝")
     create_time = Column(DateTime, server_default=func.now())
     pay_time = Column(DateTime)

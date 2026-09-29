@@ -11,6 +11,7 @@ from app.core.config import get_settings
 from app.models.user import User
 from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guardian
 from app.core.security import aes_encrypt
+from app.core.timeutil import LOCAL_TZ, as_local
 from app.models.course import Course, CourseRule
 from app.schemas.common import Result
 from app.services.payment.wechat_v3 import WeChatPayV3, _fen_to_yuan, _amounts_match
@@ -79,11 +80,9 @@ def prepay(
         return Result.error(400, "参数缺失")
     rule = db.query(CourseRule).filter(CourseRule.id == course_rule_id).first()
     if rule and rule.registration_deadline:
-        deadline = rule.registration_deadline
-        if deadline.tzinfo is None:
-            deadline = deadline.replace(tzinfo=timezone.utc)
-        if datetime.now(timezone.utc) > deadline:
-            return Result.error(400, "该班期已超过报名截止时间，无法报名")
+        deadline = as_local(rule.registration_deadline)
+        if datetime.now(LOCAL_TZ) > deadline:
+            return Result.error(400, "该行程已超过报名截止时间，无法报名")
     code = f"ORD{uuid.uuid4().hex[:16].upper()}"
     order = Orders(
         code=code,
@@ -257,8 +256,8 @@ def refund_request(
     current_user: User = Depends(get_current_user),
 ):
     order_code = body.get("code")
-    reason = body.get("reason")
-    if not order_code or not reason:
+    reason = body.get("reason") or "用户申请退款"
+    if not order_code:
         return Result.error(400, "参数缺失")
     order = db.query(Orders).filter(Orders.code == order_code).first()
     if not order:
@@ -285,8 +284,8 @@ def do_refund(
     order = db.query(Orders).filter(Orders.code == order_code).first()
     if not order:
         return Result.not_found()
-    if order.status != 3:
-        return Result.error(400, "仅已支付订单可退款")
+    if order.pay_time is None:
+        return Result.error(400, "该订单未支付，无法退款")
     refund_code = f"RF{uuid.uuid4().hex[:16].upper()}"
     try:
         pay = WeChatPayV3()
@@ -297,7 +296,7 @@ def do_refund(
             refund_yuan=order.discount_price,
             reason=reason,
         )
-        order.status = 4
+        order.status = 6
         order.comment = reason
         order.refund_time = datetime.now(timezone.utc)
         db.commit()
@@ -314,7 +313,7 @@ def get_refund_order(
 ):
     orders = db.query(Orders).filter(
         Orders.user_id == current_user.id,
-        Orders.status == 4,
+        Orders.status.in_((4, 6)),
     ).all()
     return Result.success("查询成功", orders)
 

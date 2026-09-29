@@ -274,6 +274,11 @@ def get_course_pictures(course_id: int, db: Session = Depends(get_db)):
 
 @router.post("", response_model=Result)
 def create_course(body: dict, db: Session = Depends(get_db), current_user: User = Depends(get_current_user)):
+    limits = {"name": 100, "topic": 30, "student": 30, "position": 20}
+    for field, limit in limits.items():
+        value = body.get(field)
+        if isinstance(value, str) and len(value) > limit:
+            return Result.error(400, f"{field} 长度不能超过 {limit} 个字符，当前 {len(value)} 个")
     course = Course(
         name=body.get("name"),
         topic=body.get("topic"),

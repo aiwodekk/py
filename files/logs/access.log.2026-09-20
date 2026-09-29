@@ -1,0 +1,118 @@
+[2026-09-20 08:14:47] [INFO] [app.access] [request:3b6775b816c9] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-20 08:14:47] [INFO] [app.access] [request:3b6775b816c9] [user:-] RES GET /api/stream/commentedCourse status=200 elapsed=8.7ms user=-
+[2026-09-20 08:15:04] [INFO] [app.access] [request:14b5ef804a24] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-20 08:15:04] [INFO] [app.access] [request:14b5ef804a24] [user:-] RES GET /api/stream/courseCarousel status=200 elapsed=8.6ms user=-
+[2026-09-20 08:15:07] [INFO] [app.access] [request:28ee597dc50b] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-20 08:15:07] [INFO] [app.access] [request:28ee597dc50b] [user:-] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=3.6ms user=-
+[2026-09-20 08:15:18] [INFO] [app.access] [request:20a29bc2af5c] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-20 08:15:18] [INFO] [app.access] [request:20a29bc2af5c] [user:-] RES GET /api/stream/commentedCourse status=200 elapsed=5.8ms user=-
+[2026-09-20 08:15:56] [INFO] [app.access] [request:21566f4759f0] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-20 08:15:56] [INFO] [app.access] [request:21566f4759f0] [user:-] RES GET /api/stream/courseCarousel status=200 elapsed=6.2ms user=-
+[2026-09-20 08:15:56] [INFO] [app.access] [request:f7f71e7e42e8] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-20 08:15:56] [INFO] [app.access] [request:f7f71e7e42e8] [user:-] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=3.4ms user=-
+[2026-09-20 08:15:56] [INFO] [app.access] [request:b4adbc466740] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-09-20 08:15:56] [INFO] [app.access] [request:b4adbc466740] [user:-] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=3.4ms user=-
+[2026-09-20 08:15:56] [INFO] [app.access] [request:d524c2992c5c] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-20 08:15:56] [INFO] [app.access] [request:d524c2992c5c] [user:-] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=3.5ms user=-
+[2026-09-20 08:36:48] [INFO] [app.access] [request:3afce6aa864f] [user:-] REQ GET / query={} body=None client=39.103.139.251
+[2026-09-20 08:36:48] [WARNING] [app.access] [request:3afce6aa864f] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-20 08:36:49] [INFO] [app.access] [request:31727c5633c0] [user:-] REQ GET / query={} body=None client=47.92.224.160
+[2026-09-20 08:36:49] [WARNING] [app.access] [request:31727c5633c0] [user:-] RES GET / status=404 elapsed=1.2ms user=-
+[2026-09-20 09:18:40] [INFO] [app.access] [request:1aef0ddd28c3] [user:-] REQ GET / query={} body=None client=66.132.224.229
+[2026-09-20 09:18:40] [WARNING] [app.access] [request:1aef0ddd28c3] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-20 09:19:09] [INFO] [app.access] [request:a2b5b08d7312] [user:-] REQ POST /mcp query={} body={'jsonrpc': '2.0', 'id': 1, 'method': 'initialize', 'params': {'protocolVersion': '2025-03-26', 'clientInfo': {'name': 'Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)', 'version': '1.0'}, 'capabilities': {}}} client=66.132.224.229
+[2026-09-20 09:19:09] [WARNING] [app.access] [request:a2b5b08d7312] [user:-] RES POST /mcp status=404 elapsed=2.0ms user=-
+[2026-09-20 09:19:20] [INFO] [app.access] [request:aa225bf8205c] [user:-] REQ POST / query={} body={'jsonrpc': '2.0', 'id': 1, 'method': 'initialize', 'params': {'protocolVersion': '2025-03-26', 'clientInfo': {'name': 'Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)', 'version': '1.0'}, 'capabilities': {}}} client=66.132.224.229
+[2026-09-20 09:19:20] [WARNING] [app.access] [request:aa225bf8205c] [user:-] RES POST / status=404 elapsed=1.6ms user=-
+[2026-09-20 09:19:45] [INFO] [app.access] [request:d065b93298a9] [user:-] REQ GET /.well-known/security.txt query={} body=None client=66.132.224.229
+[2026-09-20 09:19:45] [WARNING] [app.access] [request:d065b93298a9] [user:-] RES GET /.well-known/security.txt status=404 elapsed=1.8ms user=-
+[2026-09-20 09:43:27] [INFO] [app.access] [request:3bb790938624] [user:-] REQ GET / query={} body=None client=47.95.193.31
+[2026-09-20 09:43:27] [WARNING] [app.access] [request:3bb790938624] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-20 09:43:27] [INFO] [app.access] [request:e6ac8426da23] [user:-] REQ GET /favicon.ico query={} body=None client=47.95.193.31
+[2026-09-20 09:43:27] [WARNING] [app.access] [request:e6ac8426da23] [user:-] RES GET /favicon.ico status=404 elapsed=1.8ms user=-
+[2026-09-20 10:35:54] [INFO] [app.access] [request:ba2fed822f2a] [user:-] REQ POST /token query={} body=None client=106.75.164.40
+[2026-09-20 10:35:54] [WARNING] [app.access] [request:ba2fed822f2a] [user:-] RES POST /token status=404 elapsed=2.1ms user=-
+[2026-09-20 10:44:40] [INFO] [app.access] [request:f940962e9e27] [user:-] REQ GET / query={} body=None client=87.236.176.212
+[2026-09-20 10:44:40] [WARNING] [app.access] [request:f940962e9e27] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-20 11:21:51] [INFO] [app.access] [request:ee9f2e07ba87] [user:-] REQ GET / query={} body=None client=165.245.209.49
+[2026-09-20 11:21:51] [WARNING] [app.access] [request:ee9f2e07ba87] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-20 11:21:52] [INFO] [app.access] [request:7de014c40575] [user:-] REQ GET / query={} body=None client=209.38.231.64
+[2026-09-20 11:21:52] [WARNING] [app.access] [request:7de014c40575] [user:-] RES GET / status=404 elapsed=1.2ms user=-
+[2026-09-20 11:42:55] [INFO] [app.access] [request:b0d608dea872] [user:-] REQ HEAD / query={} body=None client=60.191.125.35
+[2026-09-20 11:42:55] [WARNING] [app.access] [request:b0d608dea872] [user:-] RES HEAD / status=404 elapsed=1.6ms user=-
+[2026-09-20 13:34:40] [INFO] [app.access] [request:13bfadfc41f2] [user:-] REQ GET / query={} body=None client=59.82.135.161
+[2026-09-20 13:34:40] [WARNING] [app.access] [request:13bfadfc41f2] [user:-] RES GET / status=404 elapsed=2.1ms user=-
+[2026-09-20 14:36:41] [INFO] [app.access] [request:4bb2da927210] [user:-] REQ GET / query={} body=None client=147.185.132.12
+[2026-09-20 14:36:41] [WARNING] [app.access] [request:4bb2da927210] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-20 15:02:32] [INFO] [app.access] [request:ed0b26a12635] [user:-] REQ GET /api/stream/commentedCourse query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-09-20 15:02:32] [INFO] [app.access] [request:ed0b26a12635] [user:3] RES GET /api/stream/commentedCourse status=200 elapsed=7.7ms user=3
+[2026-09-20 15:02:32] [INFO] [app.access] [request:8e1c85391b33] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-20 15:02:32] [INFO] [app.access] [request:8e1c85391b33] [user:3] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=4.9ms user=3
+[2026-09-20 15:02:32] [INFO] [app.access] [request:6ff8c9e43629] [user:-] REQ GET /api/stream/getImage query={'url': '/files/f8c9042233abbf5a52013a923ff18b8f'} body=None client=172.19.0.1
+[2026-09-20 15:02:32] [INFO] [app.access] [request:6ff8c9e43629] [user:-] RES GET /api/stream/getImage status=200 elapsed=2.0ms user=-
+[2026-09-20 15:05:44] [INFO] [app.access] [request:181887f86a6f] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-09-20 15:05:45] [INFO] [app.access] [request:181887f86a6f] [user:2] RES GET /api/stream/courseCarousel status=200 elapsed=7.3ms user=2
+[2026-09-20 15:05:45] [INFO] [app.access] [request:3c40fcb2ab7a] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-09-20 15:05:45] [INFO] [app.access] [request:3c40fcb2ab7a] [user:2] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=3.4ms user=2
+[2026-09-20 15:05:45] [INFO] [app.access] [request:2ef3547c5f85] [user:-] REQ GET /api/stream/getImage query={'url': '/files/f8c9042233abbf5a52013a923ff18b8f'} body=None client=172.19.0.1
+[2026-09-20 15:05:45] [INFO] [app.access] [request:2ef3547c5f85] [user:-] RES GET /api/stream/getImage status=200 elapsed=1.7ms user=-
+[2026-09-20 16:56:50] [INFO] [app.access] [request:682bce992d87] [user:-] REQ GET / query={} body=None client=45.133.173.147
+[2026-09-20 16:56:50] [WARNING] [app.access] [request:682bce992d87] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-20 16:56:51] [INFO] [app.access] [request:b17d03d33045] [user:-] REQ GET /mcp query={} body=None client=5.252.83.50
+[2026-09-20 16:56:51] [WARNING] [app.access] [request:b17d03d33045] [user:-] RES GET /mcp status=404 elapsed=1.5ms user=-
+[2026-09-20 16:56:51] [INFO] [app.access] [request:0b3bc8822610] [user:-] REQ GET /api/mcp query={} body=None client=154.16.44.247
+[2026-09-20 16:56:51] [WARNING] [app.access] [request:0b3bc8822610] [user:-] RES GET /api/mcp status=404 elapsed=1.4ms user=-
+[2026-09-20 16:56:53] [INFO] [app.access] [request:16276b8586f1] [user:-] REQ GET /sse query={} body=None client=45.133.173.13
+[2026-09-20 16:56:53] [WARNING] [app.access] [request:16276b8586f1] [user:-] RES GET /sse status=404 elapsed=1.5ms user=-
+[2026-09-20 18:11:44] [INFO] [app.access] [request:ca817bca1569] [user:-] REQ GET / query={} body=None client=39.100.86.118
+[2026-09-20 18:11:44] [WARNING] [app.access] [request:ca817bca1569] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-20 18:12:09] [INFO] [app.access] [request:cd9999e8298d] [user:-] REQ GET / query={} body=None client=39.100.86.118
+[2026-09-20 18:12:09] [WARNING] [app.access] [request:cd9999e8298d] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-20 18:12:09] [INFO] [app.access] [request:372dff0604df] [user:-] REQ GET / query={} body=None client=39.100.86.118
+[2026-09-20 18:12:09] [WARNING] [app.access] [request:372dff0604df] [user:-] RES GET / status=404 elapsed=1.2ms user=-
+[2026-09-20 19:58:19] [INFO] [app.access] [request:bf6f9190b46b] [user:-] REQ GET / query={} body=None client=47.94.99.221
+[2026-09-20 19:58:19] [WARNING] [app.access] [request:bf6f9190b46b] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-20 19:58:19] [INFO] [app.access] [request:c13f52c59cdd] [user:-] REQ GET /favicon.ico query={} body=None client=47.94.99.221
+[2026-09-20 19:58:19] [WARNING] [app.access] [request:c13f52c59cdd] [user:-] RES GET /favicon.ico status=404 elapsed=1.7ms user=-
+[2026-09-20 20:03:06] [INFO] [app.access] [request:e39d4c2c24ab] [user:-] REQ GET / query={} body=None client=85.217.149.53
+[2026-09-20 20:03:06] [WARNING] [app.access] [request:e39d4c2c24ab] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-20 20:18:32] [INFO] [app.access] [request:3279ae7801a3] [user:-] REQ GET / query={} body=None client=85.217.149.25
+[2026-09-20 20:18:32] [WARNING] [app.access] [request:3279ae7801a3] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-20 21:17:30] [INFO] [app.access] [request:797809d7d249] [user:-] REQ GET / query={} body=None client=47.237.79.31
+[2026-09-20 21:17:31] [WARNING] [app.access] [request:797809d7d249] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-20 21:17:31] [INFO] [app.access] [request:c6317858a3f9] [user:-] REQ GET /favicon.ico query={} body=None client=47.237.79.31
+[2026-09-20 21:17:31] [WARNING] [app.access] [request:c6317858a3f9] [user:-] RES GET /favicon.ico status=404 elapsed=1.6ms user=-
+[2026-09-20 22:22:08] [INFO] [app.access] [request:907bfde78f27] [user:-] REQ GET /api/stream/normal/courses/3/pictures query={} body=None client=172.19.0.1
+[2026-09-20 22:22:08] [INFO] [app.access] [request:907bfde78f27] [user:-] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=5.7ms user=-
+[2026-09-20 22:22:08] [INFO] [app.access] [request:3855720d9ea1] [user:-] REQ GET /api/stream/getImage query={'url': '/files/f8c9042233abbf5a52013a923ff18b8f'} body=None client=172.19.0.1
+[2026-09-20 22:22:08] [INFO] [app.access] [request:3855720d9ea1] [user:-] RES GET /api/stream/getImage status=200 elapsed=2.0ms user=-
+[2026-09-20 23:48:07] [INFO] [app.access] [request:7483177fac8a] [user:-] REQ GET /favicon.ico query={} body=None client=8.217.188.234
+[2026-09-20 23:48:07] [WARNING] [app.access] [request:7483177fac8a] [user:-] RES GET /favicon.ico status=404 elapsed=1.8ms user=-
+[2026-09-20 23:51:07] [INFO] [app.access] [request:e9ee0b34dfd9] [user:-] REQ GET / query={} body=None client=172.174.211.201
+[2026-09-20 23:51:07] [WARNING] [app.access] [request:e9ee0b34dfd9] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-21 00:17:09] [INFO] [app.access] [request:2573a80bd769] [user:-] REQ GET / query={} body=None client=121.199.160.57
+[2026-09-21 00:17:09] [WARNING] [app.access] [request:2573a80bd769] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-21 00:17:10] [INFO] [app.access] [request:773f44afd9ea] [user:-] REQ GET /favicon.ico query={} body=None client=121.199.160.57
+[2026-09-21 00:17:10] [WARNING] [app.access] [request:773f44afd9ea] [user:-] RES GET /favicon.ico status=404 elapsed=1.7ms user=-
+[2026-09-21 03:59:47] [INFO] [app.access] [request:afcf77445f69] [user:-] REQ GET / query={} body=None client=199.45.154.55
+[2026-09-21 03:59:47] [WARNING] [app.access] [request:afcf77445f69] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-21 04:00:10] [INFO] [app.access] [request:8f62e9042dfa] [user:-] REQ POST /mcp query={} body={'jsonrpc': '2.0', 'id': 1, 'method': 'initialize', 'params': {'protocolVersion': '2025-03-26', 'clientInfo': {'name': 'Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)', 'version': '1.0'}, 'capabilities': {}}} client=199.45.154.55
+[2026-09-21 04:00:10] [WARNING] [app.access] [request:8f62e9042dfa] [user:-] RES POST /mcp status=404 elapsed=2.0ms user=-
+[2026-09-21 04:00:13] [INFO] [app.access] [request:d86c9145044a] [user:-] REQ POST /jsonrpc query={} body={'jsonrpc': '2.0', 'id': 1, 'method': 'initialize', 'params': {'protocolVersion': '2025-03-26', 'clientInfo': {'name': 'Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)', 'version': '1.0'}, 'capabilities': {}}} client=199.45.154.55
+[2026-09-21 04:00:13] [WARNING] [app.access] [request:d86c9145044a] [user:-] RES POST /jsonrpc status=404 elapsed=1.8ms user=-
+[2026-09-21 04:00:14] [INFO] [app.access] [request:b24cb006bab8] [user:-] REQ POST / query={} body={'jsonrpc': '2.0', 'id': 1, 'method': 'initialize', 'params': {'protocolVersion': '2025-03-26', 'clientInfo': {'name': 'Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)', 'version': '1.0'}, 'capabilities': {}}} client=199.45.154.55
+[2026-09-21 04:00:14] [WARNING] [app.access] [request:b24cb006bab8] [user:-] RES POST / status=404 elapsed=1.3ms user=-
+[2026-09-21 04:00:29] [INFO] [app.access] [request:8a0585286a83] [user:-] REQ GET /security.txt query={} body=None client=199.45.154.55
+[2026-09-21 04:00:29] [WARNING] [app.access] [request:8a0585286a83] [user:-] RES GET /security.txt status=404 elapsed=1.9ms user=-
+[2026-09-21 04:03:31] [INFO] [app.access] [request:228a2c65a719] [user:-] REQ GET / query={} body=None client=47.95.211.163
+[2026-09-21 04:03:31] [WARNING] [app.access] [request:228a2c65a719] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-21 05:10:19] [INFO] [app.access] [request:7de08e78b404] [user:-] REQ GET / query={} body=None client=47.92.133.26
+[2026-09-21 05:10:19] [WARNING] [app.access] [request:7de08e78b404] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-21 06:42:40] [INFO] [app.access] [request:37bcb094f1fb] [user:-] REQ GET / query={} body=None client=47.94.92.194
+[2026-09-21 06:42:40] [WARNING] [app.access] [request:37bcb094f1fb] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-21 06:42:40] [INFO] [app.access] [request:23bc6250dda8] [user:-] REQ GET /favicon.ico query={} body=None client=47.94.92.194
+[2026-09-21 06:42:40] [WARNING] [app.access] [request:23bc6250dda8] [user:-] RES GET /favicon.ico status=404 elapsed=1.5ms user=-
+[2026-09-21 07:58:27] [INFO] [app.access] [request:e0b0efb25a78] [user:-] REQ HEAD /start/index.html query={} body=None client=139.224.0.39
+[2026-09-21 07:58:27] [WARNING] [app.access] [request:e0b0efb25a78] [user:-] RES HEAD /start/index.html status=404 elapsed=1.9ms user=-
+[2026-09-21 07:58:27] [INFO] [app.access] [request:d9d31481f715] [user:-] REQ HEAD /pscc/ query={} body=None client=139.224.0.39
+[2026-09-21 07:58:27] [WARNING] [app.access] [request:d9d31481f715] [user:-] RES HEAD /pscc/ status=404 elapsed=1.6ms user=-

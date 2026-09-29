@@ -1,0 +1,304 @@
+[2026-09-06 04:22:16] [INFO] [app.access] [request:bed2d5d530bb] [user:-] REQ GET / query={} body=None client=138.68.75.43
+[2026-09-06 04:22:16] [WARNING] [app.access] [request:bed2d5d530bb] [user:-] RES GET / status=404 elapsed=2.0ms user=-
+[2026-09-06 04:22:16] [INFO] [app.access] [request:e78107aed0b3] [user:-] REQ GET /favicon.ico query={} body=None client=138.68.75.43
+[2026-09-06 04:22:16] [WARNING] [app.access] [request:e78107aed0b3] [user:-] RES GET /favicon.ico status=404 elapsed=1.8ms user=-
+[2026-09-06 04:22:49] [INFO] [app.access] [request:2002e873d82d] [user:-] REQ GET / query={} body=None client=138.68.75.43
+[2026-09-06 04:22:49] [WARNING] [app.access] [request:2002e873d82d] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-06 08:40:34] [INFO] [app.access] [request:7f7747efa54b] [user:-] REQ GET /.env query={} body=None client=13.233.147.214
+[2026-09-06 08:40:34] [WARNING] [app.access] [request:7f7747efa54b] [user:-] RES GET /.env status=404 elapsed=1.8ms user=-
+[2026-09-06 08:40:36] [INFO] [app.access] [request:cdf0b30cc3db] [user:-] REQ GET /.git/HEAD query={} body=None client=13.233.147.214
+[2026-09-06 08:40:36] [WARNING] [app.access] [request:cdf0b30cc3db] [user:-] RES GET /.git/HEAD status=404 elapsed=1.8ms user=-
+[2026-09-06 08:40:36] [INFO] [app.access] [request:e91bd5264f3c] [user:-] REQ GET /.DS_Store query={} body=None client=13.233.147.214
+[2026-09-06 08:40:36] [WARNING] [app.access] [request:e91bd5264f3c] [user:-] RES GET /.DS_Store status=404 elapsed=1.8ms user=-
+[2026-09-06 08:40:37] [INFO] [app.access] [request:03570fb6693c] [user:-] REQ GET /phpinfo.php query={} body=None client=13.233.147.214
+[2026-09-06 08:40:37] [WARNING] [app.access] [request:03570fb6693c] [user:-] RES GET /phpinfo.php status=404 elapsed=1.9ms user=-
+[2026-09-06 08:40:37] [INFO] [app.access] [request:95cbb7e834ee] [user:-] REQ GET /backup.sql query={} body=None client=13.233.147.214
+[2026-09-06 08:40:37] [WARNING] [app.access] [request:95cbb7e834ee] [user:-] RES GET /backup.sql status=404 elapsed=1.9ms user=-
+[2026-09-06 08:40:38] [INFO] [app.access] [request:e6231dbf42cb] [user:-] REQ GET /dump.sql query={} body=None client=13.233.147.214
+[2026-09-06 08:40:38] [WARNING] [app.access] [request:e6231dbf42cb] [user:-] RES GET /dump.sql status=404 elapsed=1.8ms user=-
+[2026-09-06 08:40:39] [INFO] [app.access] [request:3b5ea14d6794] [user:-] REQ GET /config.php.bak query={} body=None client=13.233.147.214
+[2026-09-06 08:40:39] [WARNING] [app.access] [request:3b5ea14d6794] [user:-] RES GET /config.php.bak status=404 elapsed=1.8ms user=-
+[2026-09-06 09:00:45] [INFO] [app.access] [request:1a0b9ee5df9b] [user:-] REQ GET / query={} body=None client=66.132.186.166
+[2026-09-06 09:00:45] [WARNING] [app.access] [request:1a0b9ee5df9b] [user:-] RES GET / status=404 elapsed=1.6ms user=-
+[2026-09-06 09:01:56] [INFO] [app.access] [request:56b55bf06292] [user:-] REQ POST /jsonrpc query={} body={'jsonrpc': '2.0', 'id': 1, 'method': 'initialize', 'params': {'protocolVersion': '2025-03-26', 'clientInfo': {'name': 'Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)', 'version': '1.0'}, 'capabilities': {}}} client=66.132.186.166
+[2026-09-06 09:01:56] [WARNING] [app.access] [request:56b55bf06292] [user:-] RES POST /jsonrpc status=404 elapsed=2.2ms user=-
+[2026-09-06 15:20:06] [INFO] [app.access] [request:b241aba2adb7] [user:-] REQ GET / query={} body=None client=137.184.116.176
+[2026-09-06 15:20:06] [WARNING] [app.access] [request:b241aba2adb7] [user:-] RES GET / status=404 elapsed=1.5ms user=-
+[2026-09-06 15:20:06] [INFO] [app.access] [request:f0eb934ccd7f] [user:-] REQ GET /favicon.ico query={} body=None client=137.184.116.176
+[2026-09-06 15:20:06] [WARNING] [app.access] [request:f0eb934ccd7f] [user:-] RES GET /favicon.ico status=404 elapsed=1.8ms user=-
+[2026-09-06 19:48:23] [INFO] [app.access] [request:9eb1d36b1954] [user:-] REQ GET /media../etc/passwd query={} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:9eb1d36b1954] [user:-] RES GET /media../etc/passwd status=404 elapsed=2.8ms user=-
+[2026-09-06 19:48:23] [INFO] [app.access] [request:8d396a615b02] [user:-] REQ GET /media../.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:8d396a615b02] [user:-] RES GET /media../.env status=404 elapsed=2.6ms user=-
+[2026-09-06 19:48:23] [INFO] [app.access] [request:0c5a70dabd35] [user:-] REQ GET /app/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:0c5a70dabd35] [user:-] RES GET /app/.env status=404 elapsed=2.5ms user=-
+[2026-09-06 19:48:23] [INFO] [app.access] [request:9b79c61b2849] [user:-] REQ GET /.azure/credentials query={} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:9b79c61b2849] [user:-] RES GET /.azure/credentials status=404 elapsed=1.6ms user=-
+[2026-09-06 19:48:23] [INFO] [app.access] [request:12c8f7f7a55e] [user:-] REQ GET /.git-credentials query={} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:12c8f7f7a55e] [user:-] RES GET /.git-credentials status=404 elapsed=3.0ms user=-
+[2026-09-06 19:48:23] [INFO] [app.access] [request:92adeba48671] [user:-] REQ GET /read query={'url': 'file:///proc/self/environ'} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:92adeba48671] [user:-] RES GET /read status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:23] [INFO] [app.access] [request:d6af27c3df20] [user:-] REQ POST /graphql query={} body={'query': '{ __schema { types { name fields { name args { name defaultValue } } } } }'} client=34.24.248.176
+[2026-09-06 19:48:23] [INFO] [app.access] [request:788439a541cd] [user:-] REQ GET /.env.aws query={} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [INFO] [app.access] [request:5d3e20563965] [user:-] REQ GET /.env.azure query={} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [INFO] [app.access] [request:9add8df3a9dc] [user:-] REQ GET /fetch query={'uri': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:d6af27c3df20] [user:-] RES POST /graphql status=404 elapsed=9.6ms user=-
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:788439a541cd] [user:-] RES GET /.env.aws status=404 elapsed=9.5ms user=-
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:5d3e20563965] [user:-] RES GET /.env.azure status=404 elapsed=9.0ms user=-
+[2026-09-06 19:48:23] [INFO] [app.access] [request:d1c2eec74988] [user:-] REQ POST /fetch query={} body={'url': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} client=34.24.248.176
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:9add8df3a9dc] [user:-] RES GET /fetch status=404 elapsed=8.6ms user=-
+[2026-09-06 19:48:23] [WARNING] [app.access] [request:d1c2eec74988] [user:-] RES POST /fetch status=404 elapsed=11.2ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:d8eae60e6be7] [user:-] REQ GET /.aws_credentials query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:d8eae60e6be7] [user:-] RES GET /.aws_credentials status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:3bccdda16ab8] [user:-] REQ GET /src/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:3bccdda16ab8] [user:-] RES GET /src/.env status=404 elapsed=1.7ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:4ec7518b65c8] [user:-] REQ GET /core/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:4ec7518b65c8] [user:-] RES GET /core/.env status=404 elapsed=2.3ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:2c22acd9ba68] [user:-] REQ GET /fetch query={'path': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:2c22acd9ba68] [user:-] RES GET /fetch status=404 elapsed=2.4ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:ce5845fec6d9] [user:-] REQ POST /fetch query={} body={'target': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:ce5845fec6d9] [user:-] RES POST /fetch status=404 elapsed=1.7ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:6f2920366742] [user:-] REQ GET /.aws/config query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [INFO] [app.access] [request:7fb49acd748a] [user:-] REQ GET /app/.aws/credentials query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [INFO] [app.access] [request:8f00a6c8d008] [user:-] REQ GET /apps/api/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:6f2920366742] [user:-] RES GET /.aws/config status=404 elapsed=5.5ms user=-
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:7fb49acd748a] [user:-] RES GET /app/.aws/credentials status=404 elapsed=4.7ms user=-
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:8f00a6c8d008] [user:-] RES GET /apps/api/.env status=404 elapsed=4.2ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:e1c5f63ac568] [user:-] REQ GET /assets../../../.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:e1c5f63ac568] [user:-] RES GET /assets../../../.env status=404 elapsed=1.7ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:021823f547d1] [user:-] REQ GET /_nuxt/../.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:021823f547d1] [user:-] RES GET /_nuxt/../.env status=404 elapsed=1.5ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:d3ac60e4ca3e] [user:-] REQ POST /fetch query={} body={'url': 'file:///proc/self/environ'} client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:d3ac60e4ca3e] [user:-] RES POST /fetch status=404 elapsed=2.0ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:7e94d1c0f710] [user:-] REQ GET /fetch query={'target': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:7e94d1c0f710] [user:-] RES GET /fetch status=404 elapsed=1.7ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:ea242e0b6059] [user:-] REQ GET /fetch query={'file': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:ea242e0b6059] [user:-] RES GET /fetch status=404 elapsed=1.6ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:32fc61d7ed5b] [user:-] REQ GET /@fs/home/node/.aws/credentials query={'raw??': ''} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:32fc61d7ed5b] [user:-] RES GET /@fs/home/node/.aws/credentials status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:08c0ace30402] [user:-] REQ GET /@fs/app/.aws/credentials query={'raw??': ''} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:08c0ace30402] [user:-] RES GET /@fs/app/.aws/credentials status=404 elapsed=2.4ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:553b939c4eef] [user:-] REQ GET /azure.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:553b939c4eef] [user:-] RES GET /azure.json status=404 elapsed=2.4ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:2ed78b397a6e] [user:-] REQ GET /@fs/.env query={'raw??': ''} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:2ed78b397a6e] [user:-] RES GET /@fs/.env status=404 elapsed=2.4ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:2015d1649b0f] [user:-] REQ GET /@fs/root/.env query={'raw??': ''} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:2015d1649b0f] [user:-] RES GET /@fs/root/.env status=404 elapsed=2.3ms user=-
+[2026-09-06 19:48:24] [INFO] [app.access] [request:ab616ab1af69] [user:-] REQ GET /proxy query={'url': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:24] [WARNING] [app.access] [request:ab616ab1af69] [user:-] RES GET /proxy status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:7a7ceb227ffb] [user:-] REQ GET /.cursor/mcp.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [INFO] [app.access] [request:3000a573dce1] [user:-] REQ GET /aws-exports.js query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:7a7ceb227ffb] [user:-] RES GET /.cursor/mcp.json status=404 elapsed=5.3ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:d4d110f697ed] [user:-] REQ GET /assets/env.js query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [INFO] [app.access] [request:9f73f8fe2f41] [user:-] REQ GET /.github/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:3000a573dce1] [user:-] RES GET /aws-exports.js status=404 elapsed=5.8ms user=-
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:d4d110f697ed] [user:-] RES GET /assets/env.js status=404 elapsed=7.4ms user=-
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:9f73f8fe2f41] [user:-] RES GET /.github/.env status=404 elapsed=7.3ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:d747f370ccec] [user:-] REQ GET /debug/default/view query={'panel': 'config'} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:d747f370ccec] [user:-] RES GET /debug/default/view status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:764898299173] [user:-] REQ GET /api/fetch query={'url': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:764898299173] [user:-] RES GET /api/fetch status=404 elapsed=2.0ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:2385fd418b8d] [user:-] REQ GET /api/fetch query={'url': 'http://169.254.169.254/latest/meta-data/'} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:2385fd418b8d] [user:-] RES GET /api/fetch status=404 elapsed=1.6ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:ac3c3127843f] [user:-] REQ GET /api/file query={'path': '../../.env'} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:ac3c3127843f] [user:-] RES GET /api/file status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:eced955d93e0] [user:-] REQ GET /api/webhook query={'url': 'http://169.254.169.254/latest/meta-data/'} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:eced955d93e0] [user:-] RES GET /api/webhook status=404 elapsed=1.7ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:4228d82fae19] [user:-] REQ GET /api/download query={'url': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:4228d82fae19] [user:-] RES GET /api/download status=404 elapsed=1.5ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:bdc0d049b98c] [user:-] REQ GET /.env.ci query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [INFO] [app.access] [request:07d2f04d304e] [user:-] REQ GET /azure-pipelines.yml query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:bdc0d049b98c] [user:-] RES GET /.env.ci status=404 elapsed=5.3ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:fbfd99974af8] [user:-] REQ GET /jenkins/config.xml.bak query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:07d2f04d304e] [user:-] RES GET /azure-pipelines.yml status=404 elapsed=4.9ms user=-
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:fbfd99974af8] [user:-] RES GET /jenkins/config.xml.bak status=404 elapsed=4.9ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:4fc6c894cc76] [user:-] REQ GET /.github/workflows/publish.yml query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:4fc6c894cc76] [user:-] RES GET /.github/workflows/publish.yml status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:3f73a6f04abc] [user:-] REQ GET /.github/secrets.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:3f73a6f04abc] [user:-] RES GET /.github/secrets.env status=404 elapsed=1.6ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:c1c495e4f732] [user:-] REQ GET /api/download query={'url': 'http://169.254.169.254/latest/meta-data/'} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:c1c495e4f732] [user:-] RES GET /api/download status=404 elapsed=2.0ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:a51dc396781b] [user:-] REQ GET /config/azure.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [INFO] [app.access] [request:47acf8302bad] [user:-] REQ GET /.azure/azureProfile.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:a51dc396781b] [user:-] RES GET /config/azure.json status=404 elapsed=3.9ms user=-
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:47acf8302bad] [user:-] RES GET /.azure/azureProfile.json status=404 elapsed=3.3ms user=-
+[2026-09-06 19:48:25] [INFO] [app.access] [request:c6503654d3f7] [user:-] REQ GET /jenkins/secrets/master.key query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [INFO] [app.access] [request:136ebd59be93] [user:-] REQ GET /.env.example query={} body=None client=34.24.248.176
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:c6503654d3f7] [user:-] RES GET /jenkins/secrets/master.key status=404 elapsed=7.7ms user=-
+[2026-09-06 19:48:25] [WARNING] [app.access] [request:136ebd59be93] [user:-] RES GET /.env.example status=404 elapsed=7.1ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:94f3bb56ef3a] [user:-] REQ GET /.env.php query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:94f3bb56ef3a] [user:-] RES GET /.env.php status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:768a2d03897e] [user:-] REQ GET /api/image query={'url': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:768a2d03897e] [user:-] RES GET /api/image status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:7d1352b25b2d] [user:-] REQ GET /api/preview query={'url': 'http://169.254.169.254/latest/meta-data/iam/security-credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:7d1352b25b2d] [user:-] RES GET /api/preview status=404 elapsed=1.8ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:9ff514081a97] [user:-] REQ GET /terraform.tfvars query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [INFO] [app.access] [request:77183c2185b1] [user:-] REQ GET /debug.log query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:9ff514081a97] [user:-] RES GET /terraform.tfvars status=404 elapsed=5.6ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:c563db3fbb37] [user:-] REQ GET /terraform.tfstate.backup query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:77183c2185b1] [user:-] RES GET /debug.log status=404 elapsed=6.3ms user=-
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:c563db3fbb37] [user:-] RES GET /terraform.tfstate.backup status=404 elapsed=4.7ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:eb2971d72920] [user:-] REQ GET /production/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:eb2971d72920] [user:-] RES GET /production/.env status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:c6e9a252d835] [user:-] REQ GET /internal/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:c6e9a252d835] [user:-] RES GET /internal/.env status=404 elapsed=2.3ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:51e5c28da399] [user:-] REQ GET /fetch query={'url': 'http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token'} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:51e5c28da399] [user:-] RES GET /fetch status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:d1138e004d23] [user:-] REQ GET /docker/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [INFO] [app.access] [request:dfbafef9cde5] [user:-] REQ GET /laravel/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:d1138e004d23] [user:-] RES GET /docker/.env status=404 elapsed=3.9ms user=-
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:dfbafef9cde5] [user:-] RES GET /laravel/.env status=404 elapsed=3.2ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:4f86a69b765e] [user:-] REQ GET /dev/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [INFO] [app.access] [request:47fcdec19938] [user:-] REQ GET /internal/.env.production query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:4f86a69b765e] [user:-] RES GET /dev/.env status=404 elapsed=7.3ms user=-
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:47fcdec19938] [user:-] RES GET /internal/.env.production status=404 elapsed=7.3ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:326108c7f587] [user:-] REQ GET /backup/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:326108c7f587] [user:-] RES GET /backup/.env status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:8636300758bf] [user:-] REQ GET /fetch query={'url': 'file:///root/.aws/credentials'} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:8636300758bf] [user:-] RES GET /fetch status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:26] [INFO] [app.access] [request:3ab3bb1ec4b3] [user:-] REQ GET /fetch query={'url': 'file:///root/.azure/credentials'} body=None client=34.24.248.176
+[2026-09-06 19:48:26] [WARNING] [app.access] [request:3ab3bb1ec4b3] [user:-] RES GET /fetch status=404 elapsed=2.1ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:757b2a050d3a] [user:-] REQ GET /.env.test query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [INFO] [app.access] [request:cf46210aa7e1] [user:-] REQ GET /.openclaw/.env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:757b2a050d3a] [user:-] RES GET /.env.test status=404 elapsed=5.3ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:f7bb2f73ae4e] [user:-] REQ GET /.env.php.bak query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:cf46210aa7e1] [user:-] RES GET /.openclaw/.env status=404 elapsed=4.8ms user=-
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:f7bb2f73ae4e] [user:-] RES GET /.env.php.bak status=404 elapsed=5.0ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:5ef20c9c9ad2] [user:-] REQ GET /terraform/terraform.tfstate query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:5ef20c9c9ad2] [user:-] RES GET /terraform/terraform.tfstate status=404 elapsed=2.0ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:c161627d593c] [user:-] REQ GET /management/env query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:c161627d593c] [user:-] RES GET /management/env status=404 elapsed=2.5ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:bfa23387889f] [user:-] REQ GET /fetch query={'url': 'file:///root/.azure/accessTokens.json'} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:bfa23387889f] [user:-] RES GET /fetch status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:6b00ec02fe6a] [user:-] REQ GET /.aws/ecs-task-credentials.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [INFO] [app.access] [request:5fc78dab667f] [user:-] REQ GET /samconfig.toml query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:6b00ec02fe6a] [user:-] RES GET /.aws/ecs-task-credentials.json status=404 elapsed=3.9ms user=-
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:5fc78dab667f] [user:-] RES GET /samconfig.toml status=404 elapsed=3.1ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:9dabf40732e8] [user:-] REQ GET /secrets.tfvars query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [INFO] [app.access] [request:e0fbdd89c56c] [user:-] REQ GET /aws/s3/credentials.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:9dabf40732e8] [user:-] RES GET /secrets.tfvars status=404 elapsed=7.3ms user=-
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:e0fbdd89c56c] [user:-] RES GET /aws/s3/credentials.json status=404 elapsed=7.2ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:db02401163b0] [user:-] REQ GET /internal-api/iam/credentials query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:db02401163b0] [user:-] RES GET /internal-api/iam/credentials status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:ac281a4edbbc] [user:-] REQ GET /fetch query={'url': 'http://169.254.170.2/v2/credentials/'} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:ac281a4edbbc] [user:-] RES GET /fetch status=404 elapsed=1.9ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:7113a0a25de6] [user:-] REQ GET /fetch query={'url': 'http://169.254.170.2/v2/metadata'} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:7113a0a25de6] [user:-] RES GET /fetch status=404 elapsed=1.6ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:b4d71861dbdd] [user:-] REQ GET /secrets/aws.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [INFO] [app.access] [request:58b2d889efa0] [user:-] REQ GET /aws/.env.production query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:b4d71861dbdd] [user:-] RES GET /secrets/aws.json status=404 elapsed=5.6ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:19b40639d690] [user:-] REQ GET /credentials query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:58b2d889efa0] [user:-] RES GET /aws/.env.production status=404 elapsed=6.3ms user=-
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:19b40639d690] [user:-] RES GET /credentials status=404 elapsed=4.7ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:d733f9b1a6ab] [user:-] REQ GET /serviceAccount.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:d733f9b1a6ab] [user:-] RES GET /serviceAccount.json status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:27] [INFO] [app.access] [request:61bee28d959d] [user:-] REQ GET /google-credentials.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:27] [WARNING] [app.access] [request:61bee28d959d] [user:-] RES GET /google-credentials.json status=404 elapsed=2.4ms user=-
+[2026-09-06 19:48:28] [INFO] [app.access] [request:86cc82308ca5] [user:-] REQ GET /.config/anthropic/credentials/default.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:94459af3f0ce] [user:-] REQ GET /config/service-account.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:e1b5441a57fd] [user:-] REQ GET /application_default_credentials.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:cbfc93fd4c51] [user:-] REQ GET /keyfile.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:dde25a244fa5] [user:-] REQ GET /.claude.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:86cc82308ca5] [user:-] RES GET /.config/anthropic/credentials/default.json status=404 elapsed=9.0ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:94459af3f0ce] [user:-] RES GET /config/service-account.json status=404 elapsed=10.5ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:e1b5441a57fd] [user:-] RES GET /application_default_credentials.json status=404 elapsed=9.9ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:cbfc93fd4c51] [user:-] RES GET /keyfile.json status=404 elapsed=8.4ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:dde25a244fa5] [user:-] RES GET /.claude.json status=404 elapsed=8.4ms user=-
+[2026-09-06 19:48:28] [INFO] [app.access] [request:265be9c4ea6b] [user:-] REQ GET /app-config.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:5232ec1013ca] [user:-] REQ GET /_profiler/open query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:57401ea286c6] [user:-] REQ GET /_profiler/latest query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:1cc1a477a8f5] [user:-] REQ GET /__debug__/ query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:cc994b939b23] [user:-] REQ GET /settings.js query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:265be9c4ea6b] [user:-] RES GET /app-config.json status=404 elapsed=9.7ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:5232ec1013ca] [user:-] RES GET /_profiler/open status=404 elapsed=11.1ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:57401ea286c6] [user:-] RES GET /_profiler/latest status=404 elapsed=10.8ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:1cc1a477a8f5] [user:-] RES GET /__debug__/ status=404 elapsed=9.1ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:cc994b939b23] [user:-] RES GET /settings.js status=404 elapsed=9.0ms user=-
+[2026-09-06 19:48:28] [INFO] [app.access] [request:c46bf082e944] [user:-] REQ GET /.ssh/id_ecdsa query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:7b7f3dad6584] [user:-] REQ GET /localhost.key query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:3e8a48b09b82] [user:-] REQ GET /.zshrc query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:c46bf082e944] [user:-] RES GET /.ssh/id_ecdsa status=404 elapsed=8.3ms user=-
+[2026-09-06 19:48:28] [INFO] [app.access] [request:d59733921c37] [user:-] REQ GET /host.key query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [INFO] [app.access] [request:350778d4d712] [user:-] REQ GET /id_ed25519 query={} body=None client=34.24.248.176
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:7b7f3dad6584] [user:-] RES GET /localhost.key status=404 elapsed=11.6ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:3e8a48b09b82] [user:-] RES GET /.zshrc status=404 elapsed=10.7ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:d59733921c37] [user:-] RES GET /host.key status=404 elapsed=8.3ms user=-
+[2026-09-06 19:48:28] [WARNING] [app.access] [request:350778d4d712] [user:-] RES GET /id_ed25519 status=404 elapsed=8.2ms user=-
+[2026-09-06 19:48:29] [INFO] [app.access] [request:2a4d0185af71] [user:-] REQ GET /.vscode/launch.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:29] [INFO] [app.access] [request:7a84900a723d] [user:-] REQ GET /rclone.conf query={} body=None client=34.24.248.176
+[2026-09-06 19:48:29] [INFO] [app.access] [request:f5fa8060dec5] [user:-] REQ GET /.kube/config query={} body=None client=34.24.248.176
+[2026-09-06 19:48:29] [WARNING] [app.access] [request:2a4d0185af71] [user:-] RES GET /.vscode/launch.json status=404 elapsed=7.8ms user=-
+[2026-09-06 19:48:29] [INFO] [app.access] [request:89ff6ee3047c] [user:-] REQ GET /gcp-key.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:29] [INFO] [app.access] [request:f79bf0f4dcec] [user:-] REQ GET /wp-json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:29] [WARNING] [app.access] [request:7a84900a723d] [user:-] RES GET /rclone.conf status=404 elapsed=12.1ms user=-
+[2026-09-06 19:48:29] [WARNING] [app.access] [request:f5fa8060dec5] [user:-] RES GET /.kube/config status=404 elapsed=11.7ms user=-
+[2026-09-06 19:48:29] [WARNING] [app.access] [request:89ff6ee3047c] [user:-] RES GET /gcp-key.json status=404 elapsed=9.5ms user=-
+[2026-09-06 19:48:29] [WARNING] [app.access] [request:f79bf0f4dcec] [user:-] RES GET /wp-json status=404 elapsed=9.4ms user=-
+[2026-09-06 19:48:30] [INFO] [app.access] [request:94791f280275] [user:-] REQ GET /application.yml query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:23d9ec5e52fb] [user:-] REQ GET /settings.py query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:74df044b1b48] [user:-] REQ GET /application-prod.properties query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:94791f280275] [user:-] RES GET /application.yml status=404 elapsed=8.0ms user=-
+[2026-09-06 19:48:30] [INFO] [app.access] [request:f48d928c8d9a] [user:-] REQ GET /web.config query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:205139ac5f3a] [user:-] REQ GET /application.properties query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:23d9ec5e52fb] [user:-] RES GET /settings.py status=404 elapsed=11.3ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:74df044b1b48] [user:-] RES GET /application-prod.properties status=404 elapsed=10.6ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:f48d928c8d9a] [user:-] RES GET /web.config status=404 elapsed=8.2ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:205139ac5f3a] [user:-] RES GET /application.properties status=404 elapsed=8.1ms user=-
+[2026-09-06 19:48:30] [INFO] [app.access] [request:9ba15ef007e7] [user:-] REQ GET /root/.config/gcloud/application_default_credentials.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:61cdf2c6b531] [user:-] REQ GET /dump.sql query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:9f5dd3606fd9] [user:-] REQ GET /config/database.yml query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:9ba15ef007e7] [user:-] RES GET /root/.config/gcloud/application_default_credentials.json status=404 elapsed=8.0ms user=-
+[2026-09-06 19:48:30] [INFO] [app.access] [request:22f10f56a712] [user:-] REQ GET /backup.sql query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:7e7f131f2d7b] [user:-] REQ GET /backend/service-account.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:61cdf2c6b531] [user:-] RES GET /dump.sql status=404 elapsed=11.3ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:9f5dd3606fd9] [user:-] RES GET /config/database.yml status=404 elapsed=10.7ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:22f10f56a712] [user:-] RES GET /backup.sql status=404 elapsed=8.4ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:7e7f131f2d7b] [user:-] RES GET /backend/service-account.json status=404 elapsed=8.3ms user=-
+[2026-09-06 19:48:30] [INFO] [app.access] [request:474b209a3d0a] [user:-] REQ GET /.local/share/opencode/auth.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:47f0e9cd590d] [user:-] REQ GET /elmah.axd query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:6757b2ab272f] [user:-] REQ GET /actuator/httptrace query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:474b209a3d0a] [user:-] RES GET /.local/share/opencode/auth.json status=404 elapsed=8.0ms user=-
+[2026-09-06 19:48:30] [INFO] [app.access] [request:eb5ab5772cf7] [user:-] REQ GET /elmah query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [INFO] [app.access] [request:c7623556568d] [user:-] REQ GET /.hermes/auth.json query={} body=None client=34.24.248.176
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:47f0e9cd590d] [user:-] RES GET /elmah.axd status=404 elapsed=11.5ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:6757b2ab272f] [user:-] RES GET /actuator/httptrace status=404 elapsed=10.8ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:eb5ab5772cf7] [user:-] RES GET /elmah status=404 elapsed=8.4ms user=-
+[2026-09-06 19:48:30] [WARNING] [app.access] [request:c7623556568d] [user:-] RES GET /.hermes/auth.json status=404 elapsed=8.4ms user=-
+[2026-09-06 19:48:31] [INFO] [app.access] [request:eb93aa993b15] [user:-] REQ GET /__clockwork query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:ee37515b4309] [user:-] REQ GET /ecosystem.config.js query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:15ced20e500b] [user:-] REQ GET /logs/app.log query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:eb93aa993b15] [user:-] RES GET /__clockwork status=404 elapsed=8.0ms user=-
+[2026-09-06 19:48:31] [INFO] [app.access] [request:c957318a203a] [user:-] REQ GET /secrets.yml query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:2e57f753e505] [user:-] REQ GET /app.log query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:ee37515b4309] [user:-] RES GET /ecosystem.config.js status=404 elapsed=12.1ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:15ced20e500b] [user:-] RES GET /logs/app.log status=404 elapsed=11.5ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:c957318a203a] [user:-] RES GET /secrets.yml status=404 elapsed=9.0ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:2e57f753e505] [user:-] RES GET /app.log status=404 elapsed=9.0ms user=-
+[2026-09-06 19:48:31] [INFO] [app.access] [request:0faa924c097e] [user:-] REQ GET /.aws/credentials.save query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:125876b87267] [user:-] REQ GET /terraform.tfstate.swp query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:708a61965b83] [user:-] REQ GET /config.json.bak query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:0faa924c097e] [user:-] RES GET /.aws/credentials.save status=404 elapsed=7.8ms user=-
+[2026-09-06 19:48:31] [INFO] [app.access] [request:f6ca4f90d357] [user:-] REQ GET /terraform.tfstate.orig query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:dc24fc738a5a] [user:-] REQ GET /.aws/credentials.backup query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:125876b87267] [user:-] RES GET /terraform.tfstate.swp status=404 elapsed=11.2ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:708a61965b83] [user:-] RES GET /config.json.bak status=404 elapsed=10.5ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:f6ca4f90d357] [user:-] RES GET /terraform.tfstate.orig status=404 elapsed=8.3ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:dc24fc738a5a] [user:-] RES GET /.aws/credentials.backup status=404 elapsed=8.3ms user=-
+[2026-09-06 19:48:31] [INFO] [app.access] [request:527a0711e59c] [user:-] REQ GET /application.yml.bak query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:766703c56a82] [user:-] REQ GET /docker-compose.yml.backup query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:20db48adac2d] [user:-] REQ GET /docker-compose.yml.bak query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:527a0711e59c] [user:-] RES GET /application.yml.bak status=404 elapsed=7.9ms user=-
+[2026-09-06 19:48:31] [INFO] [app.access] [request:68a7492af7fa] [user:-] REQ GET /application.yml.copy query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [INFO] [app.access] [request:7650365b0cac] [user:-] REQ GET /config.json.tmp query={} body=None client=34.24.248.176
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:766703c56a82] [user:-] RES GET /docker-compose.yml.backup status=404 elapsed=11.3ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:20db48adac2d] [user:-] RES GET /docker-compose.yml.bak status=404 elapsed=10.6ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:68a7492af7fa] [user:-] RES GET /application.yml.copy status=404 elapsed=8.3ms user=-
+[2026-09-06 19:48:31] [WARNING] [app.access] [request:7650365b0cac] [user:-] RES GET /config.json.tmp status=404 elapsed=8.3ms user=-
+[2026-09-06 19:48:32] [INFO] [app.access] [request:86b3b0367c31] [user:-] REQ GET /serverless.yml.backup query={} body=None client=34.24.248.176
+[2026-09-06 19:48:32] [WARNING] [app.access] [request:86b3b0367c31] [user:-] RES GET /serverless.yml.backup status=404 elapsed=2.7ms user=-
+[2026-09-06 19:48:32] [INFO] [app.access] [request:dd26af1053f0] [user:-] REQ GET /serverless.yml.old query={} body=None client=34.24.248.176
+[2026-09-06 19:48:32] [WARNING] [app.access] [request:dd26af1053f0] [user:-] RES GET /serverless.yml.old status=404 elapsed=2.4ms user=-
+[2026-09-06 23:04:42] [INFO] [app.access] [request:840a683213bf] [user:-] REQ POST /sdk query={} body=None client=39.100.83.246
+[2026-09-06 23:04:42] [WARNING] [app.access] [request:840a683213bf] [user:-] RES POST /sdk status=404 elapsed=2.3ms user=-
+[2026-09-06 23:04:43] [INFO] [app.access] [request:23f8dc2edc80] [user:-] REQ GET /HNAP1 query={} body=None client=39.100.83.246
+[2026-09-06 23:04:43] [WARNING] [app.access] [request:23f8dc2edc80] [user:-] RES GET /HNAP1 status=404 elapsed=2.1ms user=-

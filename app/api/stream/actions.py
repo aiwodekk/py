@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from app.core.database import get_db
 from app.core.deps import get_current_user
 from app.core.security import hash_password, verify_password, aes_encrypt
+from app.core.timeutil import LOCAL_TZ, as_local
 from app.models.user import User
 from app.models.course import Course, CourseRule, CourseUser, CoursePicture
 from app.models.order import Orders, OrderStudent, Students, Guardian, OrderGuardian
@@ -115,22 +116,17 @@ def get_my_courses(
 ):
     course_users = db.query(CourseUser).filter(CourseUser.user_id == current_user.id).all()
     result = []
-    now = datetime.now(timezone.utc)
+    now = datetime.now(LOCAL_TZ)
     for cu in course_users:
         course = db.query(Course).filter(Course.id == cu.course_id).first()
         if not course:
             continue
         first_rule = db.query(CourseRule).filter(CourseRule.course_id == cu.course_id).first()
 
-        def _utc(dt):
-            if dt is None:
-                return None
-            return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt
-
-        start_dt = _utc(first_rule.start_time) if first_rule else None
-        end_dt = _utc(first_rule.end_time) if first_rule else None
+        start_dt = as_local(first_rule.start_time) if first_rule else None
+        end_dt = as_local(first_rule.end_time) if first_rule else None
         if not start_dt:
-            start_dt = _utc(first_rule.departure_time) if first_rule else None
+            start_dt = as_local(first_rule.departure_time) if first_rule else None
 
         if start_dt and now < start_dt:
             status = 1
@@ -139,7 +135,7 @@ def get_my_courses(
         elif start_dt:
             status = 3
         elif first_rule and first_rule.departure_time:
-            dep_dt = _utc(first_rule.departure_time)
+            dep_dt = as_local(first_rule.departure_time)
             status = 1 if now < dep_dt else 2
         else:
             status = 0

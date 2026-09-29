@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from decimal import Decimal, ROUND_DOWN
 
 import httpx
+from cryptography import x509
 from cryptography.hazmat.primitives import serialization, hashes
 from cryptography.hazmat.primitives.asymmetric import padding, rsa
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -83,7 +84,7 @@ class WeChatPayV3:
         self._platform_certs = {}  # serial -> public key
 
     def _request(self, method: str, url_path: str, data: dict):
-        body = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+        body = "" if method == "GET" else json.dumps(data, ensure_ascii=False, separators=(",", ":"))
         auth = _build_authorization(method, url_path, body, self.mchid, self.serial_no, self._private_key)
         url = API_BASE + url_path
         timeout = httpx.Timeout(15.0)
@@ -126,7 +127,7 @@ class WeChatPayV3:
             enc = item.get("encrypt_certificate", {})
             try:
                 pub_pem = self._decrypt_certificate(enc)
-                pub_key = serialization.load_pem_public_key(pub_pem.encode("utf-8"))
+                pub_key = x509.load_pem_x509_certificate(pub_pem.encode("utf-8")).public_key()
                 self._platform_certs[serial] = pub_key
             except Exception:
                 continue
@@ -137,7 +138,7 @@ class WeChatPayV3:
         associated = enc.get("associated_data") or ""
         ciphertext = enc.get("ciphertext")
         plaintext = AESGCM(self.api_v3_key.encode("utf-8")).decrypt(
-            nonce.encode("utf-8"), bytes.fromhex(ciphertext), associated.encode("utf-8")
+            nonce.encode("utf-8"), base64.b64decode(ciphertext), associated.encode("utf-8")
         )
         return plaintext.decode("utf-8")
 
@@ -229,6 +230,6 @@ class WeChatPayV3:
         associated = resource.get("associated_data") or ""
         ciphertext = resource.get("ciphertext")
         plaintext = AESGCM(self.api_v3_key.encode("utf-8")).decrypt(
-            nonce_str.encode("utf-8"), bytes.fromhex(ciphertext), associated.encode("utf-8")
+            nonce_str.encode("utf-8"), base64.b64decode(ciphertext), associated.encode("utf-8")
         )
         return json.loads(plaintext.decode("utf-8"))
