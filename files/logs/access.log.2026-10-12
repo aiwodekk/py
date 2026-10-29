@@ -1,0 +1,30 @@
+[2026-10-12 09:48:28] [INFO] [app.access] [request:ad2e81553fee] [user:-] REQ GET /api/records query={'page': '1', 'page_size': '24'} body=None client=172.19.0.1
+[2026-10-12 09:48:28] [WARNING] [app.access] [request:ad2e81553fee] [user:-] RES GET /api/records status=404 elapsed=66.4ms user=-
+[2026-10-12 09:48:28] [WARNING] [app.access] [request:ed9484f3c448] [user:-] RES GET /api/options status=404 elapsed=95.0ms user=-
+[2026-10-12 10:52:05] [INFO] [app.access] [request:ffe4b4f324c1] [user:-] REQ GET /api/info/order/ORD0D86CA2F40C64F9C query={} body=None client=172.19.0.1
+[2026-10-12 10:52:05] [INFO] [app.access] [request:ffe4b4f324c1] [user:6] RES GET /api/info/order/ORD0D86CA2F40C64F9C status=200 elapsed=273.5ms user=6
+[2026-10-12 10:52:05] [INFO] [app.access] [request:0f8008b668ba] [user:-] REQ GET /api/stream/normal/courses/11 query={} body=None client=172.19.0.1
+[2026-10-12 10:52:05] [INFO] [app.access] [request:0f8008b668ba] [user:6] RES GET /api/stream/normal/courses/11 status=200 elapsed=16.2ms user=6
+[2026-10-12 10:52:08] [INFO] [app.access] [request:7202a5b44a36] [user:-] REQ GET /api/stream/normal/pre-trip-notice query={} body=None client=172.19.0.1
+[2026-10-12 10:52:08] [INFO] [app.access] [request:7202a5b44a36] [user:6] RES GET /api/stream/normal/pre-trip-notice status=200 elapsed=11.2ms user=6
+[2026-10-12 10:52:21] [INFO] [app.access] [request:e20b5cd793d8] [user:-] REQ GET /api/stream/courseCarousel query={} body=None client=172.19.0.1
+[2026-10-12 10:52:21] [INFO] [app.access] [request:e20b5cd793d8] [user:6] RES GET /api/stream/courseCarousel status=200 elapsed=28.8ms user=6
+[2026-10-12 10:52:21] [INFO] [app.access] [request:1742225a5fb7] [user:-] REQ GET /api/stream/normal/courses/12/pictures query={} body=None client=172.19.0.1
+[2026-10-12 10:52:21] [INFO] [app.access] [request:1742225a5fb7] [user:6] RES GET /api/stream/normal/courses/12/pictures status=200 elapsed=11.6ms user=6
+[2026-10-12 10:52:21] [INFO] [app.access] [request:2fca26bd2630] [user:-] REQ GET /api/stream/normal/courses/8/pictures query={} body=None client=172.19.0.1
+[2026-10-12 10:52:21] [INFO] [app.access] [request:2fca26bd2630] [user:6] RES GET /api/stream/normal/courses/8/pictures status=200 elapsed=13.1ms user=6
+[2026-10-12 10:52:21] [INFO] [app.access] [request:222172ed97f3] [user:-] REQ GET /api/stream/normal/courses/4/pictures query={} body=None client=172.19.0.1
+[2026-10-12 10:52:21] [INFO] [app.access] [request:ee5dd61f7198] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-10-12 10:52:21] [INFO] [app.access] [request:222172ed97f3] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=14.1ms user=6
+[2026-10-12 10:52:21] [INFO] [app.access] [request:eba64d376443] [user:-] REQ GET /api/stream/normal/courses/2/pictures query={} body=None client=172.19.0.1
+[2026-10-12 10:52:21] [INFO] [app.access] [request:8223b309df08] [user:-] REQ GET /api/stream/getImage query={'url': '/files/5289a25ef508dc54e9876fa84089424b'} body=None client=172.19.0.1
+[2026-10-12 10:52:21] [INFO] [app.access] [request:8223b309df08] [user:-] RES GET /api/stream/getImage status=200 elapsed=53.0ms user=-
+[2026-10-12 10:52:22] [INFO] [app.access] [request:eba64d376443] [user:6] RES GET /api/stream/normal/courses/2/pictures status=200 elapsed=237.0ms user=6
+[2026-10-12 10:52:22] [INFO] [app.access] [request:ee5dd61f7198] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=279.7ms user=6
+[2026-10-12 10:52:55] [INFO] [app.access] [request:44d14e3649d9] [user:-] REQ GET /api/stream/normal/courses/11 query={} body=None client=172.19.0.1
+[2026-10-12 10:52:55] [INFO] [app.access] [request:44d14e3649d9] [user:6] RES GET /api/stream/normal/courses/11 status=200 elapsed=14.0ms user=6
+[2026-10-13 09:09:36] [INFO] [app.access] [request:8baea4fc69d0] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-10-13 09:09:36] [INFO] [app.access] [request:8baea4fc69d0] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=149.0ms user=6
+[2026-10-14 09:07:29] [INFO] [app.access] [request:4af85abcbf24] [user:-] REQ GET /api/stream/normal/courses/1/pictures query={} body=None client=172.19.0.1
+[2026-10-14 09:07:29] [INFO] [app.access] [request:4af85abcbf24] [user:6] RES GET /api/stream/normal/courses/1/pictures status=200 elapsed=101.2ms user=6
+[2026-10-14 09:12:09] [INFO] [app.main] [request:-] [user:-] Application shutting down...

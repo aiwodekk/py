@@ -1,0 +1,6 @@
+[2026-10-14 09:07:29] [INFO] [app.access] [request:853236b13eac] [user:6] RES GET /api/stream/normal/courses/4/pictures status=200 elapsed=13.8ms user=6
+[2026-10-14 09:07:29] [INFO] [app.access] [re[2026-10-23 09:14:25] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+s user=6
+[2026-10-14 09:07:29] [INFO] [app.access] [request:c1332362bcde] [user:-[2026-10-23 09:15:32] [INFO] [app.main] [request:-] [user:-] Application shutting down...
+-10-14 09:07:29] [INFO] [app.access] [request:c1332362bcde] [user:6] RES GET /api/stream/normal/courses/3/pictures status=200 elapsed=9.9ms user=6
+[2026-10-14 09:12:09] [INFO] [app.main] [request:-] [user:-] Application shutting down...
