@@ -563,8 +563,9 @@ def refund_order(body: dict, db: Session = Depends(get_db)):
         db.commit()
         return Result.success("处理成功", {"refund_code": refund_code})
     elif action == "n":
-        order.status = 1
+        order.status = 3 if order.pay_time is not None else 2
         order.comment = reason
+        order.refund_time = None
         db.commit()
         return Result.success("处理成功")
     return Result.error(400, "无效的操作类型")
