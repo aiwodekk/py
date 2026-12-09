@@ -1,1 +1,2 @@
-[2026-12-08 11:11:13] [INFO] [app.main] [request:-] [user:-] Application starting... version=0.2.0
+[2026-12-09 09:54:25] [INFO] [app.access] [request:604ac7580b93] [user:-] REQ GET /api/basic/courses query={'page': '1', 'size': '10'} body=None client=172.19.0.1
+[2026-12-09 09:54:25] [INFO] [app.access] [request:604ac7580b93] [user:1] RES GET /api/basic/courses status=200 elapsed=117.3ms user=1
