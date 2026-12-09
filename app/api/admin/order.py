@@ -16,7 +16,7 @@ from app.models.user import User, UserRole
 from app.models.order import Orders, OrderStudent, OrderGuardian, Students, Guardian, OrderSignature
 from app.models.course import Course
 from app.schemas.common import Result
-from app.core.timeutil import to_local
+from app.core.timeutil import to_local, LOCAL_TZ
 from app.services.payment.wechat_v3 import WeChatPayV3
 from app.services.order_signature import record_signature
 from openpyxl import Workbook, load_workbook
@@ -35,6 +35,26 @@ def _int(v):
         return int(v)
     except (ValueError, TypeError):
         return None
+
+
+def _parse_date_filter(v: str):
+    if not v or v == "NaN":
+        return None, None
+    try:
+        if len(str(v)) == 10 and "-" in str(v):
+            start_local = datetime.strptime(str(v), "%Y-%m-%d").replace(tzinfo=LOCAL_TZ)
+            end_local = start_local.replace(hour=23, minute=59, second=59, microsecond=999999)
+            start_utc = start_local.astimezone(timezone.utc).replace(tzinfo=None)
+            end_utc = end_local.astimezone(timezone.utc).replace(tzinfo=None)
+            return start_utc, end_utc
+    except ValueError:
+        pass
+    try:
+        ts = int(v)
+        dt = datetime.fromtimestamp(ts / 1000, tz=timezone.utc).replace(tzinfo=None) if ts > 1e12 else datetime.fromtimestamp(ts, tz=timezone.utc).replace(tzinfo=None)
+        return dt, None
+    except (ValueError, OSError, TypeError):
+        return None, None
 
 
 ENCRYPTED_FIELDS = ("mobile", "id_card")
@@ -619,13 +639,11 @@ def export_to_excel(
     if education:
         student_ids = [s.id for s in db.query(Students).filter(Students.education.like(f"%{education}%")).all()]
         q = q.filter(Orders.id.in_(student_ids))
-    if time_create and time_create != "NaN":
-        try:
-            ts = int(time_create)
-            dt = datetime.fromtimestamp(ts / 1000) if ts > 1e12 else datetime.fromtimestamp(ts)
-            q = q.filter(Orders.create_time >= dt)
-        except (ValueError, OSError):
-            pass
+    start_dt, end_dt = _parse_date_filter(time_create)
+    if start_dt:
+        q = q.filter(Orders.create_time >= start_dt)
+    if end_dt:
+        q = q.filter(Orders.create_time <= end_dt)
     orders = q.order_by(Orders.create_time.desc()).all()
 
     wb = Workbook()
@@ -837,13 +855,11 @@ def get_orders_multiple(
             return Result.success("请求成功", {"items": [], "total": 0})
         order_ids = [os.order_id for os in db.query(OrderStudent).filter(OrderStudent.student_id.in_(student_ids)).all()]
         q = q.filter(Orders.id.in_(order_ids))
-    if time_create and time_create != "NaN":
-        try:
-            ts = int(time_create)
-            dt = datetime.fromtimestamp(ts / 1000) if ts > 1e12 else datetime.fromtimestamp(ts)
-            q = q.filter(Orders.create_time >= dt)
-        except (ValueError, OSError):
-            pass
+    start_dt, end_dt = _parse_date_filter(time_create)
+    if start_dt:
+        q = q.filter(Orders.create_time >= start_dt)
+    if end_dt:
+        q = q.filter(Orders.create_time <= end_dt)
     total = q.count()
     orders = q.order_by(Orders.create_time.desc()).offset((page - 1) * size).limit(size).all()
     return Result.success("请求成功", {"items": orders, "total": total})
