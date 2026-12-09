@@ -1,4 +1,5 @@
 from fastapi import APIRouter, Depends
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 import httpx
 from datetime import datetime, timezone
@@ -278,12 +279,23 @@ def update_info(
 ):
     nick_name = body.get("nickName")
     avatar_url = body.get("avatarUrl")
+    personal_school = body.get("personalSchool")
+    if personal_school is None:
+        personal_school = body.get("personal_school")
     if nick_name is not None:
         current_user.nick_name = nick_name
     if avatar_url is not None:
         current_user.avatar_url = avatar_url
+    if personal_school is not None:
+        try:
+            personal_school = int(personal_school)
+        except (TypeError, ValueError):
+            return Result.error(400, "????")
+        if personal_school not in (0, 1):
+            return Result.error(400, "????")
+        current_user.personal_school = personal_school
     db.commit()
-    return Result.success("更新成功")
+    return Result.success("????")
 
 
 @router.post("/actions/updateMobile", response_model=Result)
@@ -292,12 +304,7 @@ def update_mobile(
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
 ):
-    mobile = body.get("mobile")
-    if not mobile:
-        return Result.error(400, "手机号不能为空")
-    current_user.mobile = aes_encrypt(mobile)
-    db.commit()
-    return Result.success("更新成功")
+    return Result.error(400, "请通过微信手机号授权绑定")
 
 
 @router.post("/actions/getOrdersByMobile", response_model=Result)
@@ -378,6 +385,11 @@ def update_wechat(
         if "openid" not in data:
             return Result.error(400, "微信登录失败")
         openid = data["openid"]
+        if current_user.openid == openid:
+            return Result.success("更新微信成功")
+        exists = db.query(User).filter(User.openid == openid, User.id != current_user.id).first()
+        if exists:
+            return Result.error(400, "该微信已绑定其他账号，请联系客服处理")
         login_method = current_user.login_method
         if login_method == 1:
             login_method = 3
@@ -385,9 +397,13 @@ def update_wechat(
             login_method = 5
         else:
             login_method = 7
-        current_user.login_method = login_method
-        current_user.openid = openid
-        db.commit()
+        try:
+            current_user.login_method = login_method
+            current_user.openid = openid
+            db.commit()
+        except IntegrityError:
+            db.rollback()
+            return Result.error(400, "该微信已绑定其他账号，请联系客服处理")
         return Result.success("更新微信成功")
     except Exception as e:
         return Result.error(500, f"更新失败: {str(e)}")
@@ -399,12 +415,64 @@ def update_user_mobile(
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
 ):
-    mobile = body.get("mobile")
-    if not mobile:
+    return Result.error(400, "请通过微信手机号授权绑定")
+
+
+def _fetch_wechat_phone_number(code: str) -> str:
+    from app.core.config import get_settings
+    settings = get_settings()
+    token_url = (
+        f"https://api.weixin.qq.com/cgi-bin/token"
+        f"?grant_type=client_credential&appid={settings.WX_APPID}&secret={settings.WX_APP_SECRET}"
+    )
+    token_resp = httpx.get(token_url, timeout=10)
+    token_data = token_resp.json()
+    access_token = token_data.get("access_token")
+    if not access_token:
+        raise ValueError(token_data.get("errmsg") or "??access_token??")
+    phone_url = f"https://api.weixin.qq.com/wxa/business/getuserphonenumber?access_token={access_token}"
+    phone_resp = httpx.post(phone_url, json={"code": code}, timeout=10)
+    phone_data = phone_resp.json()
+    if phone_data.get("errcode") not in (0, None):
+        raise ValueError(phone_data.get("errmsg") or "???????")
+    phone_info = phone_data.get("phone_info") or {}
+    phone = phone_info.get("phoneNumber") or phone_info.get("purePhoneNumber")
+    if not phone:
+        raise ValueError("未获取到手机号")
+    return str(phone)
+
+
+@router.post("/actions/bindWxPhone", response_model=Result)
+def bind_wx_phone(
+    body: dict,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    code = body.get("code")
+    if not code:
         return Result.error(400, "参数缺失")
-    current_user.mobile = aes_encrypt(mobile)
-    db.commit()
-    return Result.success("更新成功")
+    try:
+        phone = _fetch_wechat_phone_number(str(code))
+    except Exception as e:
+        return Result.error(400, f"获取手机号失败: {str(e)}")
+
+    encrypted = aes_encrypt(phone)
+    if current_user.mobile == encrypted:
+        return Result.success("绑定成功", {"mobile": phone})
+
+    existing = db.query(User).filter(User.mobile == encrypted, User.id != current_user.id).first()
+    if existing:
+        return Result.error(400, "该手机号已绑定其他账号，请联系客服处理")
+
+    try:
+        current_user.mobile = encrypted
+        db.commit()
+        db.refresh(current_user)
+    except IntegrityError:
+        db.rollback()
+        return Result.error(400, "该手机号已绑定其他账号，请联系客服处理")
+
+    return Result.success("绑定成功", {"mobile": phone})
 
 
 @router.post("/actions/getPhoneNumber", response_model=Result)

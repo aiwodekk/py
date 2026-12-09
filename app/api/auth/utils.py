@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends
+﻿from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 from app.core.database import get_db
 from app.core.deps import get_current_user
@@ -21,26 +21,32 @@ def user_check(
     if username:
         exists = db.query(User).filter(User.username == username).first()
         if exists:
-            return Result.error(400, "用户名已注册")
+            return Result.error(400, "鐢ㄦ埛鍚嶅凡娉ㄥ唽")
     elif openid:
         exists = db.query(User).filter(User.openid == openid).first()
         if exists:
-            return Result.error(400, "微信号已注册")
+            return Result.error(400, "寰俊鍙峰凡娉ㄥ唽")
     elif mobile:
         encrypted = aes_encrypt(mobile)
         exists = db.query(User).filter(User.mobile == encrypted).first()
         if exists:
-            return Result.error(400, "手机号已注册")
-    return Result.success("用户尚未注册")
+            return Result.error(400, "鎵嬫満鍙峰凡娉ㄥ唽")
+    return Result.success("鐢ㄦ埛灏氭湭娉ㄥ唽")
 
 
 @router.get("/tokenCheck", response_model=Result)
-def token_check(token: str = None):
+def token_check(token: str = None, db: Session = Depends(get_db)):
     if not token:
         return Result.error(403, "token不存在")
     payload = decode_access_token(token)
     if payload is None:
         return Result.error(401, "token错误或已过期")
+    sub = payload.get("sub")
+    if sub is None:
+        return Result.error(401, "token错误")
+    user = db.query(User).filter(User.id == int(sub)).first()
+    if not user or user.status == -1:
+        return Result.error(401, "用户不存在或已禁用")
     return Result.success("token状态正常")
 
 

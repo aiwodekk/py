@@ -1,6 +1,7 @@
 from datetime import datetime, timedelta, timezone
 import random
 import httpx
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 from app.core.security import hash_password, verify_password, create_access_token, aes_encrypt
 from app.core.config import get_settings
@@ -43,16 +44,22 @@ class AuthService:
         openid = data["openid"]
         user = db.query(User).filter(User.openid == openid).first()
         if not user:
-            user = User(
-                login_method=LoginMethod.WX.value,
-                openid=openid,
-                role=UserRole.USER.value,
-                status=UserStatus.NORMAL.value,
-                nick_name=f"wx_{openid[-8:]}",
-            )
-            db.add(user)
-            db.commit()
-            db.refresh(user)
+            try:
+                user = User(
+                    login_method=LoginMethod.WX.value,
+                    openid=openid,
+                    role=UserRole.USER.value,
+                    status=UserStatus.NORMAL.value,
+                    nick_name=f"wx_{openid[-8:]}",
+                )
+                db.add(user)
+                db.commit()
+                db.refresh(user)
+            except IntegrityError:
+                db.rollback()
+                user = db.query(User).filter(User.openid == openid).first()
+                if not user:
+                    raise ValueError("微信登录失败，请重试")
         if user.status == UserStatus.BANNED.value:
             raise ValueError("账号已被禁用")
         user.last_login_time = datetime.now(timezone.utc)
